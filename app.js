@@ -5,7 +5,8 @@ let currentPasscode = "123456789";
 let currentDbUrl = "https://wchat-6ea90-default-rtdb.asia-southeast1.firebasedatabase.app/";
 const defaultBossRules = [
   {
-    "cooldown_mins": 1440,
+    "name": "精靈王",
+    "type": "fixed",
     "days": [
       0,
       1,
@@ -15,38 +16,1288 @@ const defaultBossRules = [
       5,
       6
     ],
+    "fixed_times": [
+      "15:00",
+      "22:00"
+    ],
+    "spawn_keywords": [
+      "精靈王",
+      "出現"
+    ],
+    "death_keywords": [
+      "精靈王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "死亡",
+    "type": "fixed",
+    "days": [
+      1,
+      3
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "死亡",
+      "出現"
+    ],
+    "death_keywords": [
+      "死亡",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "巨蟻女皇",
+    "type": "fixed",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "巨蟻女皇",
+      "出現"
+    ],
+    "death_keywords": [
+      "巨蟻女皇",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "古拉",
+    "type": "fixed",
+    "days": [
+      2,
+      4
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "古拉",
+      "出現"
+    ],
+    "death_keywords": [
+      "古拉",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "墮落",
+    "type": "fixed",
+    "days": [
+      5
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "墮落",
+      "出現"
+    ],
+    "death_keywords": [
+      "墮落",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "惡魔",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "惡魔",
+      "出現"
+    ],
+    "death_keywords": [
+      "惡魔",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "冰之女王",
+    "type": "fixed",
+    "days": [
+      2
+    ],
+    "fixed_times": [
+      "15:00"
+    ],
+    "spawn_keywords": [
+      "冰之女王",
+      "出現"
+    ],
+    "death_keywords": [
+      "冰之女王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "克特",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:30"
+    ],
+    "spawn_keywords": [
+      "克特",
+      "出現"
+    ],
     "death_keywords": [
       "克特",
       "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "阿勒尼亞",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:30"
+    ],
+    "spawn_keywords": [
+      "阿勒尼亞",
+      "出現"
+    ],
+    "death_keywords": [
+      "阿勒尼亞",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "巫師",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:30"
+    ],
+    "spawn_keywords": [
+      "巫師",
+      "出現"
+    ],
+    "death_keywords": [
+      "巫師",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "阿爾斯卡利亞",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:30"
+    ],
+    "spawn_keywords": [
+      "阿爾斯卡利亞",
+      "出現"
+    ],
+    "death_keywords": [
+      "阿爾斯卡利亞",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "扭曲傑尼斯女王",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:35"
+    ],
+    "spawn_keywords": [
+      "扭曲傑尼斯女王",
+      "扭曲的傑尼斯女王",
+      "出現"
+    ],
+    "death_keywords": [
+      "扭曲傑尼斯女王",
+      "扭曲的傑尼斯女王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "恐怖吸血鬼",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:35"
+    ],
+    "spawn_keywords": [
+      "恐怖吸血鬼",
+      "恐怖的吸血鬼",
+      "出現"
+    ],
+    "death_keywords": [
+      "恐怖吸血鬼",
+      "恐怖的吸血鬼",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "地獄的黑豹",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:35"
+    ],
+    "spawn_keywords": [
+      "地獄的黑豹",
+      "出現"
+    ],
+    "death_keywords": [
+      "地獄的黑豹",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "殘酷的艾莉絲",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:35"
+    ],
+    "spawn_keywords": [
+      "殘酷的艾莉絲",
+      "出現"
+    ],
+    "death_keywords": [
+      "殘酷的艾莉絲",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "不滅的巫妖",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "17:35"
+    ],
+    "spawn_keywords": [
+      "不滅的巫妖",
+      "出現"
+    ],
+    "death_keywords": [
+      "不滅的巫妖",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "古代巨人",
+    "type": "fixed",
+    "days": [
+      5,
+      6
     ],
     "fixed_times": [
       "18:00"
     ],
-    "name": "克特",
     "spawn_keywords": [
-      "克特",
+      "古代巨人",
       "出現"
     ],
-    "type": "fixed"
+    "death_keywords": [
+      "古代巨人",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
   },
   {
-    "cooldown_mins": 10080,
+    "name": "卡爾圖蘭",
+    "type": "fixed",
     "days": [
-      3
-    ],
-    "death_keywords": [
-      "巨大飛龍",
-      "擊敗"
+      0
     ],
     "fixed_times": [
       "19:00"
     ],
-    "name": "巨大飛龍",
     "spawn_keywords": [
-      "巨大飛龍",
+      "卡爾圖蘭",
       "出現"
     ],
-    "type": "fixed"
+    "death_keywords": [
+      "卡爾圖蘭",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "不信的幻象眼魔",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:10"
+    ],
+    "spawn_keywords": [
+      "不信的幻象眼魔",
+      "不幸的幻象眼魔",
+      "出現"
+    ],
+    "death_keywords": [
+      "不信的幻象眼魔",
+      "不幸的幻象眼魔",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "死亡的殭屍王",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:10"
+    ],
+    "spawn_keywords": [
+      "死亡的殭屍王",
+      "出現"
+    ],
+    "death_keywords": [
+      "死亡的殭屍王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "不死的木乃伊王",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:10"
+    ],
+    "spawn_keywords": [
+      "不死的木乃伊王",
+      "出現"
+    ],
+    "death_keywords": [
+      "不死的木乃伊王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "黑暗的騎士范德",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:10"
+    ],
+    "spawn_keywords": [
+      "黑暗的騎士范德",
+      "出現"
+    ],
+    "death_keywords": [
+      "黑暗的騎士范德",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "傲慢的烏格奴斯",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:10"
+    ],
+    "spawn_keywords": [
+      "傲慢的烏格奴斯",
+      "出現"
+    ],
+    "death_keywords": [
+      "傲慢的烏格奴斯",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "黑色亡靈萊奧斯",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "黑色亡靈萊奧斯",
+      "出現"
+    ],
+    "death_keywords": [
+      "黑色亡靈萊奧斯",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "死亡騎士",
+    "type": "fixed",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "死亡騎士",
+      "出現"
+    ],
+    "death_keywords": [
+      "死亡騎士",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "漆黑的死亡騎士",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "漆黑的死亡騎士",
+      "出現"
+    ],
+    "death_keywords": [
+      "漆黑的死亡騎士",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "鑽石高崙",
+    "type": "fixed",
+    "days": [
+      1
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "鑽石高崙",
+      "出現"
+    ],
+    "death_keywords": [
+      "鑽石高崙",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "船長卡利索",
+    "type": "fixed",
+    "days": [
+      2
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "船長卡利索",
+      "出現"
+    ],
+    "death_keywords": [
+      "船長卡利索",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "疾風的巨大飛龍",
+    "type": "fixed",
+    "days": [
+      3
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "疾風的巨大飛龍",
+      "出現"
+    ],
+    "death_keywords": [
+      "疾風的巨大飛龍",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "巨大蜈蚣",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "巨大蜈蚣",
+      "出現"
+    ],
+    "death_keywords": [
+      "巨大蜈蚣",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "大黑長者",
+    "type": "fixed",
+    "days": [
+      5
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "大黑長者",
+      "出現"
+    ],
+    "death_keywords": [
+      "大黑長者",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "狂風的夏斯奇",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "19:15"
+    ],
+    "spawn_keywords": [
+      "狂風的夏斯奇",
+      "出現"
+    ],
+    "death_keywords": [
+      "狂風的夏斯奇",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "狂神夜",
+    "type": "fixed",
+    "days": [
+      3
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "狂神夜",
+      "出現"
+    ],
+    "death_keywords": [
+      "狂神夜",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "霧華",
+    "type": "fixed",
+    "days": [
+      3
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "霧華",
+      "出現"
+    ],
+    "death_keywords": [
+      "霧華",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "安塔瑞斯",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "安塔瑞斯",
+      "出現"
+    ],
+    "death_keywords": [
+      "安塔瑞斯",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "哈汀",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "哈汀",
+      "出現"
+    ],
+    "death_keywords": [
+      "哈汀",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "法利昂",
+    "type": "fixed",
+    "days": [
+      5
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "法利昂",
+      "出現"
+    ],
+    "death_keywords": [
+      "法利昂",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "艾奇德娜",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "艾奇德娜",
+      "出現"
+    ],
+    "death_keywords": [
+      "艾奇德娜",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "鐮刀死神",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "鐮刀死神",
+      "出現"
+    ],
+    "death_keywords": [
+      "鐮刀死神",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "支配的先知",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "支配的先知",
+      "出現"
+    ],
+    "death_keywords": [
+      "支配的先知",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "[傳統]克特",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "[傳統]克特",
+      "克特",
+      "出現"
+    ],
+    "death_keywords": [
+      "[傳統]克特",
+      "克特",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "[傳統]巴風特",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "20:00"
+    ],
+    "spawn_keywords": [
+      "[傳統]巴風特",
+      "巴風特",
+      "出現"
+    ],
+    "death_keywords": [
+      "[傳統]巴風特",
+      "巴風特",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "不死鳥",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "不死鳥",
+      "出現"
+    ],
+    "death_keywords": [
+      "不死鳥",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "塔坤",
+    "type": "fixed",
+    "days": [
+      2,
+      4,
+      6
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "塔坤",
+      "出現"
+    ],
+    "death_keywords": [
+      "塔坤",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "自警團長馬托爾",
+    "type": "fixed",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "自警團長馬托爾",
+      "出現"
+    ],
+    "death_keywords": [
+      "自警團長馬托爾",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "暗殺軍王史雷佛",
+    "type": "fixed",
+    "days": [
+      1,
+      2
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "暗殺軍王史雷佛",
+      "出現"
+    ],
+    "death_keywords": [
+      "暗殺軍王史雷佛",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "憤怒的/兇惡的飛龍王",
+    "type": "fixed",
+    "days": [
+      3,
+      5
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "飛龍王",
+      "出現"
+    ],
+    "death_keywords": [
+      "飛龍王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "傑弗雷庫",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "傑弗雷庫",
+      "出現"
+    ],
+    "death_keywords": [
+      "傑弗雷庫",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "亞力安王",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "亞力安王",
+      "出現"
+    ],
+    "death_keywords": [
+      "亞力安王",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "巨大牛人",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "巨大牛人",
+      "出現"
+    ],
+    "death_keywords": [
+      "巨大牛人",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "冥法軍王海露拜",
+    "type": "fixed",
+    "days": [
+      1,
+      2
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "冥法軍王海露拜",
+      "出現"
+    ],
+    "death_keywords": [
+      "冥法軍王海露拜",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "守門人拉克沙爾",
+    "type": "fixed",
+    "days": [
+      3
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "守門人拉克沙爾",
+      "出現"
+    ],
+    "death_keywords": [
+      "守門人拉克沙爾",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "古代守護者",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "古代守護者",
+      "出現"
+    ],
+    "death_keywords": [
+      "古代守護者",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "梅塔特隆",
+    "type": "fixed",
+    "days": [
+      6
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "梅塔特隆",
+      "出現"
+    ],
+    "death_keywords": [
+      "梅塔特隆",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "墮落者迪亞勒",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "墮落者迪亞勒",
+      "出現"
+    ],
+    "death_keywords": [
+      "墮落者迪亞勒",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "席琳",
+    "type": "fixed",
+    "days": [
+      0
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "席琳",
+      "出現"
+    ],
+    "death_keywords": [
+      "席琳",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "魔獸軍王巴蘭卡",
+    "type": "fixed",
+    "days": [
+      1,
+      2
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "魔獸軍王巴蘭卡",
+      "出現"
+    ],
+    "death_keywords": [
+      "魔獸軍王巴蘭卡",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "歐西里斯",
+    "type": "fixed",
+    "days": [
+      3
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "歐西里斯",
+      "出現"
+    ],
+    "death_keywords": [
+      "歐西里斯",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "菈特莫爾",
+    "type": "fixed",
+    "days": [
+      4
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "菈特莫爾",
+      "出現"
+    ],
+    "death_keywords": [
+      "菈特莫爾",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "法令軍王蕾雅",
+    "type": "fixed",
+    "days": [
+      1,
+      2
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "法令軍王蕾雅",
+      "出現"
+    ],
+    "death_keywords": [
+      "法令軍王蕾雅",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
+  },
+  {
+    "name": "亡靈可利波斯",
+    "type": "fixed",
+    "days": [
+      1,
+      2
+    ],
+    "fixed_times": [
+      "21:00"
+    ],
+    "spawn_keywords": [
+      "亡靈可利波斯",
+      "出現"
+    ],
+    "death_keywords": [
+      "亡靈可利波斯",
+      "擊敗"
+    ],
+    "cooldown_mins": 1440
   },
   {
     "cooldown_mins": 240,
@@ -260,619 +1511,6 @@ const defaultBossRules = [
       "魔物招喚師的計畫失敗，然後返回異界了。"
     ],
     "name": "克洛林"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "fixed_times": [
-      "12:00",
-      "23:00"
-    ],
-    "name": "風精靈王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "12:00",
-      "23:00"
-    ],
-    "name": "地精靈王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "12:00",
-      "23:00"
-    ],
-    "name": "火精靈王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "12:00",
-      "23:00"
-    ],
-    "name": "水精靈王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
-    "fixed_times": [
-      "15:00"
-    ],
-    "name": "巨蟻女皇",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:15"
-    ],
-    "name": "阿勒尼亞",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:10"
-    ],
-    "name": "克特",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:10"
-    ],
-    "name": "扭曲的傑尼斯女王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:10"
-    ],
-    "name": "不幸的幻象眼魔",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:15"
-    ],
-    "name": "恐怖的吸血鬼",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:10"
-    ],
-    "name": "巫師",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:15"
-    ],
-    "name": "死亡的殭屍王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:20"
-    ],
-    "name": "地獄的黑豹",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:20"
-    ],
-    "name": "不死的木乃伊王",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:10"
-    ],
-    "name": "阿爾斯卡利亞",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:15"
-    ],
-    "name": "殘酷的艾莉絲",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:15"
-    ],
-    "name": "黑暗的騎士范德",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:15"
-    ],
-    "name": "不滅的巫妖",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "黑色亡靈萊奧斯",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "fixed_times": [
-      "20:00"
-    ],
-    "name": "傲慢的烏格奴斯",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "鑽石高崙",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      2
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "船長卡利索",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      6
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "狂風的夏斯奇",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      3
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "疾風的巨大飛龍",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      2,
-      4,
-      6
-    ],
-    "fixed_times": [
-      "18:20"
-    ],
-    "name": "塔坤",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "18:20"
-    ],
-    "name": "自警團長馬托爾",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      3,
-      5,
-      0
-    ],
-    "fixed_times": [
-      "18:20"
-    ],
-    "name": "不死鳥",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      3
-    ],
-    "fixed_times": [
-      "15:00"
-    ],
-    "name": "死亡",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      2,
-      4
-    ],
-    "fixed_times": [
-      "15:00"
-    ],
-    "name": "古拉",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      5
-    ],
-    "fixed_times": [
-      "15:00"
-    ],
-    "name": "墮落",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      5
-    ],
-    "fixed_times": [
-      "15:00"
-    ],
-    "name": "惡魔",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "死亡騎士",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      0
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "漆黑的死亡騎士",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      4
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "巨大蜈蚣",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      5
-    ],
-    "fixed_times": [
-      "19:20"
-    ],
-    "name": "大黑長者",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2
-    ],
-    "fixed_times": [
-      "21:30"
-    ],
-    "name": "暗殺軍王史雷佛",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2
-    ],
-    "fixed_times": [
-      "21:30"
-    ],
-    "name": "冥法軍王海露拜",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2
-    ],
-    "fixed_times": [
-      "21:30"
-    ],
-    "name": "魔獸軍王巴蘭卡",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2
-    ],
-    "fixed_times": [
-      "21:30"
-    ],
-    "name": "法令軍王蕾雅",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2
-    ],
-    "fixed_times": [
-      "21:30"
-    ],
-    "name": "亡靈可利波斯",
-    "type": "fixed"
-  },
-  {
-    "cooldown_mins": 120,
-    "days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      0
-    ],
-    "fixed_times": [
-      "1:00",
-      "3:00",
-      "5:00",
-      "7:00",
-      "9:00",
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00",
-      "19:00",
-      "21:00",
-      "23:00"
-    ],
-    "name": "萊茵哈德",
-    "type": "fixed"
   }
 ];
 
