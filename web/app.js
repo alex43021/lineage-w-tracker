@@ -1300,7 +1300,7 @@ const defaultBossRules = [
     "cooldown_mins": 1440
   },
   {
-    "name": "庫約",
+    "name": "獻上祭品的庫約",
     "spawn_keywords": [
       "獻上祭品的庫約",
       "庫約",
