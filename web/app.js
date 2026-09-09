@@ -1300,6 +1300,20 @@ const defaultBossRules = [
     "cooldown_mins": 1440
   },
   {
+    "name": "庫約",
+    "spawn_keywords": [
+      "獻上祭品的庫約",
+      "庫約",
+      "出現"
+    ],
+    "death_keywords": [
+      "獻上祭品的庫約",
+      "庫約",
+      "擊敗"
+    ],
+    "cooldown_mins": 360
+  },
+  {
     "cooldown_mins": 240,
     "death_keywords": [
       "屠殺者莫利提亞被淨化而消失了。"
