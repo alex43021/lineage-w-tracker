@@ -1798,7 +1798,19 @@ function normalizeBossRules(data) {
   } else if (typeof data === 'object') {
     rules = Object.values(data).filter(Boolean);
   }
-  return rules.length > 0 ? rules : defaultBossRules;
+  if (!rules || rules.length === 0) return defaultBossRules;
+
+  // Merge default rules so code-defined bosses are never silently dropped
+  if (Array.isArray(defaultBossRules)) {
+    const existingNames = new Set(rules.map(r => r && r.name).filter(Boolean));
+    defaultBossRules.forEach(defRule => {
+      if (defRule && defRule.name && !existingNames.has(defRule.name)) {
+        rules.push(defRule);
+      }
+    });
+  }
+
+  return rules;
 }
 
 // Initialize Firebase Realtime Database with Anonymous Authentication
