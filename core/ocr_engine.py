@@ -44,11 +44,13 @@ class OCREngine:
         effective_scale = scale
         if for_ocr:
             if h <= 60:
-                effective_scale = max(scale, 3)
+                effective_scale = max(scale, 4 if use_yellow_filter else 3)
             elif h <= 120:
                 effective_scale = max(scale, 2)
             # Pad edges so characters touching crop borders aren't dropped by text detectors
-            img = cv2.copyMakeBorder(img, 10, 10, 10, 10, cv2.BORDER_REPLICATE)
+            pad_px = 15 if use_yellow_filter else 10
+            pad_mode = cv2.BORDER_CONSTANT if use_yellow_filter else cv2.BORDER_REPLICATE
+            img = cv2.copyMakeBorder(img, pad_px, pad_px, pad_px, pad_px, pad_mode, value=(0, 0, 0))
             h, w = img.shape[:2]
 
         # 1. Resize if scale factor requested
@@ -56,23 +58,17 @@ class OCREngine:
             img = cv2.resize(img, (int(w * effective_scale), int(h * effective_scale)), interpolation=cv2.INTER_CUBIC)
 
         if use_yellow_filter:
-            # Yellow-only + Timestamp mask:
-            # Keep yellow system/boss notices and white/grey timestamps across full width
-            hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
-            
-            lower_yellow = np.array([10, 40, 75])
-            upper_yellow = np.array([36, 255, 255])
-            yellow_mask = cv2.inRange(hsv, lower_yellow, upper_yellow)
-            
-            lower_white = np.array([0, 0, 80])
-            upper_white = np.array([180, 55, 255])
-            white_mask = cv2.inRange(hsv, lower_white, upper_white)
-            
-            combined_mask = cv2.bitwise_or(yellow_mask, white_mask)
-            
-            # Apply mask to the original color image to preserve anti-aliased text boundaries and colors
-            masked_color = cv2.bitwise_and(img, img, mask=combined_mask)
-            return masked_color
+            # Soft yellow-channel extraction: min(R, G) - B isolates bright yellow boss/system text
+            # while suppressing transparent backgrounds, white player names, icons, and orange card text.
+            b, g, r = cv2.split(img.astype(np.float32))
+            y_score = np.clip(np.minimum(r, g) - b, 0, 255)
+            # Suppress low-level background noise (< 35) while keeping anti-aliased yellow edges
+            y_score[y_score < 35] = 0
+            if np.max(y_score) <= 0:
+                return np.zeros_like(img)
+            p_hi = max(50.0, float(np.percentile(y_score, 99.5)))
+            y_norm = np.clip(y_score * 255.0 / p_hi, 0, 255).astype(np.uint8)
+            return cv2.cvtColor(y_norm, cv2.COLOR_GRAY2BGR)
 
         if not use_binarization:
             if for_ocr:

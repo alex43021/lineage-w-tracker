@@ -1,9 +1,9 @@
 {
   "hwnd": 3933308,
-  "crop_x": 470,
-  "crop_y": 550,
-  "crop_w": 177,
-  "crop_h": 30,
+  "crop_x": 460,
+  "crop_y": 540,
+  "crop_w": 205,
+  "crop_h": 50,
   "ocr_threshold": 150,
   "ocr_interval_s": 1.0,
   "dedup_threshold": 0.75,
@@ -1649,7 +1649,7 @@
   ],
   "use_binarization": false,
   "show_binarized": false,
-  "use_yellow_filter": false,
+  "use_yellow_filter": true,
   "ocr_corrections": {
     "殺數者在死亡座城徘徵": "殺戮者在死亡廢墟徘徊",
     "敘數老在死亡應城徘包": "殺戮者在死亡廢墟遭到討伐了",
