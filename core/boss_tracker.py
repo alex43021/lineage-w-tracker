@@ -167,24 +167,57 @@ class BossTracker:
         events_detected = []
 
         for line in lines:
-            for rule in self.rules:
-                boss_name = rule["name"]
-                
-                # Check spawn keywords
-                spawn_match = self._check_keywords(line, rule.get("spawn_keywords", []))
-                # Check death keywords
-                death_match = self._check_keywords(line, rule.get("death_keywords", []))
-
-                if spawn_match:
-                    event = self.record_spawn(boss_name, timestamp, source="ocr", reporter="OCR")
-                    if event:
-                        events_detected.append(event)
-                elif death_match:
-                    event = self.record_death(boss_name, timestamp, source="ocr", reporter="OCR")
-                    if event:
-                        events_detected.append(event)
+            match = self._find_best_rule_match(line)
+            if not match:
+                continue
+            boss_name, event_type = match
+            if event_type == "spawn":
+                event = self.record_spawn(boss_name, timestamp, source="ocr", reporter="OCR")
+            else:
+                event = self.record_death(boss_name, timestamp, source="ocr", reporter="OCR")
+            if event:
+                events_detected.append(event)
 
         return events_detected
+
+    @staticmethod
+    def _strip_punct(text):
+        return re.sub(r'[。.,，!！?？\s]+', '', text.lower())
+
+    @staticmethod
+    def _is_false_death_verb(line_lower, kw_clean):
+        """Prevent '死亡' boss rule from matching generic death phrases like '而死亡了'."""
+        if kw_clean != "死亡":
+            return False
+        for m in re.finditer(r'死亡', line_lower):
+            start, end = m.start(), m.end()
+            prev_ch = line_lower[start - 1] if start > 0 else ""
+            next_ch = line_lower[end] if end < len(line_lower) else ""
+            if prev_ch not in ("而", "已", "的") and next_ch not in ("了", "的"):
+                return False
+        return True
+
+    def _fuzzy_in_line(self, line_lower, line_clean, kw):
+        """Check whether keyword matches line directly or via fuzzy window."""
+        kw_clean = self._strip_punct(kw)
+        if not kw_clean:
+            return False
+        if self._is_false_death_verb(line_lower, kw_clean):
+            return False
+        if kw_clean in line_clean:
+            return True
+        if len(kw_clean) < 3:
+            return False
+
+        min_sim = 0.65 if len(kw_clean) == 3 else 0.70
+        if len(line_clean) <= len(kw_clean):
+            return difflib.SequenceMatcher(None, line_clean, kw_clean).ratio() >= min_sim
+
+        for i in range(len(line_clean) - len(kw_clean) + 1):
+            sub = line_clean[i:i + len(kw_clean)]
+            if difflib.SequenceMatcher(None, sub, kw_clean).ratio() >= min_sim:
+                return True
+        return False
 
     def _check_keywords(self, line, keywords):
         """
@@ -193,57 +226,43 @@ class BossTracker:
         """
         if not keywords:
             return False
-            
+
         line_lower = line.lower()
-        
+        line_clean = self._strip_punct(line_lower)
+
         # 1. Exact or fuzzy match for all keywords
-        all_matched = True
-        for kw in keywords:
-            kw_lower = kw.lower()
-            if kw_lower in line_lower:
-                continue
-            # Try fuzzy check if length of keyword is at least 3 characters
-            found_fuzzy = False
-            if len(kw_lower) >= 3:
-                # 3-char keywords allow 1 typo (2/3 = 0.666), 4+ chars require 70%+ similarity
-                min_sim = 0.65 if len(kw_lower) == 3 else 0.70
-                for i in range(len(line_lower) - len(kw_lower) + 1):
-                    sub = line_lower[i:i+len(kw_lower)]
-                    sim = difflib.SequenceMatcher(None, sub, kw_lower).ratio()
-                    if sim >= min_sim:
-                        found_fuzzy = True
-                        break
-            if not found_fuzzy:
-                all_matched = False
-                break
-                
-        if all_matched:
+        if all(self._fuzzy_in_line(line_lower, line_clean, kw) for kw in keywords):
             return True
 
-        # 2. Resilient Fallback: If the primary Boss Name keyword is in line (or fuzzy matches), check for generic action indicators
+        # 2. Resilient Fallback: If the primary Boss Name keyword matches, check for generic action indicators
         if len(keywords) >= 2:
-            boss_name_kw = keywords[0].lower()
-            boss_matched = boss_name_kw in line_lower
-            if not boss_matched and len(boss_name_kw) >= 3:
-                min_sim = 0.65 if len(boss_name_kw) == 3 else 0.70
-                for i in range(len(line_lower) - len(boss_name_kw) + 1):
-                    sub = line_lower[i:i+len(boss_name_kw)]
-                    if difflib.SequenceMatcher(None, sub, boss_name_kw).ratio() >= min_sim:
-                        boss_matched = True
-                        break
-
-            if boss_matched:
+            boss_name_kw = keywords[0]
+            if self._fuzzy_in_line(line_lower, line_clean, boss_name_kw):
                 action_kw = keywords[1].lower()
-                # If secondary keyword is a death term ("擊敗", "死亡", etc.)
                 if any(term in action_kw for term in ["擊", "敗", "死", "消", "倒"]):
                     if any(term in line_lower for term in ["擊", "敗", "死", "消", "倒", "陣"]):
                         return True
-                # If secondary keyword is a spawn term ("出現", "重生", etc.)
                 if any(term in action_kw for term in ["現", "生", "臨", "出", "降"]):
                     if any(term in line_lower for term in ["現", "生", "臨", "出", "降", "到"]):
                         return True
-                        
+
         return False
+
+    def _find_best_rule_match(self, line):
+        """Return (boss_name, 'spawn'|'death') for the most specific matching rule."""
+        if not line:
+            return None
+        best_match = None
+        best_score = -1
+        for rule in self.rules:
+            for event_type, key in (("spawn", "spawn_keywords"), ("death", "death_keywords")):
+                kws = rule.get(key, [])
+                if self._check_keywords(line, kws):
+                    score = sum(len(self._strip_punct(k)) for k in kws)
+                    if score > best_score:
+                        best_score = score
+                        best_match = (rule["name"], event_type)
+        return best_match
 
     def contains_any_boss_name(self, line):
         """
@@ -254,7 +273,7 @@ class BossTracker:
         line_lower = line.lower()
         for rule in self.rules:
             boss_name = rule.get("name", "")
-            if boss_name and boss_name.lower() in line_lower:
+            if boss_name and not self._is_false_death_verb(line_lower, boss_name.lower()) and boss_name.lower() in line_lower:
                 return True
         return False
 
@@ -268,13 +287,8 @@ class BossTracker:
         """
         Returns the boss name if the line matches spawn or death keywords of a configured rule, else None.
         """
-        if not line:
-            return None
-        for rule in self.rules:
-            if self._check_keywords(line, rule.get("spawn_keywords", [])) or \
-               self._check_keywords(line, rule.get("death_keywords", [])):
-                return rule["name"]
-        return None
+        match = self._find_best_rule_match(line)
+        return match[0] if match else None
 
     def record_spawn(self, boss_name, time_obj, source="ocr", reporter="system"):
         """Record boss spawn event."""
