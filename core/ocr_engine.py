@@ -32,21 +32,32 @@ class OCREngine:
     def preprocess_image(self, img, threshold_val=150, scale=1, use_binarization=False, use_yellow_filter=True, for_ocr=True):
         """
         Preprocess the chat screenshot to maximize OCR accuracy:
-        1. Resize (upscale) by `scale` factor.
+        1. Pad borders and auto-upscale small crops so glyphs meet minimum OCR height (>= ~24px).
         2. Apply color masking or binarization.
         """
         if img is None:
             return None
 
-        # 1. Resize if scale factor requested
-        if scale > 1:
+        h, w = img.shape[:2]
+
+        # Auto-upscale small crops (e.g. 10-12px game fonts fail at scale=1 in WinOCR/PaddleOCR)
+        effective_scale = scale
+        if for_ocr:
+            if h <= 60:
+                effective_scale = max(scale, 3)
+            elif h <= 120:
+                effective_scale = max(scale, 2)
+            # Pad edges so characters touching crop borders aren't dropped by text detectors
+            img = cv2.copyMakeBorder(img, 10, 10, 10, 10, cv2.BORDER_REPLICATE)
             h, w = img.shape[:2]
-            img = cv2.resize(img, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_LINEAR)
+
+        # 1. Resize if scale factor requested
+        if effective_scale > 1:
+            img = cv2.resize(img, (int(w * effective_scale), int(h * effective_scale)), interpolation=cv2.INTER_CUBIC)
 
         if use_yellow_filter:
             # Yellow-only + Timestamp mask:
             # Keep yellow system/boss notices and white/grey timestamps across full width
-            h, w = img.shape[:2]
             hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
             
             lower_yellow = np.array([10, 40, 75])
@@ -69,7 +80,7 @@ class OCREngine:
         # 2. Convert to Grayscale & Binary Thresholding (optional)
         gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
         _, thresh = cv2.threshold(gray, threshold_val, 255, cv2.THRESH_BINARY)
-        return thresh
+        return cv2.cvtColor(thresh, cv2.COLOR_GRAY2BGR)
 
     def recognize_text(self, img, threshold_val=150, scale=1, use_binarization=False, use_yellow_filter=True, engine_type="winocr"):
         """
