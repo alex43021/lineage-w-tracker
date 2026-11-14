@@ -20,14 +20,8 @@ const defaultBossRules = [
       "12:00",
       "23:00"
     ],
-    "spawn_keywords": [
-      "精靈王",
-      "出現"
-    ],
-    "death_keywords": [
-      "精靈王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -45,14 +39,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:00"
     ],
-    "spawn_keywords": [
-      "克特",
-      "出現"
-    ],
-    "death_keywords": [
-      "克特",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -70,14 +58,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:00"
     ],
-    "spawn_keywords": [
-      "阿勒尼亞",
-      "出現"
-    ],
-    "death_keywords": [
-      "阿勒尼亞",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -90,14 +72,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:00"
     ],
-    "spawn_keywords": [
-      "古代巨人",
-      "出現"
-    ],
-    "death_keywords": [
-      "古代巨人",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -115,14 +91,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:15"
     ],
-    "spawn_keywords": [
-      "巫師",
-      "出現"
-    ],
-    "death_keywords": [
-      "巫師",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -140,16 +110,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:15"
     ],
-    "spawn_keywords": [
-      "被遺忘者阿爾斯卡利亞",
-      "阿爾斯卡利亞",
-      "出現"
-    ],
-    "death_keywords": [
-      "被遺忘者阿爾斯卡利亞",
-      "阿爾斯卡利亞",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -162,14 +124,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "死亡",
-      "出現"
-    ],
-    "death_keywords": [
-      "死亡",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -182,14 +138,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "古拉",
-      "出現"
-    ],
-    "death_keywords": [
-      "古拉",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -205,14 +155,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "巨蟻女皇",
-      "出現"
-    ],
-    "death_keywords": [
-      "巨蟻女皇",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -224,14 +168,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "墮落",
-      "出現"
-    ],
-    "death_keywords": [
-      "墮落",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -243,14 +181,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "惡魔",
-      "出現"
-    ],
-    "death_keywords": [
-      "惡魔",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -262,14 +194,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "哈汀",
-      "出現"
-    ],
-    "death_keywords": [
-      "哈汀",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -281,16 +207,8 @@ const defaultBossRules = [
     "fixed_times": [
       "18:30"
     ],
-    "spawn_keywords": [
-      "卡爾圖藍",
-      "卡爾圖蘭",
-      "出現"
-    ],
-    "death_keywords": [
-      "卡爾圖藍",
-      "卡爾圖蘭",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -308,16 +226,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:00"
     ],
-    "spawn_keywords": [
-      "扭曲的傑尼斯女王",
-      "扭曲傑尼斯女王",
-      "出現"
-    ],
-    "death_keywords": [
-      "扭曲的傑尼斯女王",
-      "扭曲傑尼斯女王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -335,14 +245,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:00"
     ],
-    "spawn_keywords": [
-      "死亡的殭屍王",
-      "出現"
-    ],
-    "death_keywords": [
-      "死亡的殭屍王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -360,14 +264,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:00"
     ],
-    "spawn_keywords": [
-      "殘酷的艾莉絲",
-      "出現"
-    ],
-    "death_keywords": [
-      "殘酷的艾莉絲",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -385,16 +283,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:15"
     ],
-    "spawn_keywords": [
-      "不信的幻象眼魔",
-      "不幸的幻象眼魔",
-      "出現"
-    ],
-    "death_keywords": [
-      "不信的幻象眼魔",
-      "不幸的幻象眼魔",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -412,14 +302,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:15"
     ],
-    "spawn_keywords": [
-      "地獄的黑豹",
-      "出現"
-    ],
-    "death_keywords": [
-      "地獄的黑豹",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -437,14 +321,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:15"
     ],
-    "spawn_keywords": [
-      "黑暗的騎士范德",
-      "出現"
-    ],
-    "death_keywords": [
-      "黑暗的騎士范德",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -462,16 +340,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:30"
     ],
-    "spawn_keywords": [
-      "恐怖的吸血鬼",
-      "恐怖吸血鬼",
-      "出現"
-    ],
-    "death_keywords": [
-      "恐怖的吸血鬼",
-      "恐怖吸血鬼",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -489,14 +359,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:30"
     ],
-    "spawn_keywords": [
-      "不死的木乃伊王",
-      "出現"
-    ],
-    "death_keywords": [
-      "不死的木乃伊王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -514,14 +378,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:30"
     ],
-    "spawn_keywords": [
-      "不滅的巫妖",
-      "出現"
-    ],
-    "death_keywords": [
-      "不滅的巫妖",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -539,14 +397,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "傲慢的烏格奴斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "傲慢的烏格奴斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -564,14 +416,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "黑色亡靈萊奧斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "黑色亡靈萊奧斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -588,14 +434,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "死亡騎士",
-      "出現"
-    ],
-    "death_keywords": [
-      "死亡騎士",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -607,14 +447,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "漆黑的死亡騎士",
-      "出現"
-    ],
-    "death_keywords": [
-      "漆黑的死亡騎士",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -626,14 +460,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "鑽石高崙",
-      "出現"
-    ],
-    "death_keywords": [
-      "鑽石高崙",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -645,14 +473,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "船長卡利索",
-      "出現"
-    ],
-    "death_keywords": [
-      "船長卡利索",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -664,14 +486,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "疾風的巨大飛龍",
-      "出現"
-    ],
-    "death_keywords": [
-      "疾風的巨大飛龍",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -683,14 +499,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "巨大蜈蚣",
-      "出現"
-    ],
-    "death_keywords": [
-      "巨大蜈蚣",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -702,14 +512,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "大黑長者",
-      "出現"
-    ],
-    "death_keywords": [
-      "大黑長者",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -721,14 +525,8 @@ const defaultBossRules = [
     "fixed_times": [
       "19:45"
     ],
-    "spawn_keywords": [
-      "狂風的夏斯奇",
-      "出現"
-    ],
-    "death_keywords": [
-      "狂風的夏斯奇",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -741,14 +539,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:00"
     ],
-    "spawn_keywords": [
-      "飛龍王",
-      "出現"
-    ],
-    "death_keywords": [
-      "飛龍王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -760,14 +552,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:00"
     ],
-    "spawn_keywords": [
-      "古代守護者",
-      "出現"
-    ],
-    "death_keywords": [
-      "古代守護者",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -779,14 +565,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:00"
     ],
-    "spawn_keywords": [
-      "亞力安王",
-      "出現"
-    ],
-    "death_keywords": [
-      "亞力安王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -798,14 +578,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:00"
     ],
-    "spawn_keywords": [
-      "巨大牛人",
-      "出現"
-    ],
-    "death_keywords": [
-      "巨大牛人",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -823,14 +597,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:30"
     ],
-    "spawn_keywords": [
-      "自警團長馬托爾",
-      "出現"
-    ],
-    "death_keywords": [
-      "自警團長馬托爾",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -845,14 +613,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:30"
     ],
-    "spawn_keywords": [
-      "不死鳥",
-      "出現"
-    ],
-    "death_keywords": [
-      "不死鳥",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -866,14 +628,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:30"
     ],
-    "spawn_keywords": [
-      "塔坤",
-      "出現"
-    ],
-    "death_keywords": [
-      "塔坤",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -885,14 +641,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:30"
     ],
-    "spawn_keywords": [
-      "歐西里斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "歐西里斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -904,14 +654,8 @@ const defaultBossRules = [
     "fixed_times": [
       "20:30"
     ],
-    "spawn_keywords": [
-      "傑弗雷庫",
-      "出現"
-    ],
-    "death_keywords": [
-      "傑弗雷庫",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -924,14 +668,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "暗殺軍王史雷佛",
-      "出現"
-    ],
-    "death_keywords": [
-      "暗殺軍王史雷佛",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -944,14 +682,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "冥法軍王海露拜",
-      "出現"
-    ],
-    "death_keywords": [
-      "冥法軍王海露拜",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -964,14 +696,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "魔獸軍王巴蘭卡",
-      "出現"
-    ],
-    "death_keywords": [
-      "魔獸軍王巴蘭卡",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -984,14 +710,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "法令軍王蕾雅",
-      "出現"
-    ],
-    "death_keywords": [
-      "法令軍王蕾雅",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1004,14 +724,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "亡靈可利波斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "亡靈可利波斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1023,14 +737,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "狂神夜",
-      "出現"
-    ],
-    "death_keywords": [
-      "狂神夜",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1042,14 +750,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "霧華",
-      "出現"
-    ],
-    "death_keywords": [
-      "霧華",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1061,16 +763,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "前哨基地隊長巴爾加勒",
-      "巴爾加勒",
-      "出現"
-    ],
-    "death_keywords": [
-      "前哨基地隊長巴爾加勒",
-      "巴爾加勒",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1082,16 +776,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "暴走的貝格拉斯",
-      "貝格拉斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "暴走的貝格拉斯",
-      "貝格拉斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1103,14 +789,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "血腥龍",
-      "出現"
-    ],
-    "death_keywords": [
-      "血腥龍",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1122,14 +802,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "法利昂",
-      "出現"
-    ],
-    "death_keywords": [
-      "法利昂",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1141,14 +815,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "艾奇德娜",
-      "出現"
-    ],
-    "death_keywords": [
-      "艾奇德娜",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1160,14 +828,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "鐮刀死神",
-      "出現"
-    ],
-    "death_keywords": [
-      "鐮刀死神",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1179,14 +841,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "支配的先知",
-      "出現"
-    ],
-    "death_keywords": [
-      "支配的先知",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1198,18 +854,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "[傳統] 克特",
-      "[傳統]克特",
-      "克特",
-      "出現"
-    ],
-    "death_keywords": [
-      "[傳統] 克特",
-      "[傳統]克特",
-      "克特",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1221,18 +867,8 @@ const defaultBossRules = [
     "fixed_times": [
       "21:00"
     ],
-    "spawn_keywords": [
-      "[傳統] 巴風特",
-      "[傳統]巴風特",
-      "巴風特",
-      "出現"
-    ],
-    "death_keywords": [
-      "[傳統] 巴風特",
-      "[傳統]巴風特",
-      "巴風特",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1244,14 +880,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "冰之女王",
-      "出現"
-    ],
-    "death_keywords": [
-      "冰之女王",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1263,14 +893,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "守門人拉克沙爾",
-      "出現"
-    ],
-    "death_keywords": [
-      "守門人拉克沙爾",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1282,14 +906,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "菈特莫爾",
-      "出現"
-    ],
-    "death_keywords": [
-      "菈特莫爾",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1301,14 +919,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "地龍守護騎士",
-      "出現"
-    ],
-    "death_keywords": [
-      "地龍守護騎士",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1320,14 +932,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "安塔瑞斯",
-      "出現"
-    ],
-    "death_keywords": [
-      "安塔瑞斯",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1339,14 +945,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "梅塔特隆",
-      "出現"
-    ],
-    "death_keywords": [
-      "梅塔特隆",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1358,14 +958,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "墮落者迪亞勒",
-      "出現"
-    ],
-    "death_keywords": [
-      "墮落者迪亞勒",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1377,14 +971,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "林德拜爾",
-      "出現"
-    ],
-    "death_keywords": [
-      "林德拜爾",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {
@@ -1396,16 +984,8 @@ const defaultBossRules = [
     "fixed_times": [
       "22:00"
     ],
-    "spawn_keywords": [
-      "扭曲的席琳",
-      "席琳",
-      "出現"
-    ],
-    "death_keywords": [
-      "扭曲的席琳",
-      "席琳",
-      "擊敗"
-    ],
+    "spawn_keywords": [],
+    "death_keywords": [],
     "cooldown_mins": 1440
   },
   {

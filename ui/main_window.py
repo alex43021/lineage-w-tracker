@@ -1410,14 +1410,20 @@ class MainWindow(QWidget):
         self.rule_type_combo.currentIndexChanged.connect(self.on_rule_type_changed)
         self.fixed_container.setVisible(False)
 
+        self.keywords_container = QWidget()
+        kw_lay = QVBoxLayout(self.keywords_container)
+        kw_lay.setContentsMargins(0, 0, 0, 0)
+        kw_lay.setSpacing(6)
+        kw_lay.addWidget(QLabel("重生關鍵字 (逗號分隔):"))
+        kw_lay.addWidget(self.rule_spawn_edit)
+        kw_lay.addWidget(QLabel("死亡關鍵字 (逗號分隔):"))
+        kw_lay.addWidget(self.rule_death_edit)
+
         edit_vbox.addWidget(QLabel("BOSS 名稱:"))
         edit_vbox.addWidget(self.rule_name_edit)
         edit_vbox.addWidget(QLabel("頭目類型:"))
         edit_vbox.addWidget(self.rule_type_combo)
-        edit_vbox.addWidget(QLabel("重生關鍵字 (逗號分隔):"))
-        edit_vbox.addWidget(self.rule_spawn_edit)
-        edit_vbox.addWidget(QLabel("死亡關鍵字 (逗號分隔):"))
-        edit_vbox.addWidget(self.rule_death_edit)
+        edit_vbox.addWidget(self.keywords_container)
         edit_vbox.addWidget(self.cooldown_container)
         edit_vbox.addWidget(self.fixed_container)
 
@@ -1491,9 +1497,11 @@ class MainWindow(QWidget):
     def on_rule_type_changed(self, index):
         rule_type = self.rule_type_combo.currentData()
         if rule_type == "fixed":
+            self.keywords_container.setVisible(False)
             self.cooldown_container.setVisible(False)
             self.fixed_container.setVisible(True)
         else:
+            self.keywords_container.setVisible(True)
             self.cooldown_container.setVisible(True)
             self.fixed_container.setVisible(False)
 
@@ -1506,6 +1514,8 @@ class MainWindow(QWidget):
     def populate_boss_combo(self):
         self.correct_boss_combo.clear()
         for rule in self.settings.get("boss_rules", []):
+            if rule.get("type", "cooldown") == "fixed":
+                continue
             self.correct_boss_combo.addItem(rule["name"])
 
     def populate_rules_list(self):
@@ -1549,9 +1559,13 @@ class MainWindow(QWidget):
             QMessageBox.warning(self, "警告", "BOSS 名稱不能為空！")
             return
             
-        spawn_kws = [k.strip() for k in self.rule_spawn_edit.text().split(",") if k.strip()]
-        death_kws = [k.strip() for k in self.rule_death_edit.text().split(",") if k.strip()]
         rule_type = self.rule_type_combo.currentData()
+        if rule_type == "fixed":
+            spawn_kws = []
+            death_kws = []
+        else:
+            spawn_kws = [k.strip() for k in self.rule_spawn_edit.text().split(",") if k.strip()]
+            death_kws = [k.strip() for k in self.rule_death_edit.text().split(",") if k.strip()]
         cooldown = self.rule_cooldown_spin.value()
         
         checked_days = [chk.property("day_num") for chk in self.day_checkboxes if chk.isChecked()]

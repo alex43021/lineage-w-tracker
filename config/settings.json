@@ -1,2827 +1,2477 @@
 {
-  "hwnd": 3933308,
-  "crop_x": 460,
-  "crop_y": 540,
-  "crop_w": 205,
-  "crop_h": 50,
-  "ocr_threshold": 150,
-  "ocr_interval_s": 1.0,
-  "dedup_threshold": 0.75,
-  "ocr_lang": "zh-Hant",
-  "ocr_engine": "winocr",
-  "ocr_scale": 1,
-  "firebase_url": "https://wchat-6ea90-default-rtdb.asia-southeast1.firebasedatabase.app/",
-  "firebase_passcode": "123456789",
-  "vapid_private_key": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzPZVAL8ms/a4IRz4\nQSaLmPhQUe5carH+eZ68s24eoP2hRANCAAQ6zL+f/ZXtj+zC1vUTS5GvjsYnrCfx\nIm6W7AHgU6xYwG8kAix0sqSMvNyvaT5FCawhgdtplfaxFFTkqIBhQdHa\n-----END PRIVATE KEY-----\n",
-  "vapid_public_key": "BDrMv5_9le2P7MLW9RNLka-OxiesJ_EibpbsAeBTrFjAbyQCLHSypIy83K9pPkUJrCGB22mV9rEUVOSogGFB0do",
-  "boss_rules": [
-    {
-      "name": "精靈王",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "12:00",
-        "23:00"
-      ],
-      "spawn_keywords": [
-        "精靈王",
-        "出現"
-      ],
-      "death_keywords": [
-        "精靈王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
+    "hwnd": 3933308,
+    "crop_x": 465,
+    "crop_y": 540,
+    "crop_w": 205,
+    "crop_h": 50,
+    "ocr_threshold": 150,
+    "ocr_interval_s": 1.0,
+    "dedup_threshold": 0.75,
+    "ocr_lang": "zh-Hant",
+    "ocr_engine": "winocr",
+    "ocr_scale": 1,
+    "firebase_url": "https://wchat-6ea90-default-rtdb.asia-southeast1.firebasedatabase.app/",
+    "firebase_passcode": "123456789",
+    "vapid_private_key": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzPZVAL8ms/a4IRz4\nQSaLmPhQUe5carH+eZ68s24eoP2hRANCAAQ6zL+f/ZXtj+zC1vUTS5GvjsYnrCfx\nIm6W7AHgU6xYwG8kAix0sqSMvNyvaT5FCawhgdtplfaxFFTkqIBhQdHa\n-----END PRIVATE KEY-----\n",
+    "vapid_public_key": "BDrMv5_9le2P7MLW9RNLka-OxiesJ_EibpbsAeBTrFjAbyQCLHSypIy83K9pPkUJrCGB22mV9rEUVOSogGFB0do",
+    "boss_rules": [
+        {
+            "name": "精靈王",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "12:00",
+                "23:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "克特",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "18:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "阿勒尼亞",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "18:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "古代巨人",
+            "type": "fixed",
+            "days": [
+                5,
+                6
+            ],
+            "fixed_times": [
+                "18:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "巫師",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "18:15"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "被遺忘者阿爾斯卡利亞",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "18:15"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "死亡",
+            "type": "fixed",
+            "days": [
+                1,
+                3
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "古拉",
+            "type": "fixed",
+            "days": [
+                2,
+                4
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "巨蟻女皇",
+            "type": "fixed",
+            "days": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "墮落",
+            "type": "fixed",
+            "days": [
+                5
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "惡魔",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "哈汀",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "卡爾圖藍",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "18:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "扭曲的傑尼斯女王",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "死亡的殭屍王",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "殘酷的艾莉絲",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "不信的幻象眼魔",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:15"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "地獄的黑豹",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:15"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "黑暗的騎士范德",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:15"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "恐怖的吸血鬼",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "不死的木乃伊王",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "不滅的巫妖",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "傲慢的烏格奴斯",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "黑色亡靈萊奧斯",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "死亡騎士",
+            "type": "fixed",
+            "days": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "漆黑的死亡騎士",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "鑽石高崙",
+            "type": "fixed",
+            "days": [
+                1
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "船長卡利索",
+            "type": "fixed",
+            "days": [
+                2
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "疾風的巨大飛龍",
+            "type": "fixed",
+            "days": [
+                3
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "巨大蜈蚣",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "大黑長者",
+            "type": "fixed",
+            "days": [
+                5
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "狂風的夏斯奇",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "19:45"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "憤怒的/兇惡的飛龍王",
+            "type": "fixed",
+            "days": [
+                3,
+                5
+            ],
+            "fixed_times": [
+                "20:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "古代守護者",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "20:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "亞力安王",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "20:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "巨大牛人",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "20:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "自警團長馬托爾",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "fixed_times": [
+                "20:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "不死鳥",
+            "type": "fixed",
+            "days": [
+                0,
+                1,
+                3,
+                5
+            ],
+            "fixed_times": [
+                "20:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "塔坤",
+            "type": "fixed",
+            "days": [
+                2,
+                4,
+                6
+            ],
+            "fixed_times": [
+                "20:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "歐西里斯",
+            "type": "fixed",
+            "days": [
+                3
+            ],
+            "fixed_times": [
+                "20:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "傑弗雷庫",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "20:30"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "暗殺軍王史雷佛",
+            "type": "fixed",
+            "days": [
+                1,
+                2
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "冥法軍王海露拜",
+            "type": "fixed",
+            "days": [
+                1,
+                2
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "魔獸軍王巴蘭卡",
+            "type": "fixed",
+            "days": [
+                1,
+                2
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "法令軍王蕾雅",
+            "type": "fixed",
+            "days": [
+                1,
+                2
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "亡靈可利波斯",
+            "type": "fixed",
+            "days": [
+                1,
+                2
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "狂神夜",
+            "type": "fixed",
+            "days": [
+                3
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "霧華",
+            "type": "fixed",
+            "days": [
+                3
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "前哨基地隊長巴爾加勒",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "暴走的貝格拉斯",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "血腥龍",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "法利昂",
+            "type": "fixed",
+            "days": [
+                5
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "艾奇德娜",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "鐮刀死神",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "支配的先知",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "[傳統] 克特",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "[傳統] 巴風特",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "21:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "冰之女王",
+            "type": "fixed",
+            "days": [
+                2
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "守門人拉克沙爾",
+            "type": "fixed",
+            "days": [
+                3
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "菈特莫爾",
+            "type": "fixed",
+            "days": [
+                4
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "地龍守護騎士",
+            "type": "fixed",
+            "days": [
+                5
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "安塔瑞斯",
+            "type": "fixed",
+            "days": [
+                5
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "梅塔特隆",
+            "type": "fixed",
+            "days": [
+                6
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "墮落者迪亞勒",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "林德拜爾",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "扭曲的席琳",
+            "type": "fixed",
+            "days": [
+                0
+            ],
+            "fixed_times": [
+                "22:00"
+            ],
+            "spawn_keywords": [],
+            "death_keywords": [],
+            "cooldown_mins": 1440
+        },
+        {
+            "name": "獻上祭品的庫約",
+            "spawn_keywords": [
+                "獻上祭品的庫約",
+                "庫約",
+                "出現"
+            ],
+            "death_keywords": [
+                "獻上祭品的庫約",
+                "庫約",
+                "擊敗"
+            ],
+            "cooldown_mins": 360
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "屠殺者莫利提亞被淨化而消失了。"
+            ],
+            "name": "屠殺者莫利提亞",
+            "spawn_keywords": [
+                "屠殺者莫利提亞開始尋找目標。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "殺戮者在死亡廢墟遭到討伐了"
+            ],
+            "name": "殺戮者",
+            "spawn_keywords": [
+                "殺戮者在死亡廢墟徘徊"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "龍牙兵的鬥士失去力量，然後消失了。"
+            ],
+            "name": "奧杜亞",
+            "spawn_keywords": [
+                "龍牙兵的鬥士在古魯丁地監徘徊。"
+            ]
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "審判者拉馬修陷入了長久的睡眠。"
+            ],
+            "name": "審判者拉馬修",
+            "spawn_keywords": [
+                "解除了審判者拉馬修的長久封印。"
+            ]
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "阿吐巴的大咒術師逃走了。"
+            ],
+            "name": "奈克偌斯",
+            "spawn_keywords": [
+                "阿吐巴的大咒術師出面狩獵奴隸了。"
+            ]
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "那魯加的冠軍撤退了。"
+            ],
+            "name": "烏勒庫斯",
+            "spawn_keywords": [
+                "那魯加的冠軍出現在戰場上。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "卡司特的頭目逃到地洞裡去了。"
+            ],
+            "name": "卡司特王",
+            "spawn_keywords": [
+                "飢餓的頭目在卡司特群落出現了。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "波若斯的斥後隊長潰逃了。"
+            ],
+            "name": "尼羅德",
+            "spawn_keywords": [
+                "波若斯的斥侯隊長在要塞周圍徘徊。"
+            ]
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "紅月失去力量消失了。"
+            ],
+            "name": "庫爾託",
+            "spawn_keywords": [
+                "悲哀森林上方升起了紅月。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "古老海賊王的憤怒漸漸消失了。"
+            ],
+            "name": "乾渴的德雷克",
+            "spawn_keywords": [
+                "古老海賊王的憤怒正對覬覦寶物的人們開始蠢蠢欲動。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "黑虎恰姆帕瓦特失去力量而死亡了。"
+            ],
+            "name": "黑虎恰姆帕瓦特",
+            "spawn_keywords": [
+                "響徹恰姆帕瓦特的咆哮聲。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "巨大怪獸相約下一次而回去了"
+            ],
+            "name": "史前巨鱷",
+            "spawn_keywords": [
+                "傳來巨大怪獸的咆哮聲"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。"
+            ],
+            "name": "黑蛇騎士團長麥肯",
+            "spawn_keywords": [
+                "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "巴爾博薩夫人相約下一次而消失了。"
+            ],
+            "name": "巴爾博薩夫人",
+            "spawn_keywords": [
+                "巴爾博薩夫人開始準備豐盛的晚餐。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "蜥蜴王落敗了。"
+            ],
+            "name": "卡爾迪修",
+            "spawn_keywords": [
+                "蜥蜴王正在等待挑戰。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "death_keywords": [
+                "雪碧守衛往高雪壁隱藏了蹤跡。"
+            ],
+            "name": "大腳瑪幽",
+            "spawn_keywords": [
+                "雪碧守衛從深深的冬眠中甦醒了。"
+            ]
+        },
+        {
+            "cooldown_mins": 720,
+            "death_keywords": [
+                "巨大的兩個影子籠罩在巨人峽谷。"
+            ],
+            "name": "啃咬山峰的烏爾森",
+            "spawn_keywords": [
+                "巨大的兩個影子籠罩在巨人峽谷。"
+            ]
+        },
+        {
+            "cooldown_mins": 720,
+            "death_keywords": [
+                "巨大的兩個影子籠罩在巨人峽谷。"
+            ],
+            "name": "吞噬岩石的戈爾森",
+            "spawn_keywords": [
+                "巨大的兩個影子籠罩在巨人峽谷。"
+            ]
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "埃柏特家族的飼養師頭目逃到了山寨。"
+            ],
+            "name": "頭目哈格瑪",
+            "spawn_keywords": [
+                "埃柏特家族的飼養師頭目出現於山寨。"
+            ]
+        },
+        {
+            "cooldown_mins": 240,
+            "name": "飛龍1"
+        },
+        {
+            "cooldown_mins": 240,
+            "name": "飛龍2"
+        },
+        {
+            "cooldown_mins": 240,
+            "name": "飛龍3"
+        },
+        {
+            "cooldown_mins": 240,
+            "name": "飛龍4"
+        },
+        {
+            "cooldown_mins": 480,
+            "death_keywords": [
+                "魔物招喚師的計畫失敗，然後返回異界了。"
+            ],
+            "name": "克洛林"
+        }
+    ],
+    "use_binarization": false,
+    "show_binarized": false,
+    "use_yellow_filter": true,
+    "ocr_corrections": {
+        "殺數者在死亡座城徘徵": "殺戮者在死亡廢墟徘徊",
+        "敘數老在死亡應城徘包": "殺戮者在死亡廢墟遭到討伐了",
+        "解除了來判者拉用修的長久封印。": "解除了審判者拉馬修的長久封印",
+        "部各加的冠軍出現在載場上。": "那魯加的冠軍出現在戰場上",
+        "牧就老在死亡座城補包": "阿吐巴的大咒術師出面狩獵奴隸了",
+        "卡司特的顧目逃到地洞提去了。": "卡司特的頭目逃到地洞裡去了",
+        "巴帶博蔬夫人相約下一次而消失了。": "巴爾博薩夫人相約下一次而消失了",
+        "巴帶博蔬夫人開始率偏算盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐",
+        "亡籤的迫者，在亞丁城堡地下監獄失去了跳": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影",
+        "飛能羣造到時伐了。": "飛龍群遭到討伐了",
+        "戒能羣出現在能之谷。": "飛龍群出現在龍之谷",
+        "飛能羣出現在亂之谷": "飛龍群出現在龍之谷",
+        "飛能羣出現在部之谷。": "飛龍群出現在龍之谷",
+        "無能羣出現在能之谷": "飛龍群出現在龍之谷",
+        "飛能羣逼到時伐了。": "飛龍群遭到討伐了",
+        "波若斯的斥候除長在要塞周圖徘很。": "波若斯的斥侯隊長在要塞周圍徘徊",
+        "波若斯的斥候除長清逃了。": "波若斯的斥後隊長潰逃了",
+        "機能的頭自在卡司特羣落出現了。，": "飢餓的頭目在卡司特群落出現了",
+        "卡司特的顧目逃到地洞捏去了。": "卡司特的頭目逃到地洞裡去了",
+        "能牙兵的門士失去力量，然後消失了。": "龍牙兵的鬥士失去力量，然後消失了。",
+        "戒能羣出現在部之谷": "飛龍群出現在龍之谷。",
+        "來能羣出現在能之谷?": "飛龍群出現在龍之谷。",
+        "戒能羣出現在品之谷。": "飛龍群出現在龍之谷。",
+        "開能羣造到時伐了。": "飛龍群遭到討伐了。",
+        "部各加的冠軍出現在戟場上。": "那魯加的冠軍出現在戰場上。",
+        "部善加的冠車出現在稅媽上。": "那魯加的冠軍出現在戰場上。",
+        "那魯加的冠車拾退了。": "那魯加的冠軍撤退了。",
+        "出現在載場上。": "那魯加的冠軍出現在戰場上。",
+        "部善加的冠車撒跑了。": "那魯加的冠軍撤退了。",
+        "巴帶博蔬夫人開始華信顯盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
+        "明始單信置盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
+        "確始幸偏置盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
+        "巴角博進天人相藥下一次而消失了。": "巴爾博薩夫人相約下一次而消失了。",
+        "巴帶博蔬夫人相的下一次而": "巴爾博薩夫人相約下一次而消失了。",
+        "破若斯的斤候除長在要空周菌補袍。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "除長在要空周圍律徊。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波若斯的廳候度長在要宰周圍律犯。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波若斯的斥候除長在要空周圍徘。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "除長演逃了。": "巴爾博薩夫人相約下一次而消失了。",
+        "亡壺的追家者，正在亞丁城壘地下監熱排袍": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "，正在亞丁城壘地下監擬徘很。": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "亡壺的迫疑者，在亞丁城壘地下監獄失去了": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "解除了擊判者拉用修的長久封印。，": "解除了審判者拉馬修的長久封印。",
+        "拉用修的長久封印。": "解除了審判者拉馬修的長久封印。",
+        "解除了垂判者拉用修的長久封印。，": "解除了審判者拉馬修的長久封印。",
+        "密判者拉馬修陷人了長久的睡眠。": "審判者拉馬修陷入了長久的睡眠。",
+        "陷入了長久的睡眠。": "審判者拉馬修陷入了長久的睡眠。",
+        "蜥娛王正在等待挑戟。": "蜥蜴王正在等待挑戰。",
+        "蜥銀王正在等待挑載": "蜥蜴王正在等待挑戰。",
+        "新絮王正在等待機": "蜥蜴王正在等待挑戰。",
+        "蜥端主正在等待挑稅": "蜥蜴王正在等待挑戰。",
+        "蜥王落敗了。": "蜥蜴王落敗了。",
+        "飢的頭目在卡司特羣落出現了。": "飢餓的頭目在卡司特群落出現了。",
+        "機信的頭自在卡司特羣落出": "飢餓的頭目在卡司特群落出現了。",
+        "巴帶博蔬夫人陽始率信算盛的院費。G": "巴爾博薩夫人開始準備豐盛的晚餐。",
+        "巴帶博蔬夫人用始華偏嬰盛的晚費。": "巴爾博薩夫人開始準備豐盛的晚餐。",
+        "巴帶博薩夫人相的下一次而消失了。": "巴爾博薩夫人相約下一次而消失了。",
+        "飛能羣出現在能之谷": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波若斯的廳候除長在要室周圍排範。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波巖斯的斤候除長在要全周圍補犯。中小": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波巖斯的斥候羣長在要空周國補包。中個": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波若斯的斥候除長在要密周固律泡。": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波巖斯的廳候除長在要全周國補他。，": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "波巖斯的斥候除長激逃了。": "波若斯的斥後隊長潰逃了。",
+        "波若斯的斥候除長在要塞周圖徘徊。C.": "波若斯的斥侯隊長在要塞周圍徘徊。",
+        "升起了紅月。": "悲哀森林上方升起了紅月。",
+        "消失了。": "紅月失去力量消失了。",
+        "漸然王落敗了。": "蜥蜴王落敗了。",
+        "蜥王落了": "蜥蜴王落敗了。",
+        "蜥端王正在等待挑稅。": "蜥蜴王正在等待挑戰。",
+        "待挑": "蜥蜴王正在等待挑戰。",
+        "新架主正在等待挑書": "蜥蜴王正在等待挑戰。",
+        "待挑靴。": "蜥蜴王正在等待挑戰。",
+        "亡壺的追聚者，在亞丁城堡地下監擬失去了": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。",
+        "，在亞丁城堡地下監獄失去了餐": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。",
+        "亡壺的迫者，正在亞丁城堡地下監擬徘犯。": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "亡盤的迫餐者，正在亞丁城至地下蓋擬徘很，": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "，正在亞丁城壘地下監擬徘他。C": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
+        "拉馬修的長久封印。，": "解除了審判者拉馬修的長久封印。",
+        "伐了。": "飛龍群遭到討伐了。",
+        "可吐也的大光術前出面特籤奴家了。": "阿吐巴的大咒術師出面狩獵奴隸了。",
+        "阿吐巴的大咒術師出面特登奴裁了。可": "阿吐巴的大咒術師出面狩獵奴隸了。",
+        "阿吐巴的大咒術階逃走了。": "阿吐巴的大咒術師逃走了。",
+        "可吐巴的大咒術前出面特蜜奴載了。心": "阿吐巴的大咒術師逃走了。",
+        "術師逃走了，": "阿吐巴的大咒術師逃走了。",
+        "術每逃走了。": "阿吐巴的大咒術師逃走了。",
+        "居殺者莫利提亞開始導我目碼。": "屠殺者莫利提亞開始尋找目標。",
+        "居教老頁利提亞開始好找目機": "屠殺者莫利提亞開始尋找目標。",
+        "風稅者賣利提亞開始子找目機": "屠殺者莫利提亞開始尋找目標。",
+        "居救者英利提亞開始尊找目紙": "屠殺者莫利提亞開始尋找目標。",
+        "蜥竭王落敗了。": "蜥蜴王落敗了。",
+        "屠殺者莫利提亞開始尊找目糕。": "屠殺者莫利提亞開始尋找目標。",
+        "居殺若利提亞開始尋找自攝。": "屠殺者莫利提亞開始尋找目標。",
+        "居教者莫利提亞開始尋找目攝。": "屠殺者莫利提亞開始尋找目標。",
+        "居救着莫利提亞開始尊找目，可": "屠殺者莫利提亞開始尋找目標。",
+        "部魯加的冠軍撒退了。": "那魯加的冠軍撤退了。",
+        "居毅者莫利提亞被淨化而消失了，雙": "屠殺者莫利提亞被淨化而消失了。",
+        "屠殺者莫利提亞開始導找自攝": "屠殺者莫利提亞開始尋找目標。",
+        "居牧老莫利提亞開始承我自褲": "屠殺者莫利提亞開始尋找目標。",
+        "居教者莫利提亞開始享找自熱。": "屠殺者莫利提亞開始尋找目標。",
+        "居投若英利提亞陽貼尊找目袋": "屠殺者莫利提亞開始尋找目標。",
+        "風教老英利提亞開始子我目桶": "屠殺者莫利提亞開始尋找目標。"
     },
-    {
-      "name": "克特",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "18:00"
-      ],
-      "spawn_keywords": [
-        "克特",
-        "出現"
-      ],
-      "death_keywords": [
-        "克特",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "阿勒尼亞",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "18:00"
-      ],
-      "spawn_keywords": [
-        "阿勒尼亞",
-        "出現"
-      ],
-      "death_keywords": [
-        "阿勒尼亞",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "古代巨人",
-      "type": "fixed",
-      "days": [
-        5,
-        6
-      ],
-      "fixed_times": [
-        "18:00"
-      ],
-      "spawn_keywords": [
-        "古代巨人",
-        "出現"
-      ],
-      "death_keywords": [
-        "古代巨人",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "巫師",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "18:15"
-      ],
-      "spawn_keywords": [
-        "巫師",
-        "出現"
-      ],
-      "death_keywords": [
-        "巫師",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "被遺忘者阿爾斯卡利亞",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "18:15"
-      ],
-      "spawn_keywords": [
-        "被遺忘者阿爾斯卡利亞",
-        "阿爾斯卡利亞",
-        "出現"
-      ],
-      "death_keywords": [
-        "被遺忘者阿爾斯卡利亞",
-        "阿爾斯卡利亞",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "死亡",
-      "type": "fixed",
-      "days": [
-        1,
-        3
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "死亡",
-        "出現"
-      ],
-      "death_keywords": [
-        "死亡",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "古拉",
-      "type": "fixed",
-      "days": [
-        2,
-        4
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "古拉",
-        "出現"
-      ],
-      "death_keywords": [
-        "古拉",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "巨蟻女皇",
-      "type": "fixed",
-      "days": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "巨蟻女皇",
-        "出現"
-      ],
-      "death_keywords": [
-        "巨蟻女皇",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "墮落",
-      "type": "fixed",
-      "days": [
-        5
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "墮落",
-        "出現"
-      ],
-      "death_keywords": [
-        "墮落",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "惡魔",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "惡魔",
-        "出現"
-      ],
-      "death_keywords": [
-        "惡魔",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "哈汀",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "哈汀",
-        "出現"
-      ],
-      "death_keywords": [
-        "哈汀",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "卡爾圖藍",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "18:30"
-      ],
-      "spawn_keywords": [
-        "卡爾圖藍",
-        "卡爾圖蘭",
-        "出現"
-      ],
-      "death_keywords": [
-        "卡爾圖藍",
-        "卡爾圖蘭",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "扭曲的傑尼斯女王",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:00"
-      ],
-      "spawn_keywords": [
-        "扭曲的傑尼斯女王",
-        "扭曲傑尼斯女王",
-        "出現"
-      ],
-      "death_keywords": [
-        "扭曲的傑尼斯女王",
-        "扭曲傑尼斯女王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "死亡的殭屍王",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:00"
-      ],
-      "spawn_keywords": [
-        "死亡的殭屍王",
-        "出現"
-      ],
-      "death_keywords": [
-        "死亡的殭屍王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "殘酷的艾莉絲",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:00"
-      ],
-      "spawn_keywords": [
-        "殘酷的艾莉絲",
-        "出現"
-      ],
-      "death_keywords": [
-        "殘酷的艾莉絲",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "不信的幻象眼魔",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:15"
-      ],
-      "spawn_keywords": [
-        "不信的幻象眼魔",
-        "不幸的幻象眼魔",
-        "出現"
-      ],
-      "death_keywords": [
-        "不信的幻象眼魔",
-        "不幸的幻象眼魔",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "地獄的黑豹",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:15"
-      ],
-      "spawn_keywords": [
-        "地獄的黑豹",
-        "出現"
-      ],
-      "death_keywords": [
-        "地獄的黑豹",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "黑暗的騎士范德",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:15"
-      ],
-      "spawn_keywords": [
-        "黑暗的騎士范德",
-        "出現"
-      ],
-      "death_keywords": [
-        "黑暗的騎士范德",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "恐怖的吸血鬼",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:30"
-      ],
-      "spawn_keywords": [
-        "恐怖的吸血鬼",
-        "恐怖吸血鬼",
-        "出現"
-      ],
-      "death_keywords": [
-        "恐怖的吸血鬼",
-        "恐怖吸血鬼",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "不死的木乃伊王",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:30"
-      ],
-      "spawn_keywords": [
-        "不死的木乃伊王",
-        "出現"
-      ],
-      "death_keywords": [
-        "不死的木乃伊王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "不滅的巫妖",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:30"
-      ],
-      "spawn_keywords": [
-        "不滅的巫妖",
-        "出現"
-      ],
-      "death_keywords": [
-        "不滅的巫妖",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "傲慢的烏格奴斯",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "傲慢的烏格奴斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "傲慢的烏格奴斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "黑色亡靈萊奧斯",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "黑色亡靈萊奧斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "黑色亡靈萊奧斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "死亡騎士",
-      "type": "fixed",
-      "days": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "死亡騎士",
-        "出現"
-      ],
-      "death_keywords": [
-        "死亡騎士",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "漆黑的死亡騎士",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "漆黑的死亡騎士",
-        "出現"
-      ],
-      "death_keywords": [
-        "漆黑的死亡騎士",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "鑽石高崙",
-      "type": "fixed",
-      "days": [
-        1
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "鑽石高崙",
-        "出現"
-      ],
-      "death_keywords": [
-        "鑽石高崙",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "船長卡利索",
-      "type": "fixed",
-      "days": [
-        2
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "船長卡利索",
-        "出現"
-      ],
-      "death_keywords": [
-        "船長卡利索",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "疾風的巨大飛龍",
-      "type": "fixed",
-      "days": [
-        3
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "疾風的巨大飛龍",
-        "出現"
-      ],
-      "death_keywords": [
-        "疾風的巨大飛龍",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "巨大蜈蚣",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "巨大蜈蚣",
-        "出現"
-      ],
-      "death_keywords": [
-        "巨大蜈蚣",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "大黑長者",
-      "type": "fixed",
-      "days": [
-        5
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "大黑長者",
-        "出現"
-      ],
-      "death_keywords": [
-        "大黑長者",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "狂風的夏斯奇",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "19:45"
-      ],
-      "spawn_keywords": [
-        "狂風的夏斯奇",
-        "出現"
-      ],
-      "death_keywords": [
-        "狂風的夏斯奇",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "憤怒的/兇惡的飛龍王",
-      "type": "fixed",
-      "days": [
-        3,
-        5
-      ],
-      "fixed_times": [
-        "20:00"
-      ],
-      "spawn_keywords": [
-        "飛龍王",
-        "出現"
-      ],
-      "death_keywords": [
-        "飛龍王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "古代守護者",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "20:00"
-      ],
-      "spawn_keywords": [
-        "古代守護者",
-        "出現"
-      ],
-      "death_keywords": [
-        "古代守護者",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "亞力安王",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "20:00"
-      ],
-      "spawn_keywords": [
-        "亞力安王",
-        "出現"
-      ],
-      "death_keywords": [
-        "亞力安王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "巨大牛人",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "20:00"
-      ],
-      "spawn_keywords": [
-        "巨大牛人",
-        "出現"
-      ],
-      "death_keywords": [
-        "巨大牛人",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "自警團長馬托爾",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "fixed_times": [
-        "20:30"
-      ],
-      "spawn_keywords": [
-        "自警團長馬托爾",
-        "出現"
-      ],
-      "death_keywords": [
-        "自警團長馬托爾",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "不死鳥",
-      "type": "fixed",
-      "days": [
-        0,
-        1,
-        3,
-        5
-      ],
-      "fixed_times": [
-        "20:30"
-      ],
-      "spawn_keywords": [
-        "不死鳥",
-        "出現"
-      ],
-      "death_keywords": [
-        "不死鳥",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "塔坤",
-      "type": "fixed",
-      "days": [
-        2,
-        4,
-        6
-      ],
-      "fixed_times": [
-        "20:30"
-      ],
-      "spawn_keywords": [
-        "塔坤",
-        "出現"
-      ],
-      "death_keywords": [
-        "塔坤",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "歐西里斯",
-      "type": "fixed",
-      "days": [
-        3
-      ],
-      "fixed_times": [
-        "20:30"
-      ],
-      "spawn_keywords": [
-        "歐西里斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "歐西里斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "傑弗雷庫",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "20:30"
-      ],
-      "spawn_keywords": [
-        "傑弗雷庫",
-        "出現"
-      ],
-      "death_keywords": [
-        "傑弗雷庫",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "暗殺軍王史雷佛",
-      "type": "fixed",
-      "days": [
-        1,
-        2
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "暗殺軍王史雷佛",
-        "出現"
-      ],
-      "death_keywords": [
-        "暗殺軍王史雷佛",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "冥法軍王海露拜",
-      "type": "fixed",
-      "days": [
-        1,
-        2
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "冥法軍王海露拜",
-        "出現"
-      ],
-      "death_keywords": [
-        "冥法軍王海露拜",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "魔獸軍王巴蘭卡",
-      "type": "fixed",
-      "days": [
-        1,
-        2
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "魔獸軍王巴蘭卡",
-        "出現"
-      ],
-      "death_keywords": [
-        "魔獸軍王巴蘭卡",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "法令軍王蕾雅",
-      "type": "fixed",
-      "days": [
-        1,
-        2
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "法令軍王蕾雅",
-        "出現"
-      ],
-      "death_keywords": [
-        "法令軍王蕾雅",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "亡靈可利波斯",
-      "type": "fixed",
-      "days": [
-        1,
-        2
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "亡靈可利波斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "亡靈可利波斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "狂神夜",
-      "type": "fixed",
-      "days": [
-        3
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "狂神夜",
-        "出現"
-      ],
-      "death_keywords": [
-        "狂神夜",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "霧華",
-      "type": "fixed",
-      "days": [
-        3
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "霧華",
-        "出現"
-      ],
-      "death_keywords": [
-        "霧華",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "前哨基地隊長巴爾加勒",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "前哨基地隊長巴爾加勒",
-        "巴爾加勒",
-        "出現"
-      ],
-      "death_keywords": [
-        "前哨基地隊長巴爾加勒",
-        "巴爾加勒",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "暴走的貝格拉斯",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "暴走的貝格拉斯",
-        "貝格拉斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "暴走的貝格拉斯",
-        "貝格拉斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "血腥龍",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "血腥龍",
-        "出現"
-      ],
-      "death_keywords": [
-        "血腥龍",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "法利昂",
-      "type": "fixed",
-      "days": [
-        5
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "法利昂",
-        "出現"
-      ],
-      "death_keywords": [
-        "法利昂",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "艾奇德娜",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "艾奇德娜",
-        "出現"
-      ],
-      "death_keywords": [
-        "艾奇德娜",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "鐮刀死神",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "鐮刀死神",
-        "出現"
-      ],
-      "death_keywords": [
-        "鐮刀死神",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "支配的先知",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "支配的先知",
-        "出現"
-      ],
-      "death_keywords": [
-        "支配的先知",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "[傳統] 克特",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "[傳統] 克特",
-        "[傳統]克特",
-        "克特",
-        "出現"
-      ],
-      "death_keywords": [
-        "[傳統] 克特",
-        "[傳統]克特",
-        "克特",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "[傳統] 巴風特",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "21:00"
-      ],
-      "spawn_keywords": [
-        "[傳統] 巴風特",
-        "[傳統]巴風特",
+    "excluded_messages": [
+        "在望虛的裂痘第1屠雅得了",
+        "[除員]慌焰飽哮虎覆得了安歐林的痕1個。C",
+        "透通美身派溫獲得了",
+        "獨得了每",
+        "得了母",
+        "[除員]爆焰飽哮虎雅得了穿致林的痕練1個。心，",
+        "殖得了 年",
+        "在",
+        "[除員]爆焰飽哮虎覆得了被侵觸的地擬犬",
+        "的尾巴1個。",
+        "在界#得了",
+        "在.了世#得了",
+        "個",
+        "[除員]爆焰飽哮虎覆得了武器魔法捲軸1",
+        "1",
+        "雅得了",
+        "G",
+        "[除員】慌焰飽哮虎雅得了等歐林的痕1個。G",
+        "獲得了帶",
+        "[除員]烈咬鯊覆得了等歐林的痕練1個。礦",
+        "聖痕教學完成詩，武器將合解除穿",
+        "請工新穿就原本使用中的武器後再連行造戴",
+        "孤得了",
+        "影",
+        "影。",
+        "得了每",
+        "吞之庭院入口探險中娃娃的力所剩無裝了。",
+        "[除員]烈蚊鯊雅得了力量之釐1個。L",
+        "[除負]燒焰飽哮虎覆得了歐林的痕1個",
+        "[除員]燒焰飽哮虎覆得了力量之座1",
+        "個。",
+        "[除員]烈咬座藏孤得了研致林的痕1個。",
+        "【除員]慌焰飽哮虎雅得了鮮皮羊1個。",
+        "透退裝身派遣孤得了",
+        "清重新穿就原本使用中的武器愛再追行造獻",
+        "Ty",
+        "[除員]燒焰飽哮虎孤得了餐皮1個。",
+        "狂得了莓",
+        "[除員]烈咬座然殖得了力量之座1個。",
+        "【除員】烈咬座然覆得了歐林的痕1假",
+        "【除員]爆焰飽哮虎覆得了被侵被的地擬犬",
+        "的尾巴：1個。",
+        "在的效合山服孤得了",
+        "在志了地置案心展雅得了",
+        "小",
+        "堅痕教學完成詩，武器將合解除穿藏",
+        "請重新穿就原本使用中的武器後再追行通感",
+        "Yulule:",
+        "HiNet淘真",
+        "獲得了每",
+        "獲得了黃金蛋1個。",
+        "【除員]端焰哮虎覆得了等歐林的痕1個。",
+        "催得了",
+        "得了致林的痕球1個。",
+        "推得了事",
+        "就歐林的痕練1個",
+        "[除員】烯焰飽哮虎覆得了致林的痕1個。",
+        "【除員】烈咬薇孤得了致林的痕鉢1個。",
+        "[除員]烈咬鯊得了歐林的痕1個。C",
+        "獲得了力量碎片",
+        "1個",
+        "3個。",
+        "雅得了乾柒的肉·.808個。",
+        "雅得了黃",
+        "【除員]焰咆哮虎覆得了詩間捕充石：古",
+        "魯丁地盒（1小詩）1個",
+        "得了好詩間桶充石：古魯丁地藍（1小特）1",
+        "得了黃金蛋1個。",
+        "好友樹蛙藍教頭已登入。",
+        "每丁地盛（1小持）1個",
+        "獲得了力量之1個。",
+        "雅得了力量之座",
+        "得了力重之醫",
+        "獲得了七花",
+        "1個。",
+        "Lineage",
+        "孩得了",
+        "獲得了鳥",
+        "獲得了黃金端蛋1個。",
+        "雅得了致林的痕1個",
+        "[除員]烈咬鯊得了力量之1個。",
+        "【除員］燥焰咆哮虎覆得了致林的痕1個。",
+        "得了力量之：.1個。",
+        "哮虎覆得了歐林的痕1個。",
+        "端殖得了力量之1個",
+        "微得了微林藥痕1個",
+        "攝得了改林藥浪1個",
+        "[除員】端焰飽哮虎α得了餐致林的痕球1個。L",
+        "崔得了致林的痕1個",
+        "[除員]慌焰飽哮虎覆得了等改林的痕1個。C",
+        "獲得了金蛋1個。",
+        "【除員]燥焰飽哮虎覆得了被侵蝕的地獄犬",
+        "覆得了舒被役的地犬的尾巴1個。",
+        "【除員］波加曼雅得了琴",
+        "【除員】烯焰飽哮虎雅得了送致林的痕練1個。",
+        "孩得了好黃金端蛋1個。",
+        "覆得了歐林的痕球1個。",
+        "的尾巴",
+        "【除員]波加曼覆得了致林的痕1個。",
+        "得了鮮歐林的痕球1個。",
+        "[除員］烈咬鯊覆得了致林的痕1個",
+        "【除員】烈咬然覆得了改林的痕1個。",
+        "得了好蚤金竭蛋1個。",
+        "[除員]烈蚊座然孤得了力量之西母1個。小",
+        "【除員]烈咬座然雅得了家力量之座變1個。",
+        "[除員】波加曼覆得了致林的痕1個。",
+        "[除員]烯焰哮虎蕉得了致林的痕練1個",
+        "假具】波加曼孩得了力量之西1個",
+        "雅得了致林的痕練1個",
+        "[除員]波加曼覆得了妥力量之1個。",
+        "得了黃金端蛋1個。",
+        "覆得了力量之歷，1個。",
+        "【除員】爆餡咆哮虎覆得了致林的痕1個。C",
+        "1晝得",
+        "7*",
+        "1展得",
+        "了*",
+        "=2",
+        "在者",
+        "L",
+        "了妥",
+        "了￥",
+        "了",
+        "獲得了蚤金蛋1個。",
+        "CP",
+        "1P",
+        "孩得了甲法卷：1個。",
+        "獲得了力量之座",
+        "得了派這圖木刻人偶（一般）1個。",
+        "9個。",
+        "得了勇敢桑水",
+        "8個。",
+        ".：",
+        "獲得了黃金端蛋1個",
+        "得了力量之座，1個。",
+        "女皇白色兵蛙",
+        "在空成的餐第1最推得了",
+        "【除員]爆焰咆哮虎覆得了玻假的地擬犬",
+        "覆得了做林的痕沐1個。",
+        "得了",
+        "肉疆奧積種珠",
+        "肉量奧精種珠",
+        "專",
+        "的旅環1個。",
+        "龍之谷。",
+        "內誼輿精種珠",
+        "肉醴奧精種珠",
+        "孤得了致林的痕1個。",
+        "然殖得了歐林的痕1個。C",
+        "【除員]烈咬然孤得了致林的痕1個。",
+        "【除員]波加曼覆得了被役蝕的地犬的尾",
+        "巴.1個。",
+        "的地犬的尾巴1個。C",
+        "在伊鏡到屬地盜第1脣雅得了",
+        "在伊儲至廚均盜第1脣雅得了",
+        "[除員]波加曼覆得了致林的痕1個。",
+        "的痕球1個。",
+        "獲得了贊醒書碎片",
+        "【除員】烯焰飽哮虎覆得了致林的痕練1個。",
+        "[除員]波加曼孤得了力量之歷1個。",
+        "獲得了金端蛋1個。",
+        "覆得了歐林的痕鉢1個。",
+        "山",
+        "孤得了亡者的牙曲，1個。",
+        "【除員】波加曼覆得了鮮武器質法卷鞋1個。",
+        "【除員]烈咬鯊得了致林的痕1個。",
+        "【假員】端焰跑哮虎殖得了致林的痕1個",
+        "[除員】烈蚊座然雅得了等致林的痕1個。C",
+        "【除員】燥焰飽哮虎覆得了致林的痕練1個。",
+        "[除員]烈咬鯊覆得了致林的痕1個。",
+        "假具廠燒焰跑哮虎雅得了肉遊料個",
+        "肉謐奧精種珠",
+        "肉具精種珠",
+        "肉醴奧積種珠",
+        "孩得了甲法卷鞋，1個。",
+        "孤得了能之珍珠.2個。",
+        "孤得了勇敢桑水",
+        "8個",
+        "孤得了蚤金蛋1個。",
+        "硬帶.",
+        "之磨·.8個。",
+        "雅得了卡片硬帶",
+        "14個",
+        "的滾環1個。",
+        ".1個",
+        "之座.8個",
+        "孤得了一般分析完裏箱.1個。",
+        "50個",
+        "孤得了舒",
+        "一",
+        "一般凳身卡片.1個。",
+        "孤得了黑轉士圖致士1個。",
+        "孤得了亞丁愛典道書",
+        "孤得了咒活硬帶",
+        "100個",
+        "孤得了卡片硬帶",
+        "1.000個。",
+        "獲得了蚤金端蛋1個。",
+        "獲得了白的背，1個。",
+        "：1個。",
+        "【除員]燥焰飽哮虎覆得了汗染的疑甲碎",
+        "【除員】波加曼雅得了致林的痕1個。",
+        "孤得了染的疑甲碎片·1個。",
+        "孩得了每",
+        "孤得了莓",
+        "得了刻印獎身梭卡片箱1個。",
+        "孤得了古代再能桑：1個",
+        "雅得了[樓冠]修境轉士身卡片1個。",
+        "拒、",
+        "10E、",
+        "得了黃",
+        "孤得了[袋]高身卡片1個。",
+        "得了白的背",
+        "孤得了贊醒書碎片·.1個。",
+        "孤得了覺醒書碎片",
+        "2個。",
+        "鳥",
+        "獲得了",
+        "得了鮮亞丁愛典道書",
+        "16個。",
+        "1、",
+        "孤得了象牙塔證身符碎片",
+        "[除員]波加曼孤得了力量碎片母1個。",
+        "碎片",
+        "孤得了光滑的釣魚箱!！I",
+        "般裝身校築硬帶",
+        "般美身梭超硬帶",
+        "孤得了一般獎身梭硬帶",
+        "推得了帶",
+        "獲得了蛋金端蛋1個。",
+        "獲得了白端的背",
+        "得了致林的痕1個。",
+        "獲得了最高極成長桑水：",
+        "5個。G，",
+        "得了刻印裝身袋短卡片箱1個。",
+        "覆得了[梭築]球供勒希裝身卡片1個。",
+        "[除員]烈咬然孤得了力量之1個。",
+        "得了力量之歷。1個。",
+        "覆得了一般登身接硬簾·.1個。C",
+        "效能",
+        "【除員】波加曼覆得了被役被的地犬的尾",
+        "了力量之1個口",
+        "擬犬的尾巴1個",
+        "得了皮1個",
+        "端孤得了皮羊1個。L",
+        "[除員】波加曼覆得了銀怪的銀淚1個。",
+        "的跟淚.1個",
+        "【除員】波加曼雅得了資力量之西母1個。",
+        "之惡：1個。",
+        "[除員]波加曼覆得了力量之1個。",
+        "雅得了黃金蛋1個。",
+        "孩得了美金端蛋1個。",
+        "之歷.1個。",
+        "之要：1個",
+        "覆得了好黃金端蛋1個。",
+        "[除員】烯焰咆哮虎覆得了力量之歷1",
+        "哮虎覆得了力量之歷1",
+        "妖魔城壘守證塔派遣中有死亡的除員。！",
+        "[除員]波加曼覆得了力量碎片1個。",
+        "碎片：1個。",
+        "哮虎覆得了改林的痕1個。C.",
+        "覆得了致林的痕味1個。",
+        "碎片·.1個",
+        "[塔派遣中除員的力所剩無裝",
+        "【除員］烯焰咆哮虎覆得了皮羊1個。",
+        "哮虎得了皮羊1個。",
+        "[除員】波加曼覆得了鮮致林的痕1個。",
+        "的球1個。",
+        "[除員]波加曼孤得了汗染的疑甲碎片1",
+        "1碎片·1個",
+        "【除員]烈咬鯊得了致林的痕1個",
+        "[除員]波加曼得了",
+        "【除員］波加曼雅得了",
+        "[除員]烈咬然孤得了皮羊1個。",
+        "孤得了皮羊1個。",
+        "獲得了力量之歷1個",
+        "雅得了聯力量之座：：1個",
+        "孤得了於染的疑甲碎片",
+        "：.1個。",
+        "片1個。",
+        "哮虎雅得了汗染的疑甲碎",
+        "[除員】烯焰飽哮虎孤得了致林的痕練1個。",
+        "[得了歐林的痕1個。",
+        "[得了改林的痕1個。",
+        "【除員】端焰咆哮虎雅得了致林的痕1個。",
+        "妖質城壘內城源遺中除員的證力所刺無濺了。",
+        "孩得了送力量之1個",
+        "孤得了黃金端蛋1個。",
+        "妖魔城壘內城派遣中除員的力所剩無了。",
+        "：人",
+        "名：",
+        "[8: 3x] 2.:0",
+        "9",
+        "孤得了每",
+        "妖魔城堡內城派遣中除員的力所剩無裝了。礦，",
+        "天名9十密集091貓",
+        "名式安特09",
+        "醫名勇士[安特09】我得了每白全客，",
+        "醫名勇士[安特09]得了自衣死亡精士，D",
+        "得了帶",
+        ".",
+        "得了羣",
+        "我得了",
+        "端殖得了",
+        "[除員]烈文墜然孤得了",
+        "[除員】烈咬座端孤得了缺",
+        "韭然殖得了",
+        "雅得了莓",
+        "[除員]烈蚊座藏推得了",
+        "[除員]烈文墊鯊覆得了",
+        "覆得了送",
+        "C",
+        "端獲得了力量之歷1個。",
+        "孤得了力最之",
+        "覆得了勤",
+        "【除員]烈咬嶄雅得了力之座1個。",
+        "雅得了着",
+        "獲得了力量之",
+        "殖得了莓",
+        "4",
+        "[ -- 0外素小哥o] 蛇三,20",
+        "11.",
+        "837418",
+        "[除員]烈咬籌孤得了餐匠人的碩飾1",
+        "非藏得了匠人的顧飾1",
+        "獲得了匠人的顏飾",
+        "得了匠人的頸飾，1個。",
+        "雅得了鳥",
+        "了受",
+        "：",
+        "了每",
+        "在：",
+        "[除員] 烈咬墊鯊獲得了等力正之座魯1個中",
+        "獲得了餐力至之：1個。",
+        "獲得了莓",
+        "【除員]爆焰咆哮虎得了力量之1",
+        "[除員]  烯焰飽哮虎雅得了 力量之歷 1",
+        "獲得了餐力之",
+        "【除員】燒焰哮虎孤得了力量之座",
+        "哮虎覆得了力量之座1",
+        "[除員]爆焰飽哮虎覆得了力量之座1",
+        "獲得了力錄之",
+        "G小",
+        "雅得了帶",
+        "了6",
+        "了章",
+        "了莓",
+        "握得了餐刀量之盤1個",
+        "得了鮮力量之1個",
+        "孤得了力星之",
+        "孤得了力要",
+        "哮虎獲得了力量之座1",
+        "準得了",
+        "典業",
+        "中",
+        "了種的勾玉1個。",
+        "購亞丁度典造香",
+        "預得了撕酸的亞丁度典造！1",
+        "蔭離南髪身卡片 祕",
+        "甬茁髪身卡片祕",
+        "報得了櫥毅的亞丁度典！單1但",
+        "南嬰南髪身卡片 爭",
+        "摧得了櫥敢的亞丁版",
+        "孤得了撕毀的亞丁廢典",
+        "高村共空城探除中娃娃的順力所到年",
+        "得了力至之",
+        "否村若城探塗中娃娃的力所到無裝了。Q，",
+        "獲得了餐力量之要：1個",
+        "慧耳動",
+        "高村注疫城探漿中娃娃的爲所刺無裝了。",
+        "D",
+        "慧耳玩",
+        "-11",
+        "三名勇十[艾利01在沉汽的美完貓得了",
+        "慧耳項,",
+        "名勇士[艾利04]在沉激的寺院徵得了",
+        "我得了櫥毀的亞",
+        "批得了撕毀的",
+        "孤得了撕毀的亞丁廢典驗！",
+        "醫名勇士[甘特08]孤得了粵卡蒲醫南·口",
+        "的包王1個、到",
+        "的勾王1低、",
+        "醫名勇士惟特08]得了號卡莆醫西.口",
+        "【除員]波加曼覆得了力至之座1個。",
+        "之歷1個",
+        "曼獲得了力量之座1個。",
+        "雅得了穿力墜之：1個",
+        "醫名9士[金制01]在徐第",
+        "好徵得了修行",
+        "印",
+        "孤得了盛甲魔法卷鞋",
+        "我得了部之",
+        "美身派遺覆得了",
+        "還退美身派道覆得了送，戲",
+        "遠進美身派退獨得了",
+        "美身派遣雅得了送銀設",
+        "遠過類身訴遣獨得了",
+        "透過身派溫覆得了",
+        "雅得了 每",
+        "G八",
+        "風木城堡守理塔派遣中有死亡的解員。)",
+        "風木城壘守蓬塔源遣中有死亡的除員。",
+        "國木城堡守蓬塔派遭中有死亡的除員，中",
+        "塔源遺中有死亡的除員。小",
+        "了號",
+        "覆得了銀碎的高盜破片·1個。C",
+        "提升",
+        "醫名勇士[肯特0】在馳就得了黑培拾",
+        "需培精",
+        "論站圈推得了：",
+        "名9士甘特06】",
+        "水品（君糕妮升）",
+        "匡名勇士【甘特]在能能圈徵得了黑培秸",
+        "1但可",
+        "雅得了碎的高破片",
+        "[除員]波加曼覆得了等破碎的高備破片1",
+        "雅得了接很碎藥高盜玻片",
+        "[除員]烈咬座然獲得了力量之座1個。，",
+        "得了力量之",
+        "【除員]烈咬墊然覆得了力至之座1個。9",
+        "的水品：1個",
+        "[除員]波加量得了高的水品1個。",
+        "醫名勇士[帕格051的質法娃娃探除能之谷訊",
+        "盜，孤得了必染血的忘南幸玩裝娃娃卡片喜、",
+        "監，攝得了染血的病謝喜聞法鞋娃卡片電",
+        "名兩士拍格05的質法娃娃探緊配之谷",
+        "盜.孤得了必染血防扇罰喜瑞法娛娃卡片換·",
+        "拉已登入",
+        "可多拉已登入。",
+        "MTWN",
+        "G1",
+        "水品",
+        "殖得了",
+        "攝得了",
+        "推得了部",
+        "得了年",
+        "在是丁做界得了",
+        "[解員]烈咬座端得了鮮人的頑飾1",
+        "得了匠人的頭飾1",
+        "妖魔城堂守亞塔派遣中有死亡的除員。",
+        "1個。G",
+        "獲得了因罐就利品箱",
+        "在了做界雅得了",
+        "雅得了鮮罐致利品箱",
+        "覆得了送因罐鞋利品箱",
+        "香之庭院入口探途中有死亡的娃難。",
+        "覆得了因耀鞋利品箱_1個。G",
+        "得了耀鞋利品箱",
+        "孤得了致事最高板結1個。",
+        "獲得了致手最高極精員",
+        "孤得了力量之歷3個。",
+        "獲得了教事最高極精包",
+        "獲得了教事最高級精題1個。",
+        "獲得了每力量之座5個。",
+        "獲得了亞丁世界理身符碎片1個",
+        "雅得了撕毀的亞丁典經書1個。C",
+        "孤得了抵毀的亞丁座典涇書1個。",
+        "狐得了",
+        "春之庭院入口探險中娃娃的力所剩無了。1",
+        "41",
+        "孤得了匠人的顧飾",
+        "得了破碎的高玻片",
+        "端雅得了鮮碎的高端玻片",
+        "1低",
+        "[除員]烈咬墊然攝得了鮮破碎的高盜破片",
+        "獲得了玻碎的高破片",
+        "然孤得了鮮依碎的高制玻片",
+        "得了垂照戟利品箱，1個。小",
+        "攝得了做慢之培致利品箱",
+        "雅得了蘋盟致利品箱",
+        "完孤得了",
+        "覆得了玻碎的高備破片1個。！",
+        "春之庭充入口探凝中有死亡的難難。",
+        "得了帝國杞念帶",
+        "得了力平之",
+        "之座",
+        "吞之庭院入口探險中有死亡的娃娃。",
+        "[除員]波加量覆得了力量之座1個。1",
+        "[唯員]波加量覆得了等力至之座1低",
+        "1之願·",
+        "[除員]波加曼覆得了負欲的破碎盾牌-1",
+        "之燁",
+        "【除員]波加量覆得了妥貪慾的破碎盾]",
+        "[塔派遣中除員的力所利無線",
+        "[塔證通中除負的伽力所到點裝",
+        "得了力蘋之座：1個",
+        "死亡騎士在古各丁地蓋程難醒了：的",
+        "[除員]燒焰飽哮虎覆得了力量之度1",
+        "哮虎覆得了力量之要1",
+        "新1展得",
+        "監，孤得了",
+        "的廣法娃娃探險部之谷地",
+        "各丁地監提難醒了。",
+        "監。 孤得了部",
+        "的質法娃娃探除品之谷地",
+        "國",
+        "死亡騎士在古魯丁地監程型醒了",
+        "固",
+        "8脣得",
+        "8屋得",
+        "￥",
+        "法娃娃探險能之谷地藍，雅得",
+        "的航法娃娃探險之谷地蓋，覆得",
+        "了安",
+        "的魔法姓姓探險部之谷地監，覆得",
+        "了餐",
+        "各丁地監程建醒了C1",
+        "得了撕毀的亞丁典沒書1個。",
+        "了年",
+        "探險中有死亡的娃娃。",
+        "覆得了",
+        "振得了",
+        "狂得了",
+        "貓得了",
+        "孤得了撕毀的亞工愛典",
+        "1的高器片",
+        "[除員]波加量攝得了",
+        "舒玻碎的高益玻片",
+        "[除員]波加量獲得了鮮依碎3的高備被片1",
+        "孤得了撕致的亞丁愛典書1低",
+        "的高鑫玻片",
+        "鮮破碎的高篇晾片",
+        "電",
+        "得了抵毀的亞丁典造書1個。",
+        "狐得了強酷的然毛·：1個。",
+        "孤得了碰酷的照毛.11",
+        "孤得了（",
+        "在得了",
+        "死亡騎士的素魂回到男界，被封印起來了",
+        "q",
+        "死亡騎士的整說回到實界，被封印起來心，D",
+        "的",
+        "+",
+        "攝得了顯品",
+        "孤得了力量之歷",
+        "10個",
+        "得了帝園紀念帶.1個。",
+        "孤得了帝園紀念需",
+        "民口",
+        "束退覆得了",
+        "民",
+        "來跡得了",
+        "3信",
+        "大呢",
+        "呢",
+        "超5",
+        "置超",
+        "過而玻副除",
+        "器（7日）",
+        "娃娃卡篇",
+        "娃夢卡信",
+        "校鏡化。",
+        "醫名勇士[帕格]將橋香充技值",
+        "醫名勇士[帕格]將託賣克控堂",
+        "築化。",
+        "短化。",
+        "智樂@",
+        "光芒。",
+        "智星春",
+        "北",
+        "智慧香",
+        "二路",
+        "用",
+        "光芒",
+        "名",
+        "勤摩斯拳身卡片",
+        "勒庫斯港身卡片",
+        "勤庫斯差身卡片",
+        "勤車斯提房卡片",
+        "勇敢染",
+        "08",
+        "示",
+        "焰之習",
+        "焰之弓業",
+        "斯0得",
+        "！之",
+        "之速",
+        "35",
+        "3間",
+        "克佬斯業片卡片",
+        "天上鞋士",
+        "具數作祕坡",
+        "具裂作祕實",
+        "行賽 (版輪之店)",
+        "行賽 {監驗之活)",
+        "行賽（醫推之店）",
+        "套欲勤。",
+        "好友哈克品已登入",
+        "克諾斯推身卡片 事",
+        "克諾斯差",
+        "幻強化乘水3低2",
+        "spawn",
+        "tlme",
+        "320 to 3/0:",
+        "olls forwardby thiEXAcI coo",
+        "ime containr to",
+        "實斯特工餓",
+        "笑斯特工帶",
+        "隨武器到作祕落",
+        "法娃娃探除龍之谷地藍，孩得",
+        "大花孕伊享理",
+        "歐in天下（32)",
+        "好友哈克能已登入。",
+        "遠迅裝身派遣雅得",
+        "套欲功。",
+        "88000",
+        "勇士[帕格]移號",
+        "88,000",
+        "烈交墊筆",
+        "你手上可能有",
+        "0:27",
+        "大型巨人",
+        "人堂w法利昂",
+        "紫外親都",
+        "發活（）",
+        "亞死亡特士心",
+        "重死亡特士·",
+        "大牛人口",
+        "娃掛卡片",
+        "按掛娃卡片辦。口",
+        "強鑫卡片",
+        "捷迎早期",
+        "迷宮鉅福人",
+        "夢亞丁弓兵除長·購",
+        "（寒冰尖刺）",
+        "（賽冰尖刺",
+        "亞丁商圖",
+        "請稍候片刻。",
+        "皮士可多拉",
+        "邪惡通魚",
+        "正返回大海。",
+        "航物之森盜想骨",
+        "能之谷。物",
+        "立座5低。",
+        "代項續。",
+        "裂作祕笈。",
+        "餡包哮虎",
+        "黃巴風特品",
+        "洗滁海洋",
+        "【爆員]波加曼微得",
+        "巨大黑色婚",
+        "周圖樂子",
+        "便20低、",
+        "懿包汽水",
+        "都注瑪拉妖魔門",
+        "巨大歌吉",
+        "師鬥班。",
+        "歐吉酷榆兵",
+        "鏡耿詩鏡耿詩",
+        "堡俏評堡俏",
+        "陶瓷高器",
+        "假系20值、",
+        "每白夜巴風特",
+        "圖島勒庫斯",
+        "法利品手下",
+        "[除員]燒焰飽哮虎道得子",
+        "陶瓷高備",
+        "士迎身裙",
+        "塑其翠森其",
+        "親切撤盔",
+        "黑創士評",
+        "親切搬裂",
+        "冰原老虎",
+        "諮房勒庫斯",
+        "房勤座斯",
+        "圖後勒座斯",
+        "各自顏色",
+        "低福們概福們",
+        "堡俏堡俏醉",
+        "烈咬座藏",
+        "輸劣瓷報頭",
+        "遊泳池色",
+        "接圖烏勒庫斯",
+        "尚醉堡俏醉",
+        "概福們概福們",
+        "低福們館",
+        "圖房勒庫斯",
+        "親切撤亞",
+        "黑劍士運",
+        "劣藍教劣益",
+        "圖書館行功",
+        "上連身裙",
+        "紅威仕[審",
+        "迷宮追者",
+        "島勒庫斯",
+        "迷宮新鋁",
+        "廂物司機",
+        "鏡耿詩鏡膚詩",
+        "胡克價慈[宙斯02]",
+        "圖書管行功",
+        "燒焰咆哮虎",
+        "土運身裙",
+        "黑創士連身裙",
+        "網書館行",
+        "圖房勒座斯",
+        "堡俏薩堡俏",
+        "克佑斯能身卡片",
+        "蔬焰喫哮虎",
+        "耿時錯耿裝",
+        "特泳池公園",
+        "迷宮追人",
+        "堡俏睡堡俏醉",
+        "親切撤盈",
+        "邪惡短魚",
+        "混切摘亮",
+        "特鏡耿詩",
+        "古代項辣。",
+        "古代項鉢",
+        "圖島別庫斯",
+        "等味整堡【間02]",
+        "愉損們概福們",
+        "迷宮崇拜者",
+        "迷宮咒術師",
+        "永池公園",
+        "查散功。",
+        "黑創士運身裙",
+        "贛圖扁勒庫斯",
+        "捷戒指。",
+        "酒物司榜",
+        "暢烈膠些藏",
+        "有裂作祕笈",
+        "黑創士身裙",
+        "我餡跑話",
+        "網普站行功",
+        "我物司榜",
+        "較圖房勒座其",
+        "鍍圖房勒康期",
+        "泳池公園",
+        "黑創士運",
+        "最劣盜輸劣",
+        "刻人偶。",
+        "黑創士速身裙",
+        "親切撤壺",
+        "睡物司機",
+        "贛劣瓷報劣瓷",
+        "斯長範。",
+        "裂作祕發。",
+        "低福們性架",
+        "圖書站行功",
+        "黑制士運身裙",
+        "圖書館行坊",
+        "塑切撤盔",
+        "門悄福們",
+        "鏡耿詩耿詩",
+        "好友千面避役已登入。",
+        "迷宮追幅人",
+        "燒焰飽哮虎",
+        "盜輪劣瓷",
+        "露物司機",
+        "焰跑味虎",
+        "綠長脫明",
+        "威仕[宙斯07]",
+        "老虎開車[宙斯03]",
+        "飾品嬰能幫愛",
+        "餡飽哮虎",
+        "紅狼巴伯",
+        "流狼君主保",
+        "博物館圖書岔[宙斯",
+        "【宙斯03]",
+        "迷宮崇拜",
+        "[除員]",
+        "【宙斯07]",
+        "烈膠座藏",
+        "裂痕之結品耳最。",
+        "好友波加曼已登入。",
+        "層盔甲。",
+        "身卡片。",
+        "請稍候片刻",
+        "而盟成波士可多拉已登人。",
+        "泰然卡司特王。",
+        "諾斯身卡片",
+        "有飾品裂作祕笈",
+        "受疹雞負弗雷徒",
+        "卡士柏。孕",
+        "克佑斯身卡片",
+        "卡士拍。知",
+        "（聖之刃）",
+        "酷璧士鬥篷。",
+        "酷特士鬥篷",
+        "巴面特。",
+        "大需長者。品",
+        "美金面具",
+        "黃金面具。",
+        "Successfutlysync",
+        "號可額07",
+        "飾品裂作祕發",
+        "祝量路康",
+        "限時優惠",
+        "彩像產品",
+        "MrBlues[阿頓",
+        "Bluesl07",
+        "聖書（凰風術）。",
+        "且西姆品",
+        "美香奈克佑斯",
+        "泰森卡司",
+        "又長蓋冰茶[世特05]",
+        "古代種射腎甲",
+        "京克佑斯·品",
+        "#漫才少#哈姆#",
+        "成功！短髮女被cue參",
+        "#baseball #mlb#",
+        "Remix",
+        "www【歌害",
+        "作祕笈。",
+        "晉（宣告）",
+        "人號阿頓",
+        "武器裂作祕笈",
+        "密特拉[宙",
+        "人匠人之斧。",
+        "玻減血石皮帶",
+        "巨人鬥籤",
+        "巨人鬥篷。",
+        "勒座斯身卡片",
+        "泡泡澡[阿頓",
+        "血盟成員烈咬已登入。",
+        "血盟成員焰飽哮虎已登入。購",
+        "比默[阿頓07]",
+        "大卡比躍[阿頓07",
+        "亞丁系築弓筋",
+        "益紀體具",
+        "具弗雷徒",
+        "英花香步俄可勒尼亞",
+        "現人利怕",
+        "搭毒步俄有勤尼張",
+        "孟毒步伐阿勒尼亞",
+        "滋毒步俄阿勤尼柔",
+        "人之籤。",
+        "[·灸無糖攝萊]大卻",
+        "[·無精攝萊]大邵",
+        "【·冬無精攝萊]大邸",
+        "·冬無精攝萊】大到品",
+        "黑治特蓋水",
+        "黑品精盜水",
+        "雷帶",
+        "米案莉大劍",
+        "米索莉大創",
+        "巴王",
+        "巴士、",
+        "52",
+        "裏亞德。",
+        "基之創。",
+        "基之劍",
+        "莫辰斯衣王、品",
+        "巴回特",
         "巴風特",
-        "出現"
-      ],
-      "death_keywords": [
-        "[傳統] 巴風特",
-        "[傳統]巴風特",
-        "巴風特",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "冰之女王",
-      "type": "fixed",
-      "days": [
-        2
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "冰之女王",
-        "出現"
-      ],
-      "death_keywords": [
-        "冰之女王",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "守門人拉克沙爾",
-      "type": "fixed",
-      "days": [
-        3
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "守門人拉克沙爾",
-        "出現"
-      ],
-      "death_keywords": [
-        "守門人拉克沙爾",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "菈特莫爾",
-      "type": "fixed",
-      "days": [
-        4
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "菈特莫爾",
-        "出現"
-      ],
-      "death_keywords": [
-        "菈特莫爾",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "地龍守護騎士",
-      "type": "fixed",
-      "days": [
-        5
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "地龍守護騎士",
-        "出現"
-      ],
-      "death_keywords": [
-        "地龍守護騎士",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "安塔瑞斯",
-      "type": "fixed",
-      "days": [
-        5
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "安塔瑞斯",
-        "出現"
-      ],
-      "death_keywords": [
-        "安塔瑞斯",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "梅塔特隆",
-      "type": "fixed",
-      "days": [
-        6
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "梅塔特隆",
-        "出現"
-      ],
-      "death_keywords": [
-        "梅塔特隆",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "墮落者迪亞勒",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "墮落者迪亞勒",
-        "出現"
-      ],
-      "death_keywords": [
-        "墮落者迪亞勒",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "林德拜爾",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "林德拜爾",
-        "出現"
-      ],
-      "death_keywords": [
-        "林德拜爾",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "扭曲的席琳",
-      "type": "fixed",
-      "days": [
-        0
-      ],
-      "fixed_times": [
-        "22:00"
-      ],
-      "spawn_keywords": [
-        "扭曲的席琳",
-        "席琳",
-        "出現"
-      ],
-      "death_keywords": [
-        "扭曲的席琳",
-        "席琳",
-        "擊敗"
-      ],
-      "cooldown_mins": 1440
-    },
-    {
-      "name": "獻上祭品的庫約",
-      "spawn_keywords": [
-        "獻上祭品的庫約",
-        "庫約",
-        "出現"
-      ],
-      "death_keywords": [
-        "獻上祭品的庫約",
-        "庫約",
-        "擊敗"
-      ],
-      "cooldown_mins": 360
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "屠殺者莫利提亞被淨化而消失了。"
-      ],
-      "name": "屠殺者莫利提亞",
-      "spawn_keywords": [
-        "屠殺者莫利提亞開始尋找目標。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "殺戮者在死亡廢墟遭到討伐了"
-      ],
-      "name": "殺戮者",
-      "spawn_keywords": [
-        "殺戮者在死亡廢墟徘徊"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "龍牙兵的鬥士失去力量，然後消失了。"
-      ],
-      "name": "奧杜亞",
-      "spawn_keywords": [
-        "龍牙兵的鬥士在古魯丁地監徘徊。"
-      ]
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "審判者拉馬修陷入了長久的睡眠。"
-      ],
-      "name": "審判者拉馬修",
-      "spawn_keywords": [
-        "解除了審判者拉馬修的長久封印。"
-      ]
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "阿吐巴的大咒術師逃走了。"
-      ],
-      "name": "奈克偌斯",
-      "spawn_keywords": [
-        "阿吐巴的大咒術師出面狩獵奴隸了。"
-      ]
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "那魯加的冠軍撤退了。"
-      ],
-      "name": "烏勒庫斯",
-      "spawn_keywords": [
-        "那魯加的冠軍出現在戰場上。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "卡司特的頭目逃到地洞裡去了。"
-      ],
-      "name": "卡司特王",
-      "spawn_keywords": [
-        "飢餓的頭目在卡司特群落出現了。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "波若斯的斥後隊長潰逃了。"
-      ],
-      "name": "尼羅德",
-      "spawn_keywords": [
-        "波若斯的斥侯隊長在要塞周圍徘徊。"
-      ]
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "紅月失去力量消失了。"
-      ],
-      "name": "庫爾託",
-      "spawn_keywords": [
-        "悲哀森林上方升起了紅月。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "古老海賊王的憤怒漸漸消失了。"
-      ],
-      "name": "乾渴的德雷克",
-      "spawn_keywords": [
-        "古老海賊王的憤怒正對覬覦寶物的人們開始蠢蠢欲動。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "黑虎恰姆帕瓦特失去力量而死亡了。"
-      ],
-      "name": "黑虎恰姆帕瓦特",
-      "spawn_keywords": [
-        "響徹恰姆帕瓦特的咆哮聲。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "巨大怪獸相約下一次而回去了"
-      ],
-      "name": "史前巨鱷",
-      "spawn_keywords": [
-        "傳來巨大怪獸的咆哮聲"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。"
-      ],
-      "name": "黑蛇騎士團長麥肯",
-      "spawn_keywords": [
-        "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "巴爾博薩夫人相約下一次而消失了。"
-      ],
-      "name": "巴爾博薩夫人",
-      "spawn_keywords": [
-        "巴爾博薩夫人開始準備豐盛的晚餐。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "蜥蜴王落敗了。"
-      ],
-      "name": "卡爾迪修",
-      "spawn_keywords": [
-        "蜥蜴王正在等待挑戰。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "death_keywords": [
-        "雪碧守衛往高雪壁隱藏了蹤跡。"
-      ],
-      "name": "大腳瑪幽",
-      "spawn_keywords": [
-        "雪碧守衛從深深的冬眠中甦醒了。"
-      ]
-    },
-    {
-      "cooldown_mins": 720,
-      "death_keywords": [
-        "巨大的兩個影子籠罩在巨人峽谷。"
-      ],
-      "name": "啃咬山峰的烏爾森",
-      "spawn_keywords": [
-        "巨大的兩個影子籠罩在巨人峽谷。"
-      ]
-    },
-    {
-      "cooldown_mins": 720,
-      "death_keywords": [
-        "巨大的兩個影子籠罩在巨人峽谷。"
-      ],
-      "name": "吞噬岩石的戈爾森",
-      "spawn_keywords": [
-        "巨大的兩個影子籠罩在巨人峽谷。"
-      ]
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "埃柏特家族的飼養師頭目逃到了山寨。"
-      ],
-      "name": "頭目哈格瑪",
-      "spawn_keywords": [
-        "埃柏特家族的飼養師頭目出現於山寨。"
-      ]
-    },
-    {
-      "cooldown_mins": 240,
-      "name": "飛龍1"
-    },
-    {
-      "cooldown_mins": 240,
-      "name": "飛龍2"
-    },
-    {
-      "cooldown_mins": 240,
-      "name": "飛龍3"
-    },
-    {
-      "cooldown_mins": 240,
-      "name": "飛龍4"
-    },
-    {
-      "cooldown_mins": 480,
-      "death_keywords": [
-        "魔物招喚師的計畫失敗，然後返回異界了。"
-      ],
-      "name": "克洛林"
-    }
-  ],
-  "use_binarization": false,
-  "show_binarized": false,
-  "use_yellow_filter": true,
-  "ocr_corrections": {
-    "殺數者在死亡座城徘徵": "殺戮者在死亡廢墟徘徊",
-    "敘數老在死亡應城徘包": "殺戮者在死亡廢墟遭到討伐了",
-    "解除了來判者拉用修的長久封印。": "解除了審判者拉馬修的長久封印",
-    "部各加的冠軍出現在載場上。": "那魯加的冠軍出現在戰場上",
-    "牧就老在死亡座城補包": "阿吐巴的大咒術師出面狩獵奴隸了",
-    "卡司特的顧目逃到地洞提去了。": "卡司特的頭目逃到地洞裡去了",
-    "巴帶博蔬夫人相約下一次而消失了。": "巴爾博薩夫人相約下一次而消失了",
-    "巴帶博蔬夫人開始率偏算盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐",
-    "亡籤的迫者，在亞丁城堡地下監獄失去了跳": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影",
-    "飛能羣造到時伐了。": "飛龍群遭到討伐了",
-    "戒能羣出現在能之谷。": "飛龍群出現在龍之谷",
-    "飛能羣出現在亂之谷": "飛龍群出現在龍之谷",
-    "飛能羣出現在部之谷。": "飛龍群出現在龍之谷",
-    "無能羣出現在能之谷": "飛龍群出現在龍之谷",
-    "飛能羣逼到時伐了。": "飛龍群遭到討伐了",
-    "波若斯的斥候除長在要塞周圖徘很。": "波若斯的斥侯隊長在要塞周圍徘徊",
-    "波若斯的斥候除長清逃了。": "波若斯的斥後隊長潰逃了",
-    "機能的頭自在卡司特羣落出現了。，": "飢餓的頭目在卡司特群落出現了",
-    "卡司特的顧目逃到地洞捏去了。": "卡司特的頭目逃到地洞裡去了",
-    "能牙兵的門士失去力量，然後消失了。": "龍牙兵的鬥士失去力量，然後消失了。",
-    "戒能羣出現在部之谷": "飛龍群出現在龍之谷。",
-    "來能羣出現在能之谷?": "飛龍群出現在龍之谷。",
-    "戒能羣出現在品之谷。": "飛龍群出現在龍之谷。",
-    "開能羣造到時伐了。": "飛龍群遭到討伐了。",
-    "部各加的冠軍出現在戟場上。": "那魯加的冠軍出現在戰場上。",
-    "部善加的冠車出現在稅媽上。": "那魯加的冠軍出現在戰場上。",
-    "那魯加的冠車拾退了。": "那魯加的冠軍撤退了。",
-    "出現在載場上。": "那魯加的冠軍出現在戰場上。",
-    "部善加的冠車撒跑了。": "那魯加的冠軍撤退了。",
-    "巴帶博蔬夫人開始華信顯盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
-    "明始單信置盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
-    "確始幸偏置盛的晚餐。": "巴爾博薩夫人開始準備豐盛的晚餐。",
-    "巴角博進天人相藥下一次而消失了。": "巴爾博薩夫人相約下一次而消失了。",
-    "巴帶博蔬夫人相的下一次而": "巴爾博薩夫人相約下一次而消失了。",
-    "破若斯的斤候除長在要空周菌補袍。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "除長在要空周圍律徊。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波若斯的廳候度長在要宰周圍律犯。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波若斯的斥候除長在要空周圍徘。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "除長演逃了。": "巴爾博薩夫人相約下一次而消失了。",
-    "亡壺的追家者，正在亞丁城壘地下監熱排袍": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "，正在亞丁城壘地下監擬徘很。": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "亡壺的迫疑者，在亞丁城壘地下監獄失去了": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "解除了擊判者拉用修的長久封印。，": "解除了審判者拉馬修的長久封印。",
-    "拉用修的長久封印。": "解除了審判者拉馬修的長久封印。",
-    "解除了垂判者拉用修的長久封印。，": "解除了審判者拉馬修的長久封印。",
-    "密判者拉馬修陷人了長久的睡眠。": "審判者拉馬修陷入了長久的睡眠。",
-    "陷入了長久的睡眠。": "審判者拉馬修陷入了長久的睡眠。",
-    "蜥娛王正在等待挑戟。": "蜥蜴王正在等待挑戰。",
-    "蜥銀王正在等待挑載": "蜥蜴王正在等待挑戰。",
-    "新絮王正在等待機": "蜥蜴王正在等待挑戰。",
-    "蜥端主正在等待挑稅": "蜥蜴王正在等待挑戰。",
-    "蜥王落敗了。": "蜥蜴王落敗了。",
-    "飢的頭目在卡司特羣落出現了。": "飢餓的頭目在卡司特群落出現了。",
-    "機信的頭自在卡司特羣落出": "飢餓的頭目在卡司特群落出現了。",
-    "巴帶博蔬夫人陽始率信算盛的院費。G": "巴爾博薩夫人開始準備豐盛的晚餐。",
-    "巴帶博蔬夫人用始華偏嬰盛的晚費。": "巴爾博薩夫人開始準備豐盛的晚餐。",
-    "巴帶博薩夫人相的下一次而消失了。": "巴爾博薩夫人相約下一次而消失了。",
-    "飛能羣出現在能之谷": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波若斯的廳候除長在要室周圍排範。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波巖斯的斤候除長在要全周圍補犯。中小": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波巖斯的斥候羣長在要空周國補包。中個": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波若斯的斥候除長在要密周固律泡。": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波巖斯的廳候除長在要全周國補他。，": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "波巖斯的斥候除長激逃了。": "波若斯的斥後隊長潰逃了。",
-    "波若斯的斥候除長在要塞周圖徘徊。C.": "波若斯的斥侯隊長在要塞周圍徘徊。",
-    "升起了紅月。": "悲哀森林上方升起了紅月。",
-    "消失了。": "紅月失去力量消失了。",
-    "漸然王落敗了。": "蜥蜴王落敗了。",
-    "蜥王落了": "蜥蜴王落敗了。",
-    "蜥端王正在等待挑稅。": "蜥蜴王正在等待挑戰。",
-    "待挑": "蜥蜴王正在等待挑戰。",
-    "新架主正在等待挑書": "蜥蜴王正在等待挑戰。",
-    "待挑靴。": "蜥蜴王正在等待挑戰。",
-    "亡壺的追聚者，在亞丁城堡地下監擬失去了": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。",
-    "，在亞丁城堡地下監獄失去了餐": "亡靈的追蹤者，在亞丁城堡地下監獄失去了蹤影。",
-    "亡壺的迫者，正在亞丁城堡地下監擬徘犯。": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "亡盤的迫餐者，正在亞丁城至地下蓋擬徘很，": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "，正在亞丁城壘地下監擬徘他。C": "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。",
-    "拉馬修的長久封印。，": "解除了審判者拉馬修的長久封印。",
-    "伐了。": "飛龍群遭到討伐了。",
-    "可吐也的大光術前出面特籤奴家了。": "阿吐巴的大咒術師出面狩獵奴隸了。",
-    "阿吐巴的大咒術師出面特登奴裁了。可": "阿吐巴的大咒術師出面狩獵奴隸了。",
-    "阿吐巴的大咒術階逃走了。": "阿吐巴的大咒術師逃走了。",
-    "可吐巴的大咒術前出面特蜜奴載了。心": "阿吐巴的大咒術師逃走了。",
-    "術師逃走了，": "阿吐巴的大咒術師逃走了。",
-    "術每逃走了。": "阿吐巴的大咒術師逃走了。",
-    "居殺者莫利提亞開始導我目碼。": "屠殺者莫利提亞開始尋找目標。",
-    "居教老頁利提亞開始好找目機": "屠殺者莫利提亞開始尋找目標。",
-    "風稅者賣利提亞開始子找目機": "屠殺者莫利提亞開始尋找目標。",
-    "居救者英利提亞開始尊找目紙": "屠殺者莫利提亞開始尋找目標。",
-    "蜥竭王落敗了。": "蜥蜴王落敗了。",
-    "屠殺者莫利提亞開始尊找目糕。": "屠殺者莫利提亞開始尋找目標。",
-    "居殺若利提亞開始尋找自攝。": "屠殺者莫利提亞開始尋找目標。",
-    "居教者莫利提亞開始尋找目攝。": "屠殺者莫利提亞開始尋找目標。",
-    "居救着莫利提亞開始尊找目，可": "屠殺者莫利提亞開始尋找目標。",
-    "部魯加的冠軍撒退了。": "那魯加的冠軍撤退了。",
-    "居毅者莫利提亞被淨化而消失了，雙": "屠殺者莫利提亞被淨化而消失了。",
-    "屠殺者莫利提亞開始導找自攝": "屠殺者莫利提亞開始尋找目標。",
-    "居牧老莫利提亞開始承我自褲": "屠殺者莫利提亞開始尋找目標。",
-    "居教者莫利提亞開始享找自熱。": "屠殺者莫利提亞開始尋找目標。",
-    "居投若英利提亞陽貼尊找目袋": "屠殺者莫利提亞開始尋找目標。",
-    "風教老英利提亞開始子我目桶": "屠殺者莫利提亞開始尋找目標。"
-  },
-  "excluded_messages": [
-    "在望虛的裂痘第1屠雅得了",
-    "[除員]慌焰飽哮虎覆得了安歐林的痕1個。C",
-    "透通美身派溫獲得了",
-    "獨得了每",
-    "得了母",
-    "[除員]爆焰飽哮虎雅得了穿致林的痕練1個。心，",
-    "殖得了 年",
-    "在",
-    "[除員]爆焰飽哮虎覆得了被侵觸的地擬犬",
-    "的尾巴1個。",
-    "在界#得了",
-    "在.了世#得了",
-    "個",
-    "[除員]爆焰飽哮虎覆得了武器魔法捲軸1",
-    "1",
-    "雅得了",
-    "G",
-    "[除員】慌焰飽哮虎雅得了等歐林的痕1個。G",
-    "獲得了帶",
-    "[除員]烈咬鯊覆得了等歐林的痕練1個。礦",
-    "聖痕教學完成詩，武器將合解除穿",
-    "請工新穿就原本使用中的武器後再連行造戴",
-    "孤得了",
-    "影",
-    "影。",
-    "得了每",
-    "吞之庭院入口探險中娃娃的力所剩無裝了。",
-    "[除員]烈蚊鯊雅得了力量之釐1個。L",
-    "[除負]燒焰飽哮虎覆得了歐林的痕1個",
-    "[除員]燒焰飽哮虎覆得了力量之座1",
-    "個。",
-    "[除員]烈咬座藏孤得了研致林的痕1個。",
-    "【除員]慌焰飽哮虎雅得了鮮皮羊1個。",
-    "透退裝身派遣孤得了",
-    "清重新穿就原本使用中的武器愛再追行造獻",
-    "Ty",
-    "[除員]燒焰飽哮虎孤得了餐皮1個。",
-    "狂得了莓",
-    "[除員]烈咬座然殖得了力量之座1個。",
-    "【除員】烈咬座然覆得了歐林的痕1假",
-    "【除員]爆焰飽哮虎覆得了被侵被的地擬犬",
-    "的尾巴：1個。",
-    "在的效合山服孤得了",
-    "在志了地置案心展雅得了",
-    "小",
-    "堅痕教學完成詩，武器將合解除穿藏",
-    "請重新穿就原本使用中的武器後再追行通感",
-    "Yulule:",
-    "HiNet淘真",
-    "獲得了每",
-    "獲得了黃金蛋1個。",
-    "【除員]端焰哮虎覆得了等歐林的痕1個。",
-    "催得了",
-    "得了致林的痕球1個。",
-    "推得了事",
-    "就歐林的痕練1個",
-    "[除員】烯焰飽哮虎覆得了致林的痕1個。",
-    "【除員】烈咬薇孤得了致林的痕鉢1個。",
-    "[除員]烈咬鯊得了歐林的痕1個。C",
-    "獲得了力量碎片",
-    "1個",
-    "3個。",
-    "雅得了乾柒的肉·.808個。",
-    "雅得了黃",
-    "【除員]焰咆哮虎覆得了詩間捕充石：古",
-    "魯丁地盒（1小詩）1個",
-    "得了好詩間桶充石：古魯丁地藍（1小特）1",
-    "得了黃金蛋1個。",
-    "好友樹蛙藍教頭已登入。",
-    "每丁地盛（1小持）1個",
-    "獲得了力量之1個。",
-    "雅得了力量之座",
-    "得了力重之醫",
-    "獲得了七花",
-    "1個。",
-    "Lineage",
-    "孩得了",
-    "獲得了鳥",
-    "獲得了黃金端蛋1個。",
-    "雅得了致林的痕1個",
-    "[除員]烈咬鯊得了力量之1個。",
-    "【除員］燥焰咆哮虎覆得了致林的痕1個。",
-    "得了力量之：.1個。",
-    "哮虎覆得了歐林的痕1個。",
-    "端殖得了力量之1個",
-    "微得了微林藥痕1個",
-    "攝得了改林藥浪1個",
-    "[除員】端焰飽哮虎α得了餐致林的痕球1個。L",
-    "崔得了致林的痕1個",
-    "[除員]慌焰飽哮虎覆得了等改林的痕1個。C",
-    "獲得了金蛋1個。",
-    "【除員]燥焰飽哮虎覆得了被侵蝕的地獄犬",
-    "覆得了舒被役的地犬的尾巴1個。",
-    "【除員］波加曼雅得了琴",
-    "【除員】烯焰飽哮虎雅得了送致林的痕練1個。",
-    "孩得了好黃金端蛋1個。",
-    "覆得了歐林的痕球1個。",
-    "的尾巴",
-    "【除員]波加曼覆得了致林的痕1個。",
-    "得了鮮歐林的痕球1個。",
-    "[除員］烈咬鯊覆得了致林的痕1個",
-    "【除員】烈咬然覆得了改林的痕1個。",
-    "得了好蚤金竭蛋1個。",
-    "[除員]烈蚊座然孤得了力量之西母1個。小",
-    "【除員]烈咬座然雅得了家力量之座變1個。",
-    "[除員】波加曼覆得了致林的痕1個。",
-    "[除員]烯焰哮虎蕉得了致林的痕練1個",
-    "假具】波加曼孩得了力量之西1個",
-    "雅得了致林的痕練1個",
-    "[除員]波加曼覆得了妥力量之1個。",
-    "得了黃金端蛋1個。",
-    "覆得了力量之歷，1個。",
-    "【除員】爆餡咆哮虎覆得了致林的痕1個。C",
-    "1晝得",
-    "7*",
-    "1展得",
-    "了*",
-    "=2",
-    "在者",
-    "L",
-    "了妥",
-    "了￥",
-    "了",
-    "獲得了蚤金蛋1個。",
-    "CP",
-    "1P",
-    "孩得了甲法卷：1個。",
-    "獲得了力量之座",
-    "得了派這圖木刻人偶（一般）1個。",
-    "9個。",
-    "得了勇敢桑水",
-    "8個。",
-    ".：",
-    "獲得了黃金端蛋1個",
-    "得了力量之座，1個。",
-    "女皇白色兵蛙",
-    "在空成的餐第1最推得了",
-    "【除員]爆焰咆哮虎覆得了玻假的地擬犬",
-    "覆得了做林的痕沐1個。",
-    "得了",
-    "肉疆奧積種珠",
-    "肉量奧精種珠",
-    "專",
-    "的旅環1個。",
-    "龍之谷。",
-    "內誼輿精種珠",
-    "肉醴奧精種珠",
-    "孤得了致林的痕1個。",
-    "然殖得了歐林的痕1個。C",
-    "【除員]烈咬然孤得了致林的痕1個。",
-    "【除員]波加曼覆得了被役蝕的地犬的尾",
-    "巴.1個。",
-    "的地犬的尾巴1個。C",
-    "在伊鏡到屬地盜第1脣雅得了",
-    "在伊儲至廚均盜第1脣雅得了",
-    "[除員]波加曼覆得了致林的痕1個。",
-    "的痕球1個。",
-    "獲得了贊醒書碎片",
-    "【除員】烯焰飽哮虎覆得了致林的痕練1個。",
-    "[除員]波加曼孤得了力量之歷1個。",
-    "獲得了金端蛋1個。",
-    "覆得了歐林的痕鉢1個。",
-    "山",
-    "孤得了亡者的牙曲，1個。",
-    "【除員】波加曼覆得了鮮武器質法卷鞋1個。",
-    "【除員]烈咬鯊得了致林的痕1個。",
-    "【假員】端焰跑哮虎殖得了致林的痕1個",
-    "[除員】烈蚊座然雅得了等致林的痕1個。C",
-    "【除員】燥焰飽哮虎覆得了致林的痕練1個。",
-    "[除員]烈咬鯊覆得了致林的痕1個。",
-    "假具廠燒焰跑哮虎雅得了肉遊料個",
-    "肉謐奧精種珠",
-    "肉具精種珠",
-    "肉醴奧積種珠",
-    "孩得了甲法卷鞋，1個。",
-    "孤得了能之珍珠.2個。",
-    "孤得了勇敢桑水",
-    "8個",
-    "孤得了蚤金蛋1個。",
-    "硬帶.",
-    "之磨·.8個。",
-    "雅得了卡片硬帶",
-    "14個",
-    "的滾環1個。",
-    ".1個",
-    "之座.8個",
-    "孤得了一般分析完裏箱.1個。",
-    "50個",
-    "孤得了舒",
-    "一",
-    "一般凳身卡片.1個。",
-    "孤得了黑轉士圖致士1個。",
-    "孤得了亞丁愛典道書",
-    "孤得了咒活硬帶",
-    "100個",
-    "孤得了卡片硬帶",
-    "1.000個。",
-    "獲得了蚤金端蛋1個。",
-    "獲得了白的背，1個。",
-    "：1個。",
-    "【除員]燥焰飽哮虎覆得了汗染的疑甲碎",
-    "【除員】波加曼雅得了致林的痕1個。",
-    "孤得了染的疑甲碎片·1個。",
-    "孩得了每",
-    "孤得了莓",
-    "得了刻印獎身梭卡片箱1個。",
-    "孤得了古代再能桑：1個",
-    "雅得了[樓冠]修境轉士身卡片1個。",
-    "拒、",
-    "10E、",
-    "得了黃",
-    "孤得了[袋]高身卡片1個。",
-    "得了白的背",
-    "孤得了贊醒書碎片·.1個。",
-    "孤得了覺醒書碎片",
-    "2個。",
-    "鳥",
-    "獲得了",
-    "得了鮮亞丁愛典道書",
-    "16個。",
-    "1、",
-    "孤得了象牙塔證身符碎片",
-    "[除員]波加曼孤得了力量碎片母1個。",
-    "碎片",
-    "孤得了光滑的釣魚箱!！I",
-    "般裝身校築硬帶",
-    "般美身梭超硬帶",
-    "孤得了一般獎身梭硬帶",
-    "推得了帶",
-    "獲得了蛋金端蛋1個。",
-    "獲得了白端的背",
-    "得了致林的痕1個。",
-    "獲得了最高極成長桑水：",
-    "5個。G，",
-    "得了刻印裝身袋短卡片箱1個。",
-    "覆得了[梭築]球供勒希裝身卡片1個。",
-    "[除員]烈咬然孤得了力量之1個。",
-    "得了力量之歷。1個。",
-    "覆得了一般登身接硬簾·.1個。C",
-    "效能",
-    "【除員】波加曼覆得了被役被的地犬的尾",
-    "了力量之1個口",
-    "擬犬的尾巴1個",
-    "得了皮1個",
-    "端孤得了皮羊1個。L",
-    "[除員】波加曼覆得了銀怪的銀淚1個。",
-    "的跟淚.1個",
-    "【除員】波加曼雅得了資力量之西母1個。",
-    "之惡：1個。",
-    "[除員]波加曼覆得了力量之1個。",
-    "雅得了黃金蛋1個。",
-    "孩得了美金端蛋1個。",
-    "之歷.1個。",
-    "之要：1個",
-    "覆得了好黃金端蛋1個。",
-    "[除員】烯焰咆哮虎覆得了力量之歷1",
-    "哮虎覆得了力量之歷1",
-    "妖魔城壘守證塔派遣中有死亡的除員。！",
-    "[除員]波加曼覆得了力量碎片1個。",
-    "碎片：1個。",
-    "哮虎覆得了改林的痕1個。C.",
-    "覆得了致林的痕味1個。",
-    "碎片·.1個",
-    "[塔派遣中除員的力所剩無裝",
-    "【除員］烯焰咆哮虎覆得了皮羊1個。",
-    "哮虎得了皮羊1個。",
-    "[除員】波加曼覆得了鮮致林的痕1個。",
-    "的球1個。",
-    "[除員]波加曼孤得了汗染的疑甲碎片1",
-    "1碎片·1個",
-    "【除員]烈咬鯊得了致林的痕1個",
-    "[除員]波加曼得了",
-    "【除員］波加曼雅得了",
-    "[除員]烈咬然孤得了皮羊1個。",
-    "孤得了皮羊1個。",
-    "獲得了力量之歷1個",
-    "雅得了聯力量之座：：1個",
-    "孤得了於染的疑甲碎片",
-    "：.1個。",
-    "片1個。",
-    "哮虎雅得了汗染的疑甲碎",
-    "[除員】烯焰飽哮虎孤得了致林的痕練1個。",
-    "[得了歐林的痕1個。",
-    "[得了改林的痕1個。",
-    "【除員】端焰咆哮虎雅得了致林的痕1個。",
-    "妖質城壘內城源遺中除員的證力所刺無濺了。",
-    "孩得了送力量之1個",
-    "孤得了黃金端蛋1個。",
-    "妖魔城壘內城派遣中除員的力所剩無了。",
-    "：人",
-    "名：",
-    "[8: 3x] 2.:0",
-    "9",
-    "孤得了每",
-    "妖魔城堡內城派遣中除員的力所剩無裝了。礦，",
-    "天名9十密集091貓",
-    "名式安特09",
-    "醫名勇士[安特09】我得了每白全客，",
-    "醫名勇士[安特09]得了自衣死亡精士，D",
-    "得了帶",
-    ".",
-    "得了羣",
-    "我得了",
-    "端殖得了",
-    "[除員]烈文墜然孤得了",
-    "[除員】烈咬座端孤得了缺",
-    "韭然殖得了",
-    "雅得了莓",
-    "[除員]烈蚊座藏推得了",
-    "[除員]烈文墊鯊覆得了",
-    "覆得了送",
-    "C",
-    "端獲得了力量之歷1個。",
-    "孤得了力最之",
-    "覆得了勤",
-    "【除員]烈咬嶄雅得了力之座1個。",
-    "雅得了着",
-    "獲得了力量之",
-    "殖得了莓",
-    "4",
-    "[ -- 0外素小哥o] 蛇三,20",
-    "11.",
-    "837418",
-    "[除員]烈咬籌孤得了餐匠人的碩飾1",
-    "非藏得了匠人的顧飾1",
-    "獲得了匠人的顏飾",
-    "得了匠人的頸飾，1個。",
-    "雅得了鳥",
-    "了受",
-    "：",
-    "了每",
-    "在：",
-    "[除員] 烈咬墊鯊獲得了等力正之座魯1個中",
-    "獲得了餐力至之：1個。",
-    "獲得了莓",
-    "【除員]爆焰咆哮虎得了力量之1",
-    "[除員]  烯焰飽哮虎雅得了 力量之歷 1",
-    "獲得了餐力之",
-    "【除員】燒焰哮虎孤得了力量之座",
-    "哮虎覆得了力量之座1",
-    "[除員]爆焰飽哮虎覆得了力量之座1",
-    "獲得了力錄之",
-    "G小",
-    "雅得了帶",
-    "了6",
-    "了章",
-    "了莓",
-    "握得了餐刀量之盤1個",
-    "得了鮮力量之1個",
-    "孤得了力星之",
-    "孤得了力要",
-    "哮虎獲得了力量之座1",
-    "準得了",
-    "典業",
-    "中",
-    "了種的勾玉1個。",
-    "購亞丁度典造香",
-    "預得了撕酸的亞丁度典造！1",
-    "蔭離南髪身卡片 祕",
-    "甬茁髪身卡片祕",
-    "報得了櫥毅的亞丁度典！單1但",
-    "南嬰南髪身卡片 爭",
-    "摧得了櫥敢的亞丁版",
-    "孤得了撕毀的亞丁廢典",
-    "高村共空城探除中娃娃的順力所到年",
-    "得了力至之",
-    "否村若城探塗中娃娃的力所到無裝了。Q，",
-    "獲得了餐力量之要：1個",
-    "慧耳動",
-    "高村注疫城探漿中娃娃的爲所刺無裝了。",
-    "D",
-    "慧耳玩",
-    "-11",
-    "三名勇十[艾利01在沉汽的美完貓得了",
-    "慧耳項,",
-    "名勇士[艾利04]在沉激的寺院徵得了",
-    "我得了櫥毀的亞",
-    "批得了撕毀的",
-    "孤得了撕毀的亞丁廢典驗！",
-    "醫名勇士[甘特08]孤得了粵卡蒲醫南·口",
-    "的包王1個、到",
-    "的勾王1低、",
-    "醫名勇士惟特08]得了號卡莆醫西.口",
-    "【除員]波加曼覆得了力至之座1個。",
-    "之歷1個",
-    "曼獲得了力量之座1個。",
-    "雅得了穿力墜之：1個",
-    "醫名9士[金制01]在徐第",
-    "好徵得了修行",
-    "印",
-    "孤得了盛甲魔法卷鞋",
-    "我得了部之",
-    "美身派遺覆得了",
-    "還退美身派道覆得了送，戲",
-    "遠進美身派退獨得了",
-    "美身派遣雅得了送銀設",
-    "遠過類身訴遣獨得了",
-    "透過身派溫覆得了",
-    "雅得了 每",
-    "G八",
-    "風木城堡守理塔派遣中有死亡的解員。)",
-    "風木城壘守蓬塔源遣中有死亡的除員。",
-    "國木城堡守蓬塔派遭中有死亡的除員，中",
-    "塔源遺中有死亡的除員。小",
-    "了號",
-    "覆得了銀碎的高盜破片·1個。C",
-    "提升",
-    "醫名勇士[肯特0】在馳就得了黑培拾",
-    "需培精",
-    "論站圈推得了：",
-    "名9士甘特06】",
-    "水品（君糕妮升）",
-    "匡名勇士【甘特]在能能圈徵得了黑培秸",
-    "1但可",
-    "雅得了碎的高破片",
-    "[除員]波加曼覆得了等破碎的高備破片1",
-    "雅得了接很碎藥高盜玻片",
-    "[除員]烈咬座然獲得了力量之座1個。，",
-    "得了力量之",
-    "【除員]烈咬墊然覆得了力至之座1個。9",
-    "的水品：1個",
-    "[除員]波加量得了高的水品1個。",
-    "醫名勇士[帕格051的質法娃娃探除能之谷訊",
-    "盜，孤得了必染血的忘南幸玩裝娃娃卡片喜、",
-    "監，攝得了染血的病謝喜聞法鞋娃卡片電",
-    "名兩士拍格05的質法娃娃探緊配之谷",
-    "盜.孤得了必染血防扇罰喜瑞法娛娃卡片換·",
-    "拉已登入",
-    "可多拉已登入。",
-    "MTWN",
-    "G1",
-    "水品",
-    "殖得了",
-    "攝得了",
-    "推得了部",
-    "得了年",
-    "在是丁做界得了",
-    "[解員]烈咬座端得了鮮人的頑飾1",
-    "得了匠人的頭飾1",
-    "妖魔城堂守亞塔派遣中有死亡的除員。",
-    "1個。G",
-    "獲得了因罐就利品箱",
-    "在了做界雅得了",
-    "雅得了鮮罐致利品箱",
-    "覆得了送因罐鞋利品箱",
-    "香之庭院入口探途中有死亡的娃難。",
-    "覆得了因耀鞋利品箱_1個。G",
-    "得了耀鞋利品箱",
-    "孤得了致事最高板結1個。",
-    "獲得了致手最高極精員",
-    "孤得了力量之歷3個。",
-    "獲得了教事最高極精包",
-    "獲得了教事最高級精題1個。",
-    "獲得了每力量之座5個。",
-    "獲得了亞丁世界理身符碎片1個",
-    "雅得了撕毀的亞丁典經書1個。C",
-    "孤得了抵毀的亞丁座典涇書1個。",
-    "狐得了",
-    "春之庭院入口探險中娃娃的力所剩無了。1",
-    "41",
-    "孤得了匠人的顧飾",
-    "得了破碎的高玻片",
-    "端雅得了鮮碎的高端玻片",
-    "1低",
-    "[除員]烈咬墊然攝得了鮮破碎的高盜破片",
-    "獲得了玻碎的高破片",
-    "然孤得了鮮依碎的高制玻片",
-    "得了垂照戟利品箱，1個。小",
-    "攝得了做慢之培致利品箱",
-    "雅得了蘋盟致利品箱",
-    "完孤得了",
-    "覆得了玻碎的高備破片1個。！",
-    "春之庭充入口探凝中有死亡的難難。",
-    "得了帝國杞念帶",
-    "得了力平之",
-    "之座",
-    "吞之庭院入口探險中有死亡的娃娃。",
-    "[除員]波加量覆得了力量之座1個。1",
-    "[唯員]波加量覆得了等力至之座1低",
-    "1之願·",
-    "[除員]波加曼覆得了負欲的破碎盾牌-1",
-    "之燁",
-    "【除員]波加量覆得了妥貪慾的破碎盾]",
-    "[塔派遣中除員的力所利無線",
-    "[塔證通中除負的伽力所到點裝",
-    "得了力蘋之座：1個",
-    "死亡騎士在古各丁地蓋程難醒了：的",
-    "[除員]燒焰飽哮虎覆得了力量之度1",
-    "哮虎覆得了力量之要1",
-    "新1展得",
-    "監，孤得了",
-    "的廣法娃娃探險部之谷地",
-    "各丁地監提難醒了。",
-    "監。 孤得了部",
-    "的質法娃娃探除品之谷地",
-    "國",
-    "死亡騎士在古魯丁地監程型醒了",
-    "固",
-    "8脣得",
-    "8屋得",
-    "￥",
-    "法娃娃探險能之谷地藍，雅得",
-    "的航法娃娃探險之谷地蓋，覆得",
-    "了安",
-    "的魔法姓姓探險部之谷地監，覆得",
-    "了餐",
-    "各丁地監程建醒了C1",
-    "得了撕毀的亞丁典沒書1個。",
-    "了年",
-    "探險中有死亡的娃娃。",
-    "覆得了",
-    "振得了",
-    "狂得了",
-    "貓得了",
-    "孤得了撕毀的亞工愛典",
-    "1的高器片",
-    "[除員]波加量攝得了",
-    "舒玻碎的高益玻片",
-    "[除員]波加量獲得了鮮依碎3的高備被片1",
-    "孤得了撕致的亞丁愛典書1低",
-    "的高鑫玻片",
-    "鮮破碎的高篇晾片",
-    "電",
-    "得了抵毀的亞丁典造書1個。",
-    "狐得了強酷的然毛·：1個。",
-    "孤得了碰酷的照毛.11",
-    "孤得了（",
-    "在得了",
-    "死亡騎士的素魂回到男界，被封印起來了",
-    "q",
-    "死亡騎士的整說回到實界，被封印起來心，D",
-    "的",
-    "+",
-    "攝得了顯品",
-    "孤得了力量之歷",
-    "10個",
-    "得了帝園紀念帶.1個。",
-    "孤得了帝園紀念需",
-    "民口",
-    "束退覆得了",
-    "民",
-    "來跡得了",
-    "3信",
-    "大呢",
-    "呢",
-    "超5",
-    "置超",
-    "過而玻副除",
-    "器（7日）",
-    "娃娃卡篇",
-    "娃夢卡信",
-    "校鏡化。",
-    "醫名勇士[帕格]將橋香充技值",
-    "醫名勇士[帕格]將託賣克控堂",
-    "築化。",
-    "短化。",
-    "智樂@",
-    "光芒。",
-    "智星春",
-    "北",
-    "智慧香",
-    "二路",
-    "用",
-    "光芒",
-    "名",
-    "勤摩斯拳身卡片",
-    "勒庫斯港身卡片",
-    "勤庫斯差身卡片",
-    "勤車斯提房卡片",
-    "勇敢染",
-    "08",
-    "示",
-    "焰之習",
-    "焰之弓業",
-    "斯0得",
-    "！之",
-    "之速",
-    "35",
-    "3間",
-    "克佬斯業片卡片",
-    "天上鞋士",
-    "具數作祕坡",
-    "具裂作祕實",
-    "行賽 (版輪之店)",
-    "行賽 {監驗之活)",
-    "行賽（醫推之店）",
-    "套欲勤。",
-    "好友哈克品已登入",
-    "克諾斯推身卡片 事",
-    "克諾斯差",
-    "幻強化乘水3低2",
-    "spawn",
-    "tlme",
-    "320 to 3/0:",
-    "olls forwardby thiEXAcI coo",
-    "ime containr to",
-    "實斯特工餓",
-    "笑斯特工帶",
-    "隨武器到作祕落",
-    "法娃娃探除龍之谷地藍，孩得",
-    "大花孕伊享理",
-    "歐in天下（32)",
-    "好友哈克能已登入。",
-    "遠迅裝身派遣雅得",
-    "套欲功。",
-    "88000",
-    "勇士[帕格]移號",
-    "88,000",
-    "烈交墊筆",
-    "你手上可能有",
-    "0:27",
-    "大型巨人",
-    "人堂w法利昂",
-    "紫外親都",
-    "發活（）",
-    "亞死亡特士心",
-    "重死亡特士·",
-    "大牛人口",
-    "娃掛卡片",
-    "按掛娃卡片辦。口",
-    "強鑫卡片",
-    "捷迎早期",
-    "迷宮鉅福人",
-    "夢亞丁弓兵除長·購",
-    "（寒冰尖刺）",
-    "（賽冰尖刺",
-    "亞丁商圖",
-    "請稍候片刻。",
-    "皮士可多拉",
-    "邪惡通魚",
-    "正返回大海。",
-    "航物之森盜想骨",
-    "能之谷。物",
-    "立座5低。",
-    "代項續。",
-    "裂作祕笈。",
-    "餡包哮虎",
-    "黃巴風特品",
-    "洗滁海洋",
-    "【爆員]波加曼微得",
-    "巨大黑色婚",
-    "周圖樂子",
-    "便20低、",
-    "懿包汽水",
-    "都注瑪拉妖魔門",
-    "巨大歌吉",
-    "師鬥班。",
-    "歐吉酷榆兵",
-    "鏡耿詩鏡耿詩",
-    "堡俏評堡俏",
-    "陶瓷高器",
-    "假系20值、",
-    "每白夜巴風特",
-    "圖島勒庫斯",
-    "法利品手下",
-    "[除員]燒焰飽哮虎道得子",
-    "陶瓷高備",
-    "士迎身裙",
-    "塑其翠森其",
-    "親切撤盔",
-    "黑創士評",
-    "親切搬裂",
-    "冰原老虎",
-    "諮房勒庫斯",
-    "房勤座斯",
-    "圖後勒座斯",
-    "各自顏色",
-    "低福們概福們",
-    "堡俏堡俏醉",
-    "烈咬座藏",
-    "輸劣瓷報頭",
-    "遊泳池色",
-    "接圖烏勒庫斯",
-    "尚醉堡俏醉",
-    "概福們概福們",
-    "低福們館",
-    "圖房勒庫斯",
-    "親切撤亞",
-    "黑劍士運",
-    "劣藍教劣益",
-    "圖書館行功",
-    "上連身裙",
-    "紅威仕[審",
-    "迷宮追者",
-    "島勒庫斯",
-    "迷宮新鋁",
-    "廂物司機",
-    "鏡耿詩鏡膚詩",
-    "胡克價慈[宙斯02]",
-    "圖書管行功",
-    "燒焰咆哮虎",
-    "土運身裙",
-    "黑創士連身裙",
-    "網書館行",
-    "圖房勒座斯",
-    "堡俏薩堡俏",
-    "克佑斯能身卡片",
-    "蔬焰喫哮虎",
-    "耿時錯耿裝",
-    "特泳池公園",
-    "迷宮追人",
-    "堡俏睡堡俏醉",
-    "親切撤盈",
-    "邪惡短魚",
-    "混切摘亮",
-    "特鏡耿詩",
-    "古代項辣。",
-    "古代項鉢",
-    "圖島別庫斯",
-    "等味整堡【間02]",
-    "愉損們概福們",
-    "迷宮崇拜者",
-    "迷宮咒術師",
-    "永池公園",
-    "查散功。",
-    "黑創士運身裙",
-    "贛圖扁勒庫斯",
-    "捷戒指。",
-    "酒物司榜",
-    "暢烈膠些藏",
-    "有裂作祕笈",
-    "黑創士身裙",
-    "我餡跑話",
-    "網普站行功",
-    "我物司榜",
-    "較圖房勒座其",
-    "鍍圖房勒康期",
-    "泳池公園",
-    "黑創士運",
-    "最劣盜輸劣",
-    "刻人偶。",
-    "黑創士速身裙",
-    "親切撤壺",
-    "睡物司機",
-    "贛劣瓷報劣瓷",
-    "斯長範。",
-    "裂作祕發。",
-    "低福們性架",
-    "圖書站行功",
-    "黑制士運身裙",
-    "圖書館行坊",
-    "塑切撤盔",
-    "門悄福們",
-    "鏡耿詩耿詩",
-    "好友千面避役已登入。",
-    "迷宮追幅人",
-    "燒焰飽哮虎",
-    "盜輪劣瓷",
-    "露物司機",
-    "焰跑味虎",
-    "綠長脫明",
-    "威仕[宙斯07]",
-    "老虎開車[宙斯03]",
-    "飾品嬰能幫愛",
-    "餡飽哮虎",
-    "紅狼巴伯",
-    "流狼君主保",
-    "博物館圖書岔[宙斯",
-    "【宙斯03]",
-    "迷宮崇拜",
-    "[除員]",
-    "【宙斯07]",
-    "烈膠座藏",
-    "裂痕之結品耳最。",
-    "好友波加曼已登入。",
-    "層盔甲。",
-    "身卡片。",
-    "請稍候片刻",
-    "而盟成波士可多拉已登人。",
-    "泰然卡司特王。",
-    "諾斯身卡片",
-    "有飾品裂作祕笈",
-    "受疹雞負弗雷徒",
-    "卡士柏。孕",
-    "克佑斯身卡片",
-    "卡士拍。知",
-    "（聖之刃）",
-    "酷璧士鬥篷。",
-    "酷特士鬥篷",
-    "巴面特。",
-    "大需長者。品",
-    "美金面具",
-    "黃金面具。",
-    "Successfutlysync",
-    "號可額07",
-    "飾品裂作祕發",
-    "祝量路康",
-    "限時優惠",
-    "彩像產品",
-    "MrBlues[阿頓",
-    "Bluesl07",
-    "聖書（凰風術）。",
-    "且西姆品",
-    "美香奈克佑斯",
-    "泰森卡司",
-    "又長蓋冰茶[世特05]",
-    "古代種射腎甲",
-    "京克佑斯·品",
-    "#漫才少#哈姆#",
-    "成功！短髮女被cue參",
-    "#baseball #mlb#",
-    "Remix",
-    "www【歌害",
-    "作祕笈。",
-    "晉（宣告）",
-    "人號阿頓",
-    "武器裂作祕笈",
-    "密特拉[宙",
-    "人匠人之斧。",
-    "玻減血石皮帶",
-    "巨人鬥籤",
-    "巨人鬥篷。",
-    "勒座斯身卡片",
-    "泡泡澡[阿頓",
-    "血盟成員烈咬已登入。",
-    "血盟成員焰飽哮虎已登入。購",
-    "比默[阿頓07]",
-    "大卡比躍[阿頓07",
-    "亞丁系築弓筋",
-    "益紀體具",
-    "具弗雷徒",
-    "英花香步俄可勒尼亞",
-    "現人利怕",
-    "搭毒步俄有勤尼張",
-    "孟毒步伐阿勒尼亞",
-    "滋毒步俄阿勤尼柔",
-    "人之籤。",
-    "[·灸無糖攝萊]大卻",
-    "[·無精攝萊]大邵",
-    "【·冬無精攝萊]大邸",
-    "·冬無精攝萊】大到品",
-    "黑治特蓋水",
-    "黑品精盜水",
-    "雷帶",
-    "米案莉大劍",
-    "米索莉大創",
-    "巴王",
-    "巴士、",
-    "52",
-    "裏亞德。",
-    "基之創。",
-    "基之劍",
-    "莫辰斯衣王、品",
-    "巴回特",
-    "巴風特",
-    "ARE",
-    "充接",
-    "章（士致命）。",
-    "每天上士",
-    "真死亡",
-    "西姆。",
-    "需無學",
-    "需無常",
-    "座甲",
-    "經甲",
-    "品（心壺表失）",
-    "每3。",
-    "[綠具]烈文坐藏得]",
-    "醬碴掠",
-    "愛內裝",
-    "除真烈咬座然批得",
-    "愛內始",
-    "功皮五花肉",
-    "邀清門",
-    "2周",
-    "量之2調",
-    "邀請門",
-    "片每",
-    "88雅嘎Wick[間朝",
-    "邀睛門",
-    "歐接人",
-    "人腔甲。",
-    "克伍德。",
-    "鴻去款灣去",
-    "俱銘庭",
-    "煙日",
-    "戒指",
-    "2但。",
-    "2值",
-    "38",
-    "烈咬鯊",
-    "呵啊啊！",
-    "阿色巴",
-    "使弓",
-    "醬造掠",
-    "滿焰跑",
-    "地品",
-    "親鐵痘",
-    "力傾很",
-    "3P",
-    "烈咬藏",
-    "尾盔甲",
-    "盜視兵網",
-    "洗衣",
-    "飽哮虎",
-    "章（威士致命）。",
-    "有利白",
-    "但銘庭",
-    "砂牌腐砂牌腐",
-    "裂痕鬥篷。",
-    "烈咬",
-    "炎痕鬥篷",
-    "洗藥店市內",
-    "歐灣去款滑去",
-    "歐去款灣去",
-    "度。",
-    "傅說防具裂作",
-    "2P",
-    "店市內",
-    "人匠人段甲。",
-    "燒焰",
-    "皮帶",
-    "衡生紙浣熊",
-    "親痘",
-    "烈蚊座藏",
-    "監視兵敘",
-    "波克蔬克[阿頓03",
-    "牌腐砂牌質",
-    "猛香步伐阿勒尼",
-    "灣去",
-    "招鏡膩格",
-    "泥龍",
-    "盔甲。",
-    "盛甲",
-    "瞪力恢很",
-    "醉不該死",
-    "風水寶地[阿頓06]",
-    "人腎甲",
-    "波加",
-    "成盟",
-    "[解熊熊梳毛]扁出購",
-    "叔叔親",
-    "甲。",
-    "[解熊熊梳毛]0購",
-    "膩法書（種聖疾走）。",
-    "成諧",
-    "[藏瑪然特]",
-    "[解熊熊梳毛]",
-    "藏瑪然特】",
-    "勒座斯能身卡片",
-    "核死",
-    "黑暗顧飾",
-    "手套。",
-    "格跑",
-    "賠殺圖長埃斯特",
-    "甫。",
-    "本（混亂）。",
-    "成聘",
-    "維喫",
-    "雅得子",
-    "～··不對，是命有雨條？",
-    "行社",
-    "廣手。",
-    "門銘庭",
-    "裂作祕笈",
-    "巨人之榆。",
-    "炒牌腐砂牌腐",
-    "籤甲",
-    "豆勒庫斯",
-    "導勤康斯",
-    "法卷鞋（魚工強化）",
-    "文要食2",
-    "205但。",
-    "光活硬帶20值",
-    "BH",
-    "塔金",
-    "食座管理員",
-    "巨大生色鏈盟",
-    "芮克妮",
-    "頂展-魔族神",
-    "零典",
-    "狐得與",
-    "特玉",
-    "瓶。",
-    "2蘇",
-    "3恆",
-    "5分鐘後開始進行拉敦之項圖戟。",
-    "兵法套（支配)",
-    "是航大包",
-    "副特王·",
-    "娃鞋卡片",
-    "253",
-    "品高茶",
-    "第2",
-    "AT",
-    "好友藏瑪然特已登入。",
-    "部激王 0",
-    "激王口",
-    "濃王0",
-    "好友Mega烈空座已登入。",
-    "守衡手套",
-    "除色止迪加曼我得行",
-    "地量夫",
-    "火之精街",
-    "每。口",
-    "活險",
-    "agic",
-    "娃娃",
-    "文店",
-    "刺特王",
-    "煌木廠城",
-    "'n",
-    "[唯到]",
-    "廚特瓦爵",
-    "阿特瓦附德",
-    "F西85",
-    "宮本武爾輝人"
-  ],
-  "only_boss_messages": false,
-  "whitelisted_messages": [
-    "部各加的冠軍出現在戟場上。",
-    "部善加的冠車出現在稅媽上。",
-    "那魯加的冠車拾退了。",
-    "出現在載場上。",
-    "部善加的冠車撒跑了。",
-    "巴帶博蔬夫人開始華信顯盛的晚餐。",
-    "明始單信置盛的晚餐。",
-    "確始幸偏置盛的晚餐。",
-    "巴角博進天人相藥下一次而消失了。",
-    "巴帶博蔬夫人相的下一次而",
-    "破若斯的斤候除長在要空周菌補袍。",
-    "除長在要空周圍律徊。",
-    "波若斯的廳候度長在要宰周圍律犯。",
-    "波若斯的斥候除長在要空周圍徘。",
-    "拉用修的長久封印。",
-    "陷入了長久的睡眠。",
-    "蜥娛王正在等待挑戟。",
-    "蜥銀王正在等待挑載",
-    "新絮王正在等待機",
-    "蜥端主正在等待挑稅",
-    "機信的頭自在卡司特羣落出",
-    "巴帶博蔬夫人陽始率信算盛的院費。G",
-    "巴帶博蔬夫人用始華偏嬰盛的晚費。",
-    "波若斯的廳候除長在要室周圍排範。",
-    "波巖斯的斤候除長在要全周圍補犯。中小",
-    "波巖斯的斥候羣長在要空周國補包。中個",
-    "波若斯的斥候除長在要密周固律泡。",
-    "波巖斯的廳候除長在要全周國補他。，",
-    "波巖斯的斥候除長激逃了。",
-    "飛能羣出現在能之谷",
-    "升起了紅月。",
-    "消失了。",
-    "蜥王落了",
-    "漸然王落敗了。",
-    "新架主正在等待挑書",
-    "待挑",
-    "待挑靴。",
-    "，在亞丁城堡地下監獄失去了餐",
-    "亡壺的追聚者，在亞丁城堡地下監擬失去了",
-    "亡壺的迫者，正在亞丁城堡地下監擬徘犯。",
-    "亡盤的迫餐者，正在亞丁城至地下蓋擬徘很，",
-    "，正在亞丁城壘地下監擬徘他。C",
-    "拉馬修的長久封印。，",
-    "伐了。",
-    "可吐也的大光術前出面特籤奴家了。",
-    "可吐巴的大咒術前出面特蜜奴載了。心",
-    "術師逃走了，",
-    "術每逃走了。",
-    "居殺者莫利提亞開始導我目碼。",
-    "居教老頁利提亞開始好找目機",
-    "風稅者賣利提亞開始子找目機",
-    "居救者英利提亞開始尊找目紙",
-    "居殺若利提亞開始尋找自攝。",
-    "居教者莫利提亞開始尋找目攝。",
-    "居救着莫利提亞開始尊找目，可",
-    "居牧老莫利提亞開始承我自褲"
-  ],
-  "firebase_appcheck_token": "6LfTh3EtAAAAAL-GPhubU_uX29uNfTPb01PlixKn",
-  "firebase_api_key": "AIzaSyCICtzptbLc7mpqAkf4Vt7mBoNxSax9zMg"
+        "ARE",
+        "充接",
+        "章（士致命）。",
+        "每天上士",
+        "真死亡",
+        "西姆。",
+        "需無學",
+        "需無常",
+        "座甲",
+        "經甲",
+        "品（心壺表失）",
+        "每3。",
+        "[綠具]烈文坐藏得]",
+        "醬碴掠",
+        "愛內裝",
+        "除真烈咬座然批得",
+        "愛內始",
+        "功皮五花肉",
+        "邀清門",
+        "2周",
+        "量之2調",
+        "邀請門",
+        "片每",
+        "88雅嘎Wick[間朝",
+        "邀睛門",
+        "歐接人",
+        "人腔甲。",
+        "克伍德。",
+        "鴻去款灣去",
+        "俱銘庭",
+        "煙日",
+        "戒指",
+        "2但。",
+        "2值",
+        "38",
+        "烈咬鯊",
+        "呵啊啊！",
+        "阿色巴",
+        "使弓",
+        "醬造掠",
+        "滿焰跑",
+        "地品",
+        "親鐵痘",
+        "力傾很",
+        "3P",
+        "烈咬藏",
+        "尾盔甲",
+        "盜視兵網",
+        "洗衣",
+        "飽哮虎",
+        "章（威士致命）。",
+        "有利白",
+        "但銘庭",
+        "砂牌腐砂牌腐",
+        "裂痕鬥篷。",
+        "烈咬",
+        "炎痕鬥篷",
+        "洗藥店市內",
+        "歐灣去款滑去",
+        "歐去款灣去",
+        "度。",
+        "傅說防具裂作",
+        "2P",
+        "店市內",
+        "人匠人段甲。",
+        "燒焰",
+        "皮帶",
+        "衡生紙浣熊",
+        "親痘",
+        "烈蚊座藏",
+        "監視兵敘",
+        "波克蔬克[阿頓03",
+        "牌腐砂牌質",
+        "猛香步伐阿勒尼",
+        "灣去",
+        "招鏡膩格",
+        "泥龍",
+        "盔甲。",
+        "盛甲",
+        "瞪力恢很",
+        "醉不該死",
+        "風水寶地[阿頓06]",
+        "人腎甲",
+        "波加",
+        "成盟",
+        "[解熊熊梳毛]扁出購",
+        "叔叔親",
+        "甲。",
+        "[解熊熊梳毛]0購",
+        "膩法書（種聖疾走）。",
+        "成諧",
+        "[藏瑪然特]",
+        "[解熊熊梳毛]",
+        "藏瑪然特】",
+        "勒座斯能身卡片",
+        "核死",
+        "黑暗顧飾",
+        "手套。",
+        "格跑",
+        "賠殺圖長埃斯特",
+        "甫。",
+        "本（混亂）。",
+        "成聘",
+        "維喫",
+        "雅得子",
+        "～··不對，是命有雨條？",
+        "行社",
+        "廣手。",
+        "門銘庭",
+        "裂作祕笈",
+        "巨人之榆。",
+        "炒牌腐砂牌腐",
+        "籤甲",
+        "豆勒庫斯",
+        "導勤康斯",
+        "法卷鞋（魚工強化）",
+        "文要食2",
+        "205但。",
+        "光活硬帶20值",
+        "BH",
+        "塔金",
+        "食座管理員",
+        "巨大生色鏈盟",
+        "芮克妮",
+        "頂展-魔族神",
+        "零典",
+        "狐得與",
+        "特玉",
+        "瓶。",
+        "2蘇",
+        "3恆",
+        "5分鐘後開始進行拉敦之項圖戟。",
+        "兵法套（支配)",
+        "是航大包",
+        "副特王·",
+        "娃鞋卡片",
+        "253",
+        "品高茶",
+        "第2",
+        "AT",
+        "好友藏瑪然特已登入。",
+        "部激王 0",
+        "激王口",
+        "濃王0",
+        "好友Mega烈空座已登入。",
+        "守衡手套",
+        "除色止迪加曼我得行",
+        "地量夫",
+        "火之精街",
+        "每。口",
+        "活險",
+        "agic",
+        "娃娃",
+        "文店",
+        "刺特王",
+        "煌木廠城",
+        "'n",
+        "[唯到]",
+        "廚特瓦爵",
+        "阿特瓦附德",
+        "F西85",
+        "宮本武爾輝人",
+        "守中有死亡員 ,",
+        "安全驗程序 ,",
+        "得得",
+        ", 淺長今天有啥大王沒出 n 。",
+        ", 淺弁長政 ] 今天有啥大王還出 n",
+        "[ 田斯亞三",
+        "' , 長]兮天有嵧大王沒 n",
+        "[ • 田酒 ] 斯亞三",
+        ", 淺弁長幾點 、 出 。",
+        "[ • 田斯亞三 。 ∕",
+        "[ 夏斯亞三 。",
+        ", 、 田酒",
+        "、 鬃田]斯亞三",
+        "田 ; 創斯亞三",
+        "[ 田我們不",
+        "[ • 田鞌我們搶不巚",
+        "[ • 田酒 ] 我們不贏",
+        ", 田 ; 創們不",
+        "、 田]們不",
+        "田 ; 創找們不 。",
+        "U , 田]我們不",
+        "美井長政",
+        "漢政",
+        "是愛口",
+        ", 淺弁長是 c",
+        "淺長政",
+        "是聖",
+        ", 淺丼長是",
+        "是雲",
+        "是屋口",
+        "' , 長]是",
+        "淺淺",
+        "長長",
+        "[ 田酒 ] 代筆哥來才會贏",
+        "[ • 田代筆哥來才會巚",
+        "、 長] -",
+        "[ 田代哥來才會 。",
+        "• 田創代哥來才會巚 c 、",
+        "田]代衛哥來才言",
+        "迕死亡",
+        ", 淺井長我們去打他們沒打搶得到 : E c",
+        ", 淺長我們去打們打得到吧 ( 「",
+        ", 淺弁長銀下思起 c",
+        ", 淺弁長政 ] 我們去打他們沒打得吧",
+        "' , 長]下置 tÆ 起",
+        ", 淺丼長政 ] 等等還有死期 ?",
+        "' , 長]找們五盯們沒盯 E",
+        ", 淺弁長等等還有死期 ? ? c",
+        "' , 長] E 有死期 ? ? c",
+        "三支",
+        ", 淺弁長要知阿 。",
+        "[ 田鞌有人該是搶得到 - 次出",
+        ", 淺弁長政 ] 要知阿",
+        "、 淺長要知阿",
+        ", 淺長要知坷",
+        "' , 長]要知呵",
+        "[ • 田先石有沒有人昍不然我們",
+        "[ , , 田酒 ] 先有沒有人不然我",
+        "I 長]要知 。",
+        "[ 田酒 ] 先石有沒有人 : E 不然我們",
+        "[ • 田酒 ] 不知有多少人打彲怪",
+        "們打三分",
+        "[ 田不知有多少人打變怪",
+        "[ • 田酒 ] 今天有遇到我先聞我",
+        "[ 田今天有遇我先開我",
+        "他三分",
+        "- 起打我會",
+        "不會",
+        "[ , , 田定會其他我也只遇",
+        "[ , 、 田 iOEt 定會其我也只遇"
+    ],
+    "only_boss_messages": false,
+    "whitelisted_messages": [
+        "部各加的冠軍出現在戟場上。",
+        "部善加的冠車出現在稅媽上。",
+        "那魯加的冠車拾退了。",
+        "出現在載場上。",
+        "部善加的冠車撒跑了。",
+        "巴帶博蔬夫人開始華信顯盛的晚餐。",
+        "明始單信置盛的晚餐。",
+        "確始幸偏置盛的晚餐。",
+        "巴角博進天人相藥下一次而消失了。",
+        "巴帶博蔬夫人相的下一次而",
+        "破若斯的斤候除長在要空周菌補袍。",
+        "除長在要空周圍律徊。",
+        "波若斯的廳候度長在要宰周圍律犯。",
+        "波若斯的斥候除長在要空周圍徘。",
+        "拉用修的長久封印。",
+        "陷入了長久的睡眠。",
+        "蜥娛王正在等待挑戟。",
+        "蜥銀王正在等待挑載",
+        "新絮王正在等待機",
+        "蜥端主正在等待挑稅",
+        "機信的頭自在卡司特羣落出",
+        "巴帶博蔬夫人陽始率信算盛的院費。G",
+        "巴帶博蔬夫人用始華偏嬰盛的晚費。",
+        "波若斯的廳候除長在要室周圍排範。",
+        "波巖斯的斤候除長在要全周圍補犯。中小",
+        "波巖斯的斥候羣長在要空周國補包。中個",
+        "波若斯的斥候除長在要密周固律泡。",
+        "波巖斯的廳候除長在要全周國補他。，",
+        "波巖斯的斥候除長激逃了。",
+        "飛能羣出現在能之谷",
+        "升起了紅月。",
+        "消失了。",
+        "蜥王落了",
+        "漸然王落敗了。",
+        "新架主正在等待挑書",
+        "待挑",
+        "待挑靴。",
+        "，在亞丁城堡地下監獄失去了餐",
+        "亡壺的追聚者，在亞丁城堡地下監擬失去了",
+        "亡壺的迫者，正在亞丁城堡地下監擬徘犯。",
+        "亡盤的迫餐者，正在亞丁城至地下蓋擬徘很，",
+        "，正在亞丁城壘地下監擬徘他。C",
+        "拉馬修的長久封印。，",
+        "伐了。",
+        "可吐也的大光術前出面特籤奴家了。",
+        "可吐巴的大咒術前出面特蜜奴載了。心",
+        "術師逃走了，",
+        "術每逃走了。",
+        "居殺者莫利提亞開始導我目碼。",
+        "居教老頁利提亞開始好找目機",
+        "風稅者賣利提亞開始子找目機",
+        "居救者英利提亞開始尊找目紙",
+        "居殺若利提亞開始尋找自攝。",
+        "居教者莫利提亞開始尋找目攝。",
+        "居救着莫利提亞開始尊找目，可",
+        "居牧老莫利提亞開始承我自褲"
+    ],
+    "firebase_appcheck_token": "6LfTh3EtAAAAAL-GPhubU_uX29uNfTPb01PlixKn",
+    "firebase_api_key": "AIzaSyCICtzptbLc7mpqAkf4Vt7mBoNxSax9zMg"
 }

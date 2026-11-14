@@ -255,6 +255,8 @@ class BossTracker:
         best_match = None
         best_score = -1
         for rule in self.rules:
+            if rule.get("type") == "fixed":
+                continue
             for event_type, key in (("spawn", "spawn_keywords"), ("death", "death_keywords")):
                 kws = rule.get(key, [])
                 if self._check_keywords(line, kws):
@@ -272,6 +274,8 @@ class BossTracker:
             return False
         line_lower = line.lower()
         for rule in self.rules:
+            if rule.get("type") == "fixed":
+                continue
             boss_name = rule.get("name", "")
             if boss_name and not self._is_false_death_verb(line_lower, boss_name.lower()) and boss_name.lower() in line_lower:
                 return True
@@ -296,6 +300,9 @@ class BossTracker:
             return None
 
         state = self.states[boss_name]
+        if state.get("type") == "fixed":
+            return None
+
         time_str = time_obj.isoformat()
 
         # Rule: OCR takes absolute precedence over manual
@@ -355,20 +362,14 @@ class BossTracker:
             return None
 
         state = self.states[boss_name]
+        if state.get("type") == "fixed":
+            return None
+
         time_str = time_obj.isoformat()
 
-        if state.get("type") == "fixed":
-            # Fixed schedule boss death only logs last_death_time; next_spawn_time is strictly locked to schedule relative to now
-            next_spawn_str = self.calculate_next_fixed_spawn(
-                state.get("days", [0, 1, 2, 3, 4, 5, 6]),
-                state.get("fixed_times", ["18:00"]),
-                datetime.now()
-            )
-            next_spawn_time = datetime.fromisoformat(next_spawn_str) if next_spawn_str else None
-        else:
-            cooldown_delta = timedelta(minutes=state["cooldown_mins"])
-            next_spawn_time = time_obj + cooldown_delta
-            next_spawn_str = next_spawn_time.isoformat()
+        cooldown_delta = timedelta(minutes=state["cooldown_mins"])
+        next_spawn_time = time_obj + cooldown_delta
+        next_spawn_str = next_spawn_time.isoformat()
 
         # Conflict resolution logic
         if state.get("last_death_time"):
