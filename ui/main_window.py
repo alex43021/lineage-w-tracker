@@ -754,6 +754,38 @@ class CaptureWorker(QThread):
             if len(self.chat_history_buffer) > 100:
                 del self.chat_history_buffer[:-100]
 
+        # Check boss tracker rules for whitelisted lines
+        all_events = []
+        state_changed = False
+        
+        for cleaned_line, event_time, is_whitelisted in parsed_events:
+            if is_whitelisted:
+                events = self.boss_tracker.process_ocr_lines([cleaned_line], event_time)
+                if events:
+                    state_changed = True
+                    all_events.extend(events)
+                
+        if state_changed:
+            # Sync states to Firebase
+            if self.firebase.is_configured():
+                self.firebase.update_boss_states(self.boss_tracker.states)
+            
+            # Emit back to UI
+            self.boss_states_signal.emit(self.boss_tracker.states)
+            
+            # Send Web Push alerts for detected events
+            for ev in all_events:
+                boss = ev["boss"]
+                ev_type = ev["type"]
+                
+                title = f"👹 王怪警報: {boss}"
+                if ev_type == "spawn":
+                    body = f"偵測到對話：{boss} 已出生！"
+                else:
+                    body = f"偵測到對話：{boss} 已擊敗！下次預計出生時間 {ev['next_spawn']}"
+                
+                self.broadcast_push_notification(title, body)
+
     @staticmethod
     def is_blacklisted_line(line, exclusions):
         """Check if line matches exact string, substring, or wildcard pattern (*, ?) in exclusions."""

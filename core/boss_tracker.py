@@ -205,10 +205,12 @@ class BossTracker:
             # Try fuzzy check if length of keyword is at least 3 characters
             found_fuzzy = False
             if len(kw_lower) >= 3:
+                # 3-char keywords allow 1 typo (2/3 = 0.666), 4+ chars require 70%+ similarity
+                min_sim = 0.65 if len(kw_lower) == 3 else 0.70
                 for i in range(len(line_lower) - len(kw_lower) + 1):
                     sub = line_lower[i:i+len(kw_lower)]
                     sim = difflib.SequenceMatcher(None, sub, kw_lower).ratio()
-                    if sim >= 0.75: # 75% character similarity
+                    if sim >= min_sim:
                         found_fuzzy = True
                         break
             if not found_fuzzy:
@@ -218,17 +220,26 @@ class BossTracker:
         if all_matched:
             return True
 
-        # 2. Resilient Fallback: If the primary Boss Name keyword is in line, check for generic action indicators
+        # 2. Resilient Fallback: If the primary Boss Name keyword is in line (or fuzzy matches), check for generic action indicators
         if len(keywords) >= 2:
             boss_name_kw = keywords[0].lower()
-            if boss_name_kw in line_lower:
+            boss_matched = boss_name_kw in line_lower
+            if not boss_matched and len(boss_name_kw) >= 3:
+                min_sim = 0.65 if len(boss_name_kw) == 3 else 0.70
+                for i in range(len(line_lower) - len(boss_name_kw) + 1):
+                    sub = line_lower[i:i+len(boss_name_kw)]
+                    if difflib.SequenceMatcher(None, sub, boss_name_kw).ratio() >= min_sim:
+                        boss_matched = True
+                        break
+
+            if boss_matched:
                 action_kw = keywords[1].lower()
                 # If secondary keyword is a death term ("擊敗", "死亡", etc.)
-                if any(term in action_kw for term in ["擊", "敗", "死", "消"]):
+                if any(term in action_kw for term in ["擊", "敗", "死", "消", "倒"]):
                     if any(term in line_lower for term in ["擊", "敗", "死", "消", "倒", "陣"]):
                         return True
                 # If secondary keyword is a spawn term ("出現", "重生", etc.)
-                if any(term in action_kw for term in ["現", "生", "臨", "出"]):
+                if any(term in action_kw for term in ["現", "生", "臨", "出", "降"]):
                     if any(term in line_lower for term in ["現", "生", "臨", "出", "降", "到"]):
                         return True
                         

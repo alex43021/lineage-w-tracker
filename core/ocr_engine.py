@@ -11,8 +11,9 @@ logger = logging.getLogger(__name__)
 
 class OCREngine:
     def __init__(self, lang=None):
-        self.lang = lang
+        self.lang = lang or "zh-Hant"
         self.paddle_ocr = None
+        self.current_paddle_lang = None
 
     @staticmethod
     def get_available_languages():
@@ -42,8 +43,7 @@ class OCREngine:
 
         if use_yellow_filter:
             # Yellow-only + Timestamp mask:
-            # Left 65%: Keep only yellow system words (H: 10-36, S: 40-255, V: 75-255)
-            # Right 35%: Keep yellow OR white/grey timestamps (V >= 80, S <= 55)
+            # Keep yellow system/boss notices and white/grey timestamps across full width
             h, w = img.shape[:2]
             hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
             
@@ -55,11 +55,7 @@ class OCREngine:
             upper_white = np.array([180, 55, 255])
             white_mask = cv2.inRange(hsv, lower_white, upper_white)
             
-            combined_mask = np.zeros_like(yellow_mask)
-            split_col = int(w * 0.65) # Left 65% keeps only yellow, right 35% keeps yellow or white/gray
-            
-            combined_mask[:, :split_col] = yellow_mask[:, :split_col]
-            combined_mask[:, split_col:] = cv2.bitwise_or(yellow_mask[:, split_col:], white_mask[:, split_col:])
+            combined_mask = cv2.bitwise_or(yellow_mask, white_mask)
             
             # Apply mask to the original color image to preserve anti-aliased text boundaries and colors
             masked_color = cv2.bitwise_and(img, img, mask=combined_mask)
@@ -82,16 +78,25 @@ class OCREngine:
                 'lines': List of recognized lines (text only).
         """
         try:
-            # Lazy initialize PaddleOCR in the worker thread (prevents UI freeze during startup)
-            if self.paddle_ocr is None:
-                logger.info("Initializing PaddleOCR with flagship Chinese model (ch)...")
+            paddle_lang_map = {
+                "zh-Hant": "chinese_cht",
+                "zh-Hans": "ch",
+                "en-US": "en",
+                "ko-KR": "korean"
+            }
+            target_lang = paddle_lang_map.get(self.lang, "chinese_cht")
+
+            # Lazy initialize or reload PaddleOCR if language changed
+            if self.paddle_ocr is None or getattr(self, "current_paddle_lang", None) != target_lang:
+                logger.info(f"Initializing PaddleOCR with model lang: {target_lang}...")
                 from paddleocr import PaddleOCR
                 self.paddle_ocr = PaddleOCR(
                     use_angle_cls=False, 
-                    lang="ch",
+                    lang=target_lang,
                     show_log=False,
                     enable_mkldnn=False
                 )
+                self.current_paddle_lang = target_lang
 
             proc_img = self.preprocess_image(
                 img, 
