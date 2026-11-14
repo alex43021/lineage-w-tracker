@@ -1,6 +1,8 @@
 import logging
 import cv2
 import numpy as np
+import re
+import sys
 
 try:
     import zhconv
@@ -27,7 +29,7 @@ class OCREngine:
             ("ko-KR", "한국어 (Korean)"),
         ]
 
-    def preprocess_image(self, img, threshold_val=150, scale=2, use_binarization=False, use_yellow_filter=True, for_ocr=True):
+    def preprocess_image(self, img, threshold_val=150, scale=1, use_binarization=False, use_yellow_filter=True, for_ocr=True):
         """
         Preprocess the chat screenshot to maximize OCR accuracy:
         1. Resize (upscale) by `scale` factor.
@@ -36,10 +38,10 @@ class OCREngine:
         if img is None:
             return None
 
-        # 1. Resize to enlarge text (makes OCR of small fonts much more reliable)
+        # 1. Resize if scale factor requested
         if scale > 1:
             h, w = img.shape[:2]
-            img = cv2.resize(img, (w * scale, h * scale), interpolation=cv2.INTER_CUBIC)
+            img = cv2.resize(img, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_LINEAR)
 
         if use_yellow_filter:
             # Yellow-only + Timestamp mask:
@@ -69,14 +71,66 @@ class OCREngine:
         _, thresh = cv2.threshold(gray, threshold_val, 255, cv2.THRESH_BINARY)
         return thresh
 
-    def recognize_text(self, img, threshold_val=150, scale=2, use_binarization=False, use_yellow_filter=True, engine_type="paddleocr"):
+    def recognize_text(self, img, threshold_val=150, scale=1, use_binarization=False, use_yellow_filter=True, engine_type="winocr"):
         """
-        Preprocesses the image and performs OCR using PaddleOCR.
+        Preprocesses the image and performs OCR using Windows Media OCR (winocr) or PaddleOCR.
         Returns:
             dict containing:
                 'text': Full recognized text as a single string.
                 'lines': List of recognized lines (text only).
         """
+        proc_img = self.preprocess_image(
+            img, 
+            threshold_val=threshold_val, 
+            scale=scale, 
+            use_binarization=use_binarization,
+            use_yellow_filter=use_yellow_filter,
+            for_ocr=True
+        )
+        if proc_img is None:
+            return {"text": "", "lines": []}
+
+        # Check if there is enough active text content (non-black pixels) to run OCR
+        gray_proc = cv2.cvtColor(proc_img, cv2.COLOR_BGR2GRAY)
+        non_zero_count = cv2.countNonZero(gray_proc)
+        del gray_proc
+
+        if non_zero_count < 80:
+            del proc_img
+            return {"text": "", "lines": []}
+
+        # 1. Primary: Windows Media OCR (Fastest & Most Accurate on Windows)
+        if engine_type in ("winocr", "auto") and sys.platform == "win32":
+            try:
+                import winocr
+                win_lang = self.lang if self.lang else "zh-Hant"
+                res = winocr.recognize_cv2_sync(proc_img, lang=win_lang)
+                
+                text_lines = []
+                for line_obj in res.get("lines", []):
+                    line_str = line_obj.get("text", "").strip()
+                    if not line_str:
+                        continue
+                    # Remove spaces between Chinese/CJK characters inserted by WinOCR
+                    line_clean = re.sub(r'(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])', '', line_str)
+                    # Normalize full-width brackets
+                    line_clean = re.sub(r'[\u3010\u3014\uff3b]', '[', line_clean)
+                    line_clean = re.sub(r'[\u3011\u3015\uff3d亅]', ']', line_clean)
+                    
+                    if zhconv:
+                        try:
+                            line_clean = zhconv.convert(line_clean, 'zh-hant')
+                        except Exception:
+                            pass
+                    text_lines.append(line_clean)
+                
+                if text_lines:
+                    full_text = " ".join(text_lines)
+                    return {"text": full_text, "lines": text_lines}
+            except Exception as e:
+                logger.warning(f"WinOCR recognition failed or unavailable: {e}. Falling back to PaddleOCR...")
+
+        # 2. Secondary / Fallback: PaddleOCR
         try:
             paddle_lang_map = {
                 "zh-Hant": "chinese_cht",
@@ -98,75 +152,24 @@ class OCREngine:
                 )
                 self.current_paddle_lang = target_lang
 
-            proc_img = self.preprocess_image(
-                img, 
-                threshold_val=threshold_val, 
-                scale=scale, 
-                use_binarization=use_binarization,
-                use_yellow_filter=use_yellow_filter,
-                for_ocr=True
-            )
-            if proc_img is None:
-                return {"text": "", "lines": []}
-
-            # Check if there is enough active text content (non-black pixels) to run OCR
-            gray_proc = cv2.cvtColor(proc_img, cv2.COLOR_BGR2GRAY)
-            non_zero_count = cv2.countNonZero(gray_proc)
-            del gray_proc
-
-            if non_zero_count < 150:
-                del proc_img
-                return {"text": "", "lines": []}
-
             # Run PaddleOCR
             result = self.paddle_ocr.ocr(proc_img, cls=False)
             del proc_img
             
             text_lines = []
             if result and result[0]:
-                yellow_mask = None
-                if use_yellow_filter:
-                    hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
-                    lower_yellow = np.array([5, 20, 50])
-                    upper_yellow = np.array([45, 255, 255])
-                    yellow_mask = cv2.inRange(hsv, lower_yellow, upper_yellow)
-                    del hsv
-
                 for line_data in result[0]:
                     line_text = line_data[1][0].strip()
                     if not line_text:
                         continue
                     
-                    # Convert to Traditional Chinese using zhconv if available
                     if zhconv:
                         try:
                             line_text = zhconv.convert(line_text, 'zh-hant')
                         except Exception as e:
                             logger.error(f"zhconv convert failed: {e}")
                     
-                    if use_yellow_filter and yellow_mask is not None:
-                        try:
-                            # Bounding box coords format in PaddleOCR: [[x1, y1], [x2, y2], [x3, y3], [x4, y4]]
-                            box = line_data[0]
-                            ys = [pt[1] for pt in box]
-                            min_y = int(min(ys) / scale)
-                            max_y = int(max(ys) / scale)
-                            
-                            min_y = max(0, min_y)
-                            max_y = min(img.shape[0], max_y)
-                            
-                            line_yellow_mask = yellow_mask[min_y:max_y, :]
-                            yellow_count = cv2.countNonZero(line_yellow_mask)
-                            
-                            if yellow_count < 15:
-                                continue
-                        except Exception as e:
-                            logger.error(f"PaddleOCR yellow count check failed: {e}")
-                            
                     text_lines.append(line_text)
-                
-                if yellow_mask is not None:
-                    del yellow_mask
             
             full_text = " ".join(text_lines)
             return {

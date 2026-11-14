@@ -1,13 +1,15 @@
 {
-  "hwnd": 67046,
+  "hwnd": 3933308,
   "crop_x": 470,
   "crop_y": 550,
   "crop_w": 177,
   "crop_h": 30,
   "ocr_threshold": 150,
-  "ocr_interval_s": 2.0,
+  "ocr_interval_s": 1.0,
   "dedup_threshold": 0.75,
   "ocr_lang": "zh-Hant",
+  "ocr_engine": "winocr",
+  "ocr_scale": 1,
   "firebase_url": "https://wchat-6ea90-default-rtdb.asia-southeast1.firebasedatabase.app/",
   "firebase_passcode": "123456789",
   "vapid_private_key": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgzPZVAL8ms/a4IRz4\nQSaLmPhQUe5carH+eZ68s24eoP2hRANCAAQ6zL+f/ZXtj+zC1vUTS5GvjsYnrCfx\nIm6W7AHgU6xYwG8kAix0sqSMvNyvaT5FCawhgdtplfaxFFTkqIBhQdHa\n-----END PRIVATE KEY-----\n",
@@ -1647,7 +1649,7 @@
   ],
   "use_binarization": false,
   "show_binarized": false,
-  "use_yellow_filter": true,
+  "use_yellow_filter": false,
   "ocr_corrections": {
     "殺數者在死亡座城徘徵": "殺戮者在死亡廢墟徘徊",
     "敘數老在死亡應城徘包": "殺戮者在死亡廢墟遭到討伐了",
@@ -2758,7 +2760,8 @@
     "[唯到]",
     "廚特瓦爵",
     "阿特瓦附德",
-    "F西85"
+    "F西85",
+    "宮本武爾輝人"
   ],
   "only_boss_messages": false,
   "whitelisted_messages": [

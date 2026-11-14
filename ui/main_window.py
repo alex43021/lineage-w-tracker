@@ -587,9 +587,10 @@ class CaptureWorker(QThread):
             ocr_res = self.ocr_engine.recognize_text(
                 frame, 
                 threshold_val=threshold_val, 
-                scale=2, 
+                scale=self.settings.get("ocr_scale", 1), 
                 use_binarization=self.settings.get("use_binarization", False),
-                use_yellow_filter=self.settings.get("use_yellow_filter", True)
+                use_yellow_filter=self.settings.get("use_yellow_filter", True),
+                engine_type=self.settings.get("ocr_engine", "winocr")
             )
             raw_lines = ocr_res.get("lines", [])
             
@@ -613,7 +614,7 @@ class CaptureWorker(QThread):
         Cleans OCR time string mismatches like l9:25, 20o1, [19.25] to standard 19:25.
         """
         # Remove brackets and punctuation from ends
-        w = word.strip("[]()〔〕{}<>.,:：-_ ")
+        w = word.strip("[]()〔〕{}<>.,:：-_ 【】亅")
         
         # Replace common digit OCR mismatches
         char_map = {
@@ -645,7 +646,7 @@ class CaptureWorker(QThread):
         from datetime import datetime, time, timedelta
 
         # Strip trailing punctuation/spaces first
-        line_str = line.strip().rstrip("[]()〔〕{}<>.,:：-_ ")
+        line_str = line.strip().rstrip("[]()〔〕{}<>.,:：-_ 【】亅")
         parts = line_str.split()
         if not parts:
             return line, reference_time
@@ -672,6 +673,10 @@ class CaptureWorker(QThread):
                 m = int(match.group(2))
                 s = 0
                 
+                # Heuristic: [1 combined into 4 (e.g. [19:00 -> 49:00)
+                if 40 <= h <= 49:
+                    h -= 30
+
                 if 0 <= h < 24 and 0 <= m < 60:
                     # Construct datetime on the reference day
                     msg_dt = datetime.combine(reference_time.date(), time(h, m, s))
@@ -1293,6 +1298,14 @@ class MainWindow(QWidget):
 
         self.ocr_lang_combo = QComboBox()
 
+        self.ocr_engine_combo = QComboBox()
+        self.ocr_engine_combo.addItem("Windows 系統原生 OCR (微軟高準度/極速/推薦)", "winocr")
+        self.ocr_engine_combo.addItem("PaddleOCR (離線深度學習模型)", "paddleocr")
+        saved_engine = self.settings.get("ocr_engine", "winocr")
+        idx_engine = self.ocr_engine_combo.findData(saved_engine)
+        if idx_engine >= 0:
+            self.ocr_engine_combo.setCurrentIndex(idx_engine)
+
         ocr_vbox.addWidget(self.only_boss_messages_chk)
         ocr_vbox.addWidget(self.use_yellow_filter_chk)
         ocr_vbox.addWidget(self.use_binarization_chk)
@@ -1305,6 +1318,8 @@ class MainWindow(QWidget):
         ocr_grid.addWidget(self.ocr_interval_spin, 0, 3)
         ocr_grid.addWidget(QLabel("辨識語言:"), 1, 0)
         ocr_grid.addWidget(self.ocr_lang_combo, 1, 1, 1, 3)
+        ocr_grid.addWidget(QLabel("OCR 引擎:"), 2, 0)
+        ocr_grid.addWidget(self.ocr_engine_combo, 2, 1, 1, 3)
         ocr_vbox.addLayout(ocr_grid)
         config_layout.addWidget(ocr_group)
 
@@ -1684,6 +1699,7 @@ class MainWindow(QWidget):
         self.settings["ocr_threshold"] = self.ocr_threshold_spin.value()
         self.settings["ocr_interval_s"] = float(self.ocr_interval_spin.value())
         self.settings["ocr_lang"] = self.ocr_lang_combo.currentData()
+        self.settings["ocr_engine"] = self.ocr_engine_combo.currentData()
         
         self.save_settings()
         self.log_message("系統設定已儲存。")
@@ -2164,16 +2180,28 @@ class MainWindow(QWidget):
         if frame is None:
             QMessageBox.critical(self, "錯誤", "擷圖失敗！請確認遊戲視窗未最小化或未關閉。")
             return
+
+        # Save debug screenshot for verification
+        try:
+            import os
+            import cv2
+            os.makedirs("logs", exist_ok=True)
+            cv2.imwrite("logs/debug_crop_raw.png", frame)
+            logger.info("Saved debug screenshot to logs/debug_crop_raw.png")
+        except Exception as e:
+            logger.warning(f"Failed to save debug crop: {e}")
             
         # Run OCR
         threshold_val = self.ocr_threshold_spin.value()
+        engine_type = self.ocr_engine_combo.currentData() if hasattr(self, "ocr_engine_combo") else self.settings.get("ocr_engine", "winocr")
         ocr_engine = OCREngine(lang=self.ocr_lang_combo.currentData())
         ocr_res = ocr_engine.recognize_text(
             frame, 
             threshold_val=threshold_val, 
-            scale=2, 
+            scale=self.settings.get("ocr_scale", 1), 
             use_binarization=self.settings.get("use_binarization", False),
-            use_yellow_filter=self.settings.get("use_yellow_filter", True)
+            use_yellow_filter=self.settings.get("use_yellow_filter", True),
+            engine_type=engine_type
         )
         
         raw_text = ocr_res.get("text", "").strip()
@@ -2183,17 +2211,19 @@ class MainWindow(QWidget):
         if not raw_text:
             msg = (
                 "辨識結果為空！\n\n"
+                "已將目前擷取的真實畫面存入 logs/debug_crop_raw.png。\n\n"
                 "可能原因：\n"
-                "1. 擷取範圍未對準聊天室（請確認『對話擷取區域預覽』中是否包含文字）。\n"
-                "2. 二值化閥值太高或太低（請勾選『顯示二值化黑白影像』，若畫面全黑請調低閥值，若全白請調高閥值）。"
+                "1. 擷取範圍未對準聊天室（請打開 logs/debug_crop_raw.png 檢查畫面是否有包含文字）。\n"
+                "2. 若有勾選二值化或黃字濾鏡，閥值可能太高或字體顏色未符合。"
             )
             QMessageBox.warning(self, "測試辨識結果", msg)
         else:
             lines_str = "\n".join([f"- {line}" for line in lines])
             msg = (
-                f"辨識成功！共偵測到 {len(lines)} 行文字：\n\n"
+                f"【{engine_type.upper()} 辨識成功】共偵測到 {len(lines)} 行文字：\n\n"
                 f"{lines_str}\n\n"
-                f"完整辨識內容：\n{raw_text}"
+                f"完整內容：\n{raw_text}\n\n"
+                f"(擷取畫面已存檔至 logs/debug_crop_raw.png，可開啟確認裁切位置是否正確)"
             )
             QMessageBox.information(self, "測試辨識結果", msg)
 
