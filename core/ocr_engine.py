@@ -75,6 +75,17 @@ class OCREngine:
             return masked_color
 
         if not use_binarization:
+            if for_ocr:
+                # Max(R, G, B) keeps yellow/orange/purple/white text bright while suppressing dark backgrounds
+                max_ch = np.max(img, axis=2)
+                p_low, p_high = np.percentile(max_ch, (20, 99))
+                if p_high > p_low:
+                    stretched = np.clip(
+                        (max_ch.astype(np.float32) - p_low) * 255.0 / (p_high - p_low),
+                        0,
+                        255,
+                    ).astype(np.uint8)
+                    return cv2.cvtColor(stretched, cv2.COLOR_GRAY2BGR)
             return img
 
         # 2. Convert to Grayscale & Binary Thresholding (optional)
