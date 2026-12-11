@@ -169,6 +169,14 @@ class FirebaseClient:
             logger.error(f"Firebase get_boss_states failed: {e}")
             return {}
 
+    @staticmethod
+    def _encode_rtdb_key(key):
+        """Encode characters forbidden in Firebase RTDB keys (., $, #, [, ], /) using percent-encoding."""
+        s = str(key).strip()
+        for ch, enc in (("%", "%25"), (".", "%2E"), ("$", "%24"), ("#", "%23"), ("[", "%5B"), ("]", "%5D"), ("/", "%2F")):
+            s = s.replace(ch, enc)
+        return s
+
     def update_boss_states(self, states):
         """Upload current boss states using non-destructive safe merge."""
         url = self._get_url("boss_states")
@@ -199,7 +207,10 @@ class FirebaseClient:
                                 if field_v is not None or field_k not in merged[k]:
                                     merged[k][field_k] = field_v
 
-            response = self.session.put(url, json=merged, timeout=5)
+            encoded_payload = {self._encode_rtdb_key(k): v for k, v in merged.items()}
+            response = self.session.put(url, json=encoded_payload, timeout=5)
+            if response.status_code != 200:
+                logger.error(f"Firebase update_boss_states HTTP {response.status_code}: {response.text[:300]}")
             return response.status_code == 200
         except Exception as e:
             logger.error(f"Firebase update_boss_states failed: {e}")
@@ -295,7 +306,7 @@ class FirebaseClient:
         if not boss_name:
             return False
         import urllib.parse
-        encoded_key = urllib.parse.quote(str(boss_name).strip())
+        encoded_key = urllib.parse.quote(self._encode_rtdb_key(boss_name), safe="")
         url = self._get_url(f"boss_states/{encoded_key}")
         if not url:
             return False
