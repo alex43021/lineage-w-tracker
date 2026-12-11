@@ -22,7 +22,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "四大精靈區域 (風/地/火/水)"
   },
   {
     "name": "克特",
@@ -41,7 +42,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "沒落者痕跡"
   },
   {
     "name": "阿勒尼亞",
@@ -60,7 +62,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "阿勒尼亞巢穴"
   },
   {
     "name": "古代巨人",
@@ -74,7 +77,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "黃昏山脈"
   },
   {
     "name": "巫師",
@@ -93,7 +97,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "黑戰艦 3樓"
   },
   {
     "name": "被遺忘者阿爾斯卡利亞",
@@ -112,7 +117,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "鏡子的空洞"
   },
   {
     "name": "死亡",
@@ -126,7 +132,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "世界地監 (象牙塔)"
   },
   {
     "name": "古拉",
@@ -140,7 +147,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "象牙塔 (炎魔陣營)"
   },
   {
     "name": "巨蟻女皇",
@@ -157,7 +165,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "蟻穴深處"
   },
   {
     "name": "墮落",
@@ -170,7 +179,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "象牙塔 / 異界地監"
   },
   {
     "name": "惡魔",
@@ -183,7 +193,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "象牙塔 / 異界地監"
   },
   {
     "name": "哈汀",
@@ -196,7 +207,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "空虛的裂痕 第2層"
   },
   {
     "name": "卡爾圖藍",
@@ -209,7 +221,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "妖魔城堡內城"
   },
   {
     "name": "扭曲的傑尼斯女王",
@@ -228,7 +241,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 1樓"
   },
   {
     "name": "死亡的殭屍王",
@@ -247,7 +261,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 4樓"
   },
   {
     "name": "殘酷的艾莉絲",
@@ -266,7 +281,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 7樓"
   },
   {
     "name": "不信的幻象眼魔",
@@ -285,7 +301,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 2樓"
   },
   {
     "name": "地獄的黑豹",
@@ -304,7 +321,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 5樓"
   },
   {
     "name": "黑暗的騎士范德",
@@ -323,7 +341,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 8樓"
   },
   {
     "name": "恐怖的吸血鬼",
@@ -342,7 +361,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 3樓"
   },
   {
     "name": "不死的木乃伊王",
@@ -361,7 +381,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 6樓"
   },
   {
     "name": "不滅的巫妖",
@@ -380,7 +401,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 9樓"
   },
   {
     "name": "傲慢的烏格奴斯",
@@ -399,7 +421,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 10樓"
   },
   {
     "name": "黑色亡靈萊奧斯",
@@ -418,7 +441,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "亞丁城堡地下監獄 3樓"
   },
   {
     "name": "死亡騎士",
@@ -436,7 +460,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "古魯丁地監 5~7層"
   },
   {
     "name": "漆黑的死亡騎士",
@@ -449,7 +474,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "古魯丁地監 (世界地監)"
   },
   {
     "name": "鑽石高崙",
@@ -462,7 +488,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "輪替世界首領"
   },
   {
     "name": "船長卡利索",
@@ -475,7 +502,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "輪替世界首領"
   },
   {
     "name": "疾風的巨大飛龍",
@@ -488,7 +516,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "龍之谷 / 輪替世界首領"
   },
   {
     "name": "巨大蜈蚣",
@@ -501,7 +530,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "沙漠 / 輪替世界首領"
   },
   {
     "name": "大黑長者",
@@ -514,7 +544,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "龍之谷地監 4~6層"
   },
   {
     "name": "狂風的夏斯奇",
@@ -527,7 +558,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "艾爾摩激戰地"
   },
   {
     "name": "憤怒的/兇惡的飛龍王",
@@ -541,7 +573,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "龍之谷 / 競技場地監"
   },
   {
     "name": "古代守護者",
@@ -554,7 +587,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監"
   },
   {
     "name": "亞力安王",
@@ -567,7 +601,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監"
   },
   {
     "name": "巨大牛人",
@@ -580,7 +615,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監"
   },
   {
     "name": "自警團長馬托爾",
@@ -599,7 +635,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監"
   },
   {
     "name": "不死鳥",
@@ -615,7 +652,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監"
   },
   {
     "name": "塔坤",
@@ -630,7 +668,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "競技場地監 / 庫庫爾坎祭壇"
   },
   {
     "name": "歐西里斯",
@@ -643,7 +682,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "底比斯・歐西里斯祭壇"
   },
   {
     "name": "傑弗雷庫",
@@ -656,7 +696,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "提卡爾寺院・庫庫爾坎祭壇"
   },
   {
     "name": "暗殺軍王史雷佛",
@@ -670,7 +711,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "拉斯塔巴德・地下競技場"
   },
   {
     "name": "冥法軍王海露拜",
@@ -684,7 +726,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "拉斯塔巴德・惡魔之路祭壇"
   },
   {
     "name": "魔獸軍王巴蘭卡",
@@ -698,7 +741,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "拉斯塔巴德・突擊隊訓練場"
   },
   {
     "name": "法令軍王蕾雅",
@@ -712,7 +756,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "拉斯塔巴德・黑魔法研究室"
   },
   {
     "name": "亡靈可利波斯",
@@ -726,7 +771,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "拉斯塔巴德・中央廣場"
   },
   {
     "name": "狂神夜",
@@ -739,7 +785,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "封桃仙國・百陰寺"
   },
   {
     "name": "霧華",
@@ -752,7 +799,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "封桃仙國・無極恕月"
   },
   {
     "name": "前哨基地隊長巴爾加勒",
@@ -765,7 +813,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "多魯嘉秘密基地：禁區・龍之墓"
   },
   {
     "name": "暴走的貝格拉斯",
@@ -778,7 +827,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "多魯嘉秘密基地：禁區・飛龍峽谷"
   },
   {
     "name": "血腥龍",
@@ -791,7 +841,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "多魯嘉秘密基地：禁區・搖籃"
   },
   {
     "name": "法利昂",
@@ -804,7 +855,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "水龍窟 (水龍棲息地)"
   },
   {
     "name": "艾奇德娜",
@@ -817,7 +869,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "支配之塔"
   },
   {
     "name": "鐮刀死神",
@@ -830,7 +883,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "傲慢之塔 頂層"
   },
   {
     "name": "支配的先知",
@@ -843,7 +897,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "支配之塔 / 世界首領"
   },
   {
     "name": "[傳統] 克特",
@@ -856,7 +911,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "話島 / 古魯丁野外 (傳統)"
   },
   {
     "name": "[傳統] 巴風特",
@@ -869,7 +925,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "說話之島地監 3樓 (傳統)"
   },
   {
     "name": "冰之女王",
@@ -882,7 +939,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "水晶洞穴 (冰之女王宮殿)"
   },
   {
     "name": "守門人拉克沙爾",
@@ -895,7 +953,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "深淵：決戰渡口・滅亡之城"
   },
   {
     "name": "菈特莫爾",
@@ -908,7 +967,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "深淵：決戰渡口・深淵奈落"
   },
   {
     "name": "地龍守護騎士",
@@ -921,7 +981,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "地龍窟 (安塔瑞斯棲息地)"
   },
   {
     "name": "安塔瑞斯",
@@ -934,7 +995,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "地龍窟 (安塔瑞斯棲息地)"
   },
   {
     "name": "梅塔特隆",
@@ -947,7 +1009,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "神界地監"
   },
   {
     "name": "墮落者迪亞勒",
@@ -960,7 +1023,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "風龍窟深處 (風龍的痕跡)"
   },
   {
     "name": "林德拜爾",
@@ -973,7 +1037,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "林德拜爾棲息地"
   },
   {
     "name": "扭曲的席琳",
@@ -986,7 +1051,8 @@ const defaultBossRules = [
     ],
     "spawn_keywords": [],
     "death_keywords": [],
-    "cooldown_mins": 1440
+    "cooldown_mins": 1440,
+    "location": "席琳聖所"
   },
   {
     "name": "獻上祭品的庫約",
@@ -1000,7 +1066,8 @@ const defaultBossRules = [
       "庫約",
       "擊敗"
     ],
-    "cooldown_mins": 360
+    "cooldown_mins": 360,
+    "location": "說話之島地監 1樓"
   },
   {
     "cooldown_mins": 240,
@@ -1010,7 +1077,8 @@ const defaultBossRules = [
     "name": "屠殺者莫利提亞",
     "spawn_keywords": [
       "屠殺者莫利提亞開始尋找目標。"
-    ]
+    ],
+    "location": "亞丁・光與影子森林"
   },
   {
     "cooldown_mins": 240,
@@ -1020,7 +1088,8 @@ const defaultBossRules = [
     "name": "殺戮者",
     "spawn_keywords": [
       "殺戮者在死亡廢墟徘徊"
-    ]
+    ],
+    "location": "古魯丁・死亡廢墟"
   },
   {
     "cooldown_mins": 240,
@@ -1030,7 +1099,8 @@ const defaultBossRules = [
     "name": "奧杜亞",
     "spawn_keywords": [
       "龍牙兵的鬥士在古魯丁地監徘徊。"
-    ]
+    ],
+    "location": "古魯丁地監 4樓"
   },
   {
     "cooldown_mins": 480,
@@ -1040,7 +1110,8 @@ const defaultBossRules = [
     "name": "審判者拉馬修",
     "spawn_keywords": [
       "解除了審判者拉馬修的長久封印。"
-    ]
+    ],
+    "location": "亞丁・遺忘的春之庭院"
   },
   {
     "cooldown_mins": 480,
@@ -1050,7 +1121,8 @@ const defaultBossRules = [
     "name": "奈克偌斯",
     "spawn_keywords": [
       "阿吐巴的大咒術師出面狩獵奴隸了。"
-    ]
+    ],
+    "location": "妖魔森林 (妖魔城堡一帶)"
   },
   {
     "cooldown_mins": 480,
@@ -1060,7 +1132,8 @@ const defaultBossRules = [
     "name": "烏勒庫斯",
     "spawn_keywords": [
       "那魯加的冠軍出現在戰場上。"
-    ]
+    ],
+    "location": "妖魔森林 (波若斯部落)"
   },
   {
     "cooldown_mins": 240,
@@ -1070,7 +1143,8 @@ const defaultBossRules = [
     "name": "卡司特王",
     "spawn_keywords": [
       "飢餓的頭目在卡司特群落出現了。"
-    ]
+    ],
+    "location": "妖精森林・死亡森林"
   },
   {
     "cooldown_mins": 240,
@@ -1080,7 +1154,8 @@ const defaultBossRules = [
     "name": "尼羅德",
     "spawn_keywords": [
       "波若斯的斥侯隊長在要塞周圍徘徊。"
-    ]
+    ],
+    "location": "妖魔森林・波若斯部落"
   },
   {
     "cooldown_mins": 480,
@@ -1090,7 +1165,8 @@ const defaultBossRules = [
     "name": "庫爾託",
     "spawn_keywords": [
       "悲哀森林上方升起了紅月。"
-    ]
+    ],
+    "location": "奇岩・悲哀森林"
   },
   {
     "cooldown_mins": 240,
@@ -1100,7 +1176,8 @@ const defaultBossRules = [
     "name": "乾渴的德雷克",
     "spawn_keywords": [
       "古老海賊王的憤怒正對覬覦寶物的人們開始蠢蠢欲動。"
-    ]
+    ],
+    "location": "海賊墳墓"
   },
   {
     "cooldown_mins": 240,
@@ -1110,7 +1187,8 @@ const defaultBossRules = [
     "name": "黑虎恰姆帕瓦特",
     "spawn_keywords": [
       "響徹恰姆帕瓦特的咆哮聲。"
-    ]
+    ],
+    "location": "亞丁・亞丁農場"
   },
   {
     "cooldown_mins": 240,
@@ -1120,7 +1198,8 @@ const defaultBossRules = [
     "name": "史前巨鱷",
     "spawn_keywords": [
       "傳來巨大怪獸的咆哮聲"
-    ]
+    ],
+    "location": "海音・霧月島 (鱷魚島)"
   },
   {
     "cooldown_mins": 240,
@@ -1130,7 +1209,8 @@ const defaultBossRules = [
     "name": "黑蛇騎士團長麥肯",
     "spawn_keywords": [
       "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。"
-    ]
+    ],
+    "location": "亞丁城堡地下監獄"
   },
   {
     "cooldown_mins": 240,
@@ -1140,7 +1220,8 @@ const defaultBossRules = [
     "name": "巴爾博薩夫人",
     "spawn_keywords": [
       "巴爾博薩夫人開始準備豐盛的晚餐。"
-    ]
+    ],
+    "location": "海賊墳墓・受詛咒的賽蓮號"
   },
   {
     "cooldown_mins": 240,
@@ -1150,7 +1231,8 @@ const defaultBossRules = [
     "name": "卡爾迪修",
     "spawn_keywords": [
       "蜥蜴王正在等待挑戰。"
-    ]
+    ],
+    "location": "風木東部沙漠"
   },
   {
     "cooldown_mins": 240,
@@ -1160,7 +1242,8 @@ const defaultBossRules = [
     "name": "大腳瑪幽",
     "spawn_keywords": [
       "雪碧守衛從深深的冬眠中甦醒了。"
-    ]
+    ],
+    "location": "歐瑞・瑪幽雪壁"
   },
   {
     "cooldown_mins": 720,
@@ -1170,7 +1253,8 @@ const defaultBossRules = [
     "name": "啃咬山峰的烏爾森",
     "spawn_keywords": [
       "巨大的兩個影子籠罩在巨人峽谷。"
-    ]
+    ],
+    "location": "巨人峽谷・峽谷支配者休息處"
   },
   {
     "cooldown_mins": 720,
@@ -1180,7 +1264,8 @@ const defaultBossRules = [
     "name": "吞噬岩石的戈爾森",
     "spawn_keywords": [
       "巨大的兩個影子籠罩在巨人峽谷。"
-    ]
+    ],
+    "location": "巨人峽谷・峽谷支配者休息處"
   },
   {
     "cooldown_mins": 480,
@@ -1190,30 +1275,36 @@ const defaultBossRules = [
     "name": "頭目哈格瑪",
     "spawn_keywords": [
       "埃柏特家族的飼養師頭目出現於山寨。"
-    ]
+    ],
+    "location": "奇岩・影子山寨"
   },
   {
     "cooldown_mins": 240,
-    "name": "飛龍1"
+    "name": "飛龍1",
+    "location": "龍之谷 (飛龍點1)"
   },
   {
     "cooldown_mins": 240,
-    "name": "飛龍2"
+    "name": "飛龍2",
+    "location": "龍之谷 (飛龍點2)"
   },
   {
     "cooldown_mins": 240,
-    "name": "飛龍3"
+    "name": "飛龍3",
+    "location": "龍之谷 (飛龍點3)"
   },
   {
     "cooldown_mins": 240,
-    "name": "飛龍4"
+    "name": "飛龍4",
+    "location": "龍之谷 (飛龍點4)"
   },
   {
     "cooldown_mins": 480,
     "death_keywords": [
       "魔物招喚師的計畫失敗，然後返回異界了。"
     ],
-    "name": "克洛林"
+    "name": "克洛林",
+    "location": "古魯丁地監 6樓"
   }
 ];
 
@@ -2465,6 +2556,10 @@ function renderBossGrid() {
     const statusText = boss.status === 'alive' ? '已出現' : (boss.status === 'dead' ? '倒數中' : (eff.isOverdue ? '倒數中(過)' : '未知'));
 
     const bossRule = bossRules.find(r => r.name === boss.name);
+    const bossLocation = (bossRule && bossRule.location) || boss.location || '';
+    const locationRowHtml = bossLocation
+      ? `<div class="time-row boss-location-row"><span>📍 位置：</span><span>${bossLocation}</span></div>`
+      : '';
     let typeBadgeHtml = '';
     if (eff.isFixed && bossRule) {
       const days = bossRule.days || [];
@@ -2504,6 +2599,7 @@ function renderBossGrid() {
         <div class="countdown-text">--:--</div>
       </div>
       <div class="boss-time-details">
+        ${locationRowHtml}
         <div class="time-row"><span>預計重生：</span><strong>${nextSpawnStr}</strong></div>
         <div class="time-row"><span>上次死亡：</span><span>${lastDeathStr} (${boss.reported_by || '系統'})</span></div>
       </div>

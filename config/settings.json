@@ -2,12 +2,12 @@
     "hwnd": 3933308,
     "crop_x": 465,
     "crop_y": 540,
-    "crop_w": 205,
+    "crop_w": 225,
     "crop_h": 50,
     "ocr_threshold": 150,
     "ocr_interval_s": 1.0,
     "dedup_threshold": 0.75,
-    "ocr_lang": "zh-Hant",
+    "ocr_lang": "ko-KR",
     "ocr_engine": "winocr",
     "ocr_scale": 1,
     "firebase_url": "https://wchat-6ea90-default-rtdb.asia-southeast1.firebasedatabase.app/",
@@ -33,7 +33,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "四大精靈區域 (風/地/火/水)"
         },
         {
             "name": "克特",
@@ -52,7 +53,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "沒落者痕跡"
         },
         {
             "name": "阿勒尼亞",
@@ -71,7 +73,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "阿勒尼亞巢穴"
         },
         {
             "name": "古代巨人",
@@ -85,7 +88,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "黃昏山脈"
         },
         {
             "name": "巫師",
@@ -104,7 +108,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "黑戰艦 3樓"
         },
         {
             "name": "被遺忘者阿爾斯卡利亞",
@@ -123,7 +128,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "鏡子的空洞"
         },
         {
             "name": "死亡",
@@ -137,7 +143,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "世界地監 (象牙塔)"
         },
         {
             "name": "古拉",
@@ -151,7 +158,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "象牙塔 (炎魔陣營)"
         },
         {
             "name": "巨蟻女皇",
@@ -168,7 +176,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "蟻穴深處"
         },
         {
             "name": "墮落",
@@ -181,7 +190,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "象牙塔 / 異界地監"
         },
         {
             "name": "惡魔",
@@ -194,7 +204,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "象牙塔 / 異界地監"
         },
         {
             "name": "哈汀",
@@ -207,7 +218,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "空虛的裂痕 第2層"
         },
         {
             "name": "卡爾圖藍",
@@ -220,7 +232,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "妖魔城堡內城"
         },
         {
             "name": "扭曲的傑尼斯女王",
@@ -239,7 +252,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 1樓"
         },
         {
             "name": "死亡的殭屍王",
@@ -258,7 +272,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 4樓"
         },
         {
             "name": "殘酷的艾莉絲",
@@ -277,7 +292,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 7樓"
         },
         {
             "name": "不信的幻象眼魔",
@@ -296,7 +312,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 2樓"
         },
         {
             "name": "地獄的黑豹",
@@ -315,7 +332,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 5樓"
         },
         {
             "name": "黑暗的騎士范德",
@@ -334,7 +352,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 8樓"
         },
         {
             "name": "恐怖的吸血鬼",
@@ -353,7 +372,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 3樓"
         },
         {
             "name": "不死的木乃伊王",
@@ -372,7 +392,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 6樓"
         },
         {
             "name": "不滅的巫妖",
@@ -391,7 +412,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 9樓"
         },
         {
             "name": "傲慢的烏格奴斯",
@@ -410,7 +432,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 10樓"
         },
         {
             "name": "黑色亡靈萊奧斯",
@@ -429,7 +452,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "亞丁城堡地下監獄 3樓"
         },
         {
             "name": "死亡騎士",
@@ -447,7 +471,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "古魯丁地監 5~7層"
         },
         {
             "name": "漆黑的死亡騎士",
@@ -460,7 +485,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "古魯丁地監 (世界地監)"
         },
         {
             "name": "鑽石高崙",
@@ -473,7 +499,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "輪替世界首領"
         },
         {
             "name": "船長卡利索",
@@ -486,7 +513,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "輪替世界首領"
         },
         {
             "name": "疾風的巨大飛龍",
@@ -499,7 +527,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "龍之谷 / 輪替世界首領"
         },
         {
             "name": "巨大蜈蚣",
@@ -512,7 +541,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "沙漠 / 輪替世界首領"
         },
         {
             "name": "大黑長者",
@@ -525,7 +555,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "龍之谷地監 4~6層"
         },
         {
             "name": "狂風的夏斯奇",
@@ -538,7 +569,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "艾爾摩激戰地"
         },
         {
             "name": "憤怒的/兇惡的飛龍王",
@@ -552,7 +584,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "龍之谷 / 競技場地監"
         },
         {
             "name": "古代守護者",
@@ -565,7 +598,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監"
         },
         {
             "name": "亞力安王",
@@ -578,7 +612,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監"
         },
         {
             "name": "巨大牛人",
@@ -591,7 +626,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監"
         },
         {
             "name": "自警團長馬托爾",
@@ -610,7 +646,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監"
         },
         {
             "name": "不死鳥",
@@ -626,7 +663,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監"
         },
         {
             "name": "塔坤",
@@ -641,7 +679,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "競技場地監 / 庫庫爾坎祭壇"
         },
         {
             "name": "歐西里斯",
@@ -654,7 +693,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "底比斯・歐西里斯祭壇"
         },
         {
             "name": "傑弗雷庫",
@@ -667,7 +707,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "提卡爾寺院・庫庫爾坎祭壇"
         },
         {
             "name": "暗殺軍王史雷佛",
@@ -681,7 +722,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "拉斯塔巴德・地下競技場"
         },
         {
             "name": "冥法軍王海露拜",
@@ -695,7 +737,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "拉斯塔巴德・惡魔之路祭壇"
         },
         {
             "name": "魔獸軍王巴蘭卡",
@@ -709,7 +752,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "拉斯塔巴德・突擊隊訓練場"
         },
         {
             "name": "法令軍王蕾雅",
@@ -723,7 +767,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "拉斯塔巴德・黑魔法研究室"
         },
         {
             "name": "亡靈可利波斯",
@@ -737,7 +782,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "拉斯塔巴德・中央廣場"
         },
         {
             "name": "狂神夜",
@@ -750,7 +796,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "封桃仙國・百陰寺"
         },
         {
             "name": "霧華",
@@ -763,7 +810,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "封桃仙國・無極恕月"
         },
         {
             "name": "前哨基地隊長巴爾加勒",
@@ -776,7 +824,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "多魯嘉秘密基地：禁區・龍之墓"
         },
         {
             "name": "暴走的貝格拉斯",
@@ -789,7 +838,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "多魯嘉秘密基地：禁區・飛龍峽谷"
         },
         {
             "name": "血腥龍",
@@ -802,7 +852,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "多魯嘉秘密基地：禁區・搖籃"
         },
         {
             "name": "法利昂",
@@ -815,7 +866,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "水龍窟 (水龍棲息地)"
         },
         {
             "name": "艾奇德娜",
@@ -828,7 +880,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "支配之塔"
         },
         {
             "name": "鐮刀死神",
@@ -841,7 +894,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "傲慢之塔 頂層"
         },
         {
             "name": "支配的先知",
@@ -854,7 +908,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "支配之塔 / 世界首領"
         },
         {
             "name": "[傳統] 克特",
@@ -867,7 +922,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "話島 / 古魯丁野外 (傳統)"
         },
         {
             "name": "[傳統] 巴風特",
@@ -880,7 +936,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "說話之島地監 3樓 (傳統)"
         },
         {
             "name": "冰之女王",
@@ -893,7 +950,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "水晶洞穴 (冰之女王宮殿)"
         },
         {
             "name": "守門人拉克沙爾",
@@ -906,7 +964,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "深淵：決戰渡口・滅亡之城"
         },
         {
             "name": "菈特莫爾",
@@ -919,7 +978,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "深淵：決戰渡口・深淵奈落"
         },
         {
             "name": "地龍守護騎士",
@@ -932,7 +992,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "地龍窟 (安塔瑞斯棲息地)"
         },
         {
             "name": "安塔瑞斯",
@@ -945,7 +1006,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "地龍窟 (安塔瑞斯棲息地)"
         },
         {
             "name": "梅塔特隆",
@@ -958,7 +1020,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "神界地監"
         },
         {
             "name": "墮落者迪亞勒",
@@ -971,7 +1034,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "風龍窟深處 (風龍的痕跡)"
         },
         {
             "name": "林德拜爾",
@@ -984,7 +1048,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "林德拜爾棲息地"
         },
         {
             "name": "扭曲的席琳",
@@ -997,7 +1062,8 @@
             ],
             "spawn_keywords": [],
             "death_keywords": [],
-            "cooldown_mins": 1440
+            "cooldown_mins": 1440,
+            "location": "席琳聖所"
         },
         {
             "name": "獻上祭品的庫約",
@@ -1011,7 +1077,8 @@
                 "庫約",
                 "擊敗"
             ],
-            "cooldown_mins": 360
+            "cooldown_mins": 360,
+            "location": "說話之島地監 1樓"
         },
         {
             "cooldown_mins": 240,
@@ -1021,7 +1088,8 @@
             "name": "屠殺者莫利提亞",
             "spawn_keywords": [
                 "屠殺者莫利提亞開始尋找目標。"
-            ]
+            ],
+            "location": "亞丁・光與影子森林"
         },
         {
             "cooldown_mins": 240,
@@ -1031,7 +1099,8 @@
             "name": "殺戮者",
             "spawn_keywords": [
                 "殺戮者在死亡廢墟徘徊"
-            ]
+            ],
+            "location": "古魯丁・死亡廢墟"
         },
         {
             "cooldown_mins": 240,
@@ -1041,7 +1110,8 @@
             "name": "奧杜亞",
             "spawn_keywords": [
                 "龍牙兵的鬥士在古魯丁地監徘徊。"
-            ]
+            ],
+            "location": "古魯丁地監 4樓"
         },
         {
             "cooldown_mins": 480,
@@ -1051,7 +1121,8 @@
             "name": "審判者拉馬修",
             "spawn_keywords": [
                 "解除了審判者拉馬修的長久封印。"
-            ]
+            ],
+            "location": "亞丁・遺忘的春之庭院"
         },
         {
             "cooldown_mins": 480,
@@ -1061,7 +1132,8 @@
             "name": "奈克偌斯",
             "spawn_keywords": [
                 "阿吐巴的大咒術師出面狩獵奴隸了。"
-            ]
+            ],
+            "location": "妖魔森林 (妖魔城堡一帶)"
         },
         {
             "cooldown_mins": 480,
@@ -1071,7 +1143,8 @@
             "name": "烏勒庫斯",
             "spawn_keywords": [
                 "那魯加的冠軍出現在戰場上。"
-            ]
+            ],
+            "location": "妖魔森林 (波若斯部落)"
         },
         {
             "cooldown_mins": 240,
@@ -1081,7 +1154,8 @@
             "name": "卡司特王",
             "spawn_keywords": [
                 "飢餓的頭目在卡司特群落出現了。"
-            ]
+            ],
+            "location": "妖精森林・死亡森林"
         },
         {
             "cooldown_mins": 240,
@@ -1091,7 +1165,8 @@
             "name": "尼羅德",
             "spawn_keywords": [
                 "波若斯的斥侯隊長在要塞周圍徘徊。"
-            ]
+            ],
+            "location": "妖魔森林・波若斯部落"
         },
         {
             "cooldown_mins": 480,
@@ -1101,7 +1176,8 @@
             "name": "庫爾託",
             "spawn_keywords": [
                 "悲哀森林上方升起了紅月。"
-            ]
+            ],
+            "location": "奇岩・悲哀森林"
         },
         {
             "cooldown_mins": 240,
@@ -1111,7 +1187,8 @@
             "name": "乾渴的德雷克",
             "spawn_keywords": [
                 "古老海賊王的憤怒正對覬覦寶物的人們開始蠢蠢欲動。"
-            ]
+            ],
+            "location": "海賊墳墓"
         },
         {
             "cooldown_mins": 240,
@@ -1121,7 +1198,8 @@
             "name": "黑虎恰姆帕瓦特",
             "spawn_keywords": [
                 "響徹恰姆帕瓦特的咆哮聲。"
-            ]
+            ],
+            "location": "亞丁・亞丁農場"
         },
         {
             "cooldown_mins": 240,
@@ -1131,7 +1209,8 @@
             "name": "史前巨鱷",
             "spawn_keywords": [
                 "傳來巨大怪獸的咆哮聲"
-            ]
+            ],
+            "location": "海音・霧月島 (鱷魚島)"
         },
         {
             "cooldown_mins": 240,
@@ -1141,7 +1220,8 @@
             "name": "黑蛇騎士團長麥肯",
             "spawn_keywords": [
                 "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。"
-            ]
+            ],
+            "location": "亞丁城堡地下監獄"
         },
         {
             "cooldown_mins": 240,
@@ -1151,7 +1231,8 @@
             "name": "巴爾博薩夫人",
             "spawn_keywords": [
                 "巴爾博薩夫人開始準備豐盛的晚餐。"
-            ]
+            ],
+            "location": "海賊墳墓・受詛咒的賽蓮號"
         },
         {
             "cooldown_mins": 240,
@@ -1161,7 +1242,8 @@
             "name": "卡爾迪修",
             "spawn_keywords": [
                 "蜥蜴王正在等待挑戰。"
-            ]
+            ],
+            "location": "風木東部沙漠"
         },
         {
             "cooldown_mins": 240,
@@ -1171,7 +1253,8 @@
             "name": "大腳瑪幽",
             "spawn_keywords": [
                 "雪碧守衛從深深的冬眠中甦醒了。"
-            ]
+            ],
+            "location": "歐瑞・瑪幽雪壁"
         },
         {
             "cooldown_mins": 720,
@@ -1181,7 +1264,8 @@
             "name": "啃咬山峰的烏爾森",
             "spawn_keywords": [
                 "巨大的兩個影子籠罩在巨人峽谷。"
-            ]
+            ],
+            "location": "巨人峽谷・峽谷支配者休息處"
         },
         {
             "cooldown_mins": 720,
@@ -1191,7 +1275,8 @@
             "name": "吞噬岩石的戈爾森",
             "spawn_keywords": [
                 "巨大的兩個影子籠罩在巨人峽谷。"
-            ]
+            ],
+            "location": "巨人峽谷・峽谷支配者休息處"
         },
         {
             "cooldown_mins": 480,
@@ -1201,30 +1286,36 @@
             "name": "頭目哈格瑪",
             "spawn_keywords": [
                 "埃柏特家族的飼養師頭目出現於山寨。"
-            ]
+            ],
+            "location": "奇岩・影子山寨"
         },
         {
             "cooldown_mins": 240,
-            "name": "飛龍1"
+            "name": "飛龍1",
+            "location": "龍之谷 (飛龍點1)"
         },
         {
             "cooldown_mins": 240,
-            "name": "飛龍2"
+            "name": "飛龍2",
+            "location": "龍之谷 (飛龍點2)"
         },
         {
             "cooldown_mins": 240,
-            "name": "飛龍3"
+            "name": "飛龍3",
+            "location": "龍之谷 (飛龍點3)"
         },
         {
             "cooldown_mins": 240,
-            "name": "飛龍4"
+            "name": "飛龍4",
+            "location": "龍之谷 (飛龍點4)"
         },
         {
             "cooldown_mins": 480,
             "death_keywords": [
                 "魔物招喚師的計畫失敗，然後返回異界了。"
             ],
-            "name": "克洛林"
+            "name": "克洛林",
+            "location": "古魯丁地監 6樓"
         }
     ],
     "use_binarization": false,
@@ -2411,7 +2502,192 @@
         "- 起打我會",
         "不會",
         "[ , , 田定會其他我也只遇",
-        "[ , 、 田 iOEt 定會其我也只遇"
+        "[ , 、 田 iOEt 定會其我也只遇",
+        "--",
+        "퓨[탕]",
+        "[I포퓨I]",
+        "Jx_itrzB? E",
+        "퓨트탕",
+        "[_퓨x反- -",
+        "[義퓨트義]",
+        "I카Rfauzby?Sa",
+        "[義퓨토핫]",
+        "'뜻墨]",
+        "표트탕]",
+        "[퓨표]",
+        "[뜻[蒙]",
+        "[뜻出爲意門스]]",
+        "[義퓨長反]",
+        "[표토탕]",
+        "T국3문서고",
+        "레로",
+        "it:",
+        "3i",
+        "[d장]",
+        "[퓨트反]",
+        "[女퓨토家]",
+        "[*퓨트x]",
+        "[門蒙퓨토義]",
+        "레3중시에",
+        "el3sA-",
+        "[흉표토장]",
+        "[퓨토反l스푼_S",
+        "[퓨등家]",
+        "혼3동人에",
+        "[풍퓨표평]",
+        "[표[탕]",
+        "[퓨토컷레3人S",
+        "532시",
+        "보편_W_F",
+        "Ithtteteef",
+        "[{퓨들反]3기",
+        "[空濛意률反]",
+        "2_aeFeee",
+        "[퓨요행]",
+        "空3",
+        "[_퓨토爲sS",
+        "[퓨트평]",
+        "[포표]",
+        "[퓨는택]",
+        "lkki?]",
+        "M]re理?",
+        "휴트텅]",
+        "퓨토평",
+        ":-",
+        "[*퓨트漫]",
+        "''",
+        "[理퓨토]",
+        "Etbs로",
+        "E?",
+        "표로",
+        "[퓨트장]",
+        "표?",
+        "[_퓨트孔]",
+        "[義퓨트잣]",
+        "EIr-tzHxt]",
+        "[버爲數]",
+        "[義퓨토핫",
+        "-품립개짱겠에}]",
+        "[표표요평]",
+        "[仁퓨트文]",
+        "[[퓨트텅]",
+        "[x義토漫]",
+        "[포퓨도평]",
+        "[토]大국f한不改]理대",
+        "[f토xs大몰fen不x]",
+        "[퓨높x大dfen不x]는대",
+        "[空義意丘핫]",
+        "女퓨트잣]",
+        "풍퓨토고",
+        "레고포표",
+        "[표토행]",
+        "[퓨트漫]",
+        "[ 포퓨I정]",
+        "[포표도행]",
+        "養퓨트叔",
+        "못제을",
+        "물}",
+        "퓨트했",
+        "부제를",
+        "포표트탕",
+        "[女퓨트家]",
+        "Eelawrg",
+        "후제에",
+        "[뜻門意意]",
+        "몇제를",
+        "[카트",
+        "ae faay So",
+        "%제을",
+        "퓨트孔]",
+        "不理主퓨운크로",
+        "퓨르反]",
+        "[義퓨트지]크다",
+        "퓨토孔",
+        "[ 포퓨]",
+        "퓨트장",
+        "풋퓨트_",
+        "[T 포퓨E",
+        "[T _퓨k",
+        "[ Wf들a",
+        "E퓨트평",
+        "[퓨토써",
+        "비해조는",
+        "비호가본구고:",
+        "__s드",
+        ":5:",
+        "그_",
+        "SYSTEM]",
+        "찾爲ImRn은임cm_",
+        "SSITEi[",
+        "곳em n은암_m",
+        "찾m_브문은임스m",
+        "26",
+        "50어년",
+        "[구",
+        "[史爲습]",
+        "[돗기爲뜻}",
+        "스]",
+        "Eaa",
+        "最王",
+        "[評出意意帝]",
+        "[뜻史無韓*]]",
+        "노름禪도",
+        "]주z6g",
+        "[天법政x]3]x6",
+        "臣뚜르]",
+        "Bemd",
+        "[門美門意意帝]",
+        "[-",
+        "[f뚜_*]",
+        "[ itpp무]",
+        "[ fpfat]",
+        "문특",
+        "[ f딱뚜_고]",
+        "xki-]]",
+        "fp뚜_]",
+        "운렉",
+        "[史x]",
+        "[]P뚜_]",
+        "뽀뚜표]",
+        "[{天史자]",
+        "[P뚜五한]",
+        "[ffP뚜_]]",
+        "[史뚜_]]",
+        "[[뿌뚜_]",
+        "[ fPf_]",
+        "뽀뚜요고]",
+        "[뚜]레교운즉못7",
+        "뚜]레면운즉天7",
+        "표제_f로_E보호x}[",
+        "ntt teane",
+        "표복]人",
+        "주운로동]도",
+        "주조운호로",
+        "[評[_]",
+        "주르또",
+        "-}",
+        "[  _ssa",
+        "비고",
+        "}]높로",
+        "}]妄도",
+        "}]",
+        "[受]",
+        "뚜트_]",
+        "[ ffp空_]]",
+        "[{]",
+        "[ ffffit고]",
+        "누우트]",
+        "[ Tp뚜_]",
+        "[ f딱뚜-고]",
+        "f뚜뚜-f]",
+        "I i P뚜 _E]",
+        "[ NP우_爲]]",
+        "{t표f?",
+        "[史",
+        "}!!",
+        "[&]",
+        "[2]",
+        "|를"
     ],
     "only_boss_messages": false,
     "whitelisted_messages": [

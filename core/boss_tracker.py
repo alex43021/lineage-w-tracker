@@ -72,6 +72,7 @@ class BossTracker:
             days = rule.get("days", [0, 1, 2, 3, 4, 5, 6])
             fixed_times = rule.get("fixed_times", ["18:00"])
             cooldown_mins = rule.get("cooldown_mins", 60)
+            location = rule.get("location", "")
 
             next_fixed = None
             if rule_type == "fixed":
@@ -80,6 +81,7 @@ class BossTracker:
             self.states[name] = {
                 "name": name,
                 "type": rule_type,
+                "location": location,
                 "status": "unknown",          # "unknown", "alive", "dead"
                 "last_spawn_time": None,      # ISO timestamp
                 "last_death_time": None,      # ISO timestamp
@@ -100,10 +102,12 @@ class BossTracker:
             days = rule.get("days", [0, 1, 2, 3, 4, 5, 6])
             fixed_times = rule.get("fixed_times", ["18:00"])
             cooldown_mins = rule.get("cooldown_mins", 60)
+            location = rule.get("location", "")
 
             if name in self.states:
                 st = self.states[name]
                 st["type"] = rule_type
+                st["location"] = location
                 st["cooldown_mins"] = cooldown_mins
                 st["days"] = days
                 st["fixed_times"] = fixed_times
@@ -125,6 +129,7 @@ class BossTracker:
                 new_states[name] = {
                     "name": name,
                     "type": rule_type,
+                    "location": location,
                     "status": "unknown",
                     "last_spawn_time": None,
                     "last_death_time": None,
@@ -149,8 +154,11 @@ class BossTracker:
             name = urllib.parse.unquote(raw_name)
             if name in self.states and isinstance(db_st, dict):
                 if db_st.get("last_spawn_time") or db_st.get("last_death_time") or db_st.get("next_spawn_time"):
+                    local_loc = self.states[name].get("location", "")
                     self.states[name].update(db_st)
                     self.states[name]["name"] = name
+                    if not self.states[name].get("location") and local_loc:
+                        self.states[name]["location"] = local_loc
                     updated = True
         return updated
 

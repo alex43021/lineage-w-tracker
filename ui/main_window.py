@@ -1357,6 +1357,9 @@ class MainWindow(QWidget):
 
         self.rule_name_edit = QLineEdit()
         self.rule_name_edit.setPlaceholderText("例如：巴風特 / 克特")
+
+        self.rule_location_edit = QLineEdit()
+        self.rule_location_edit.setPlaceholderText("例如：傲慢之塔 1樓 / 古魯丁地監 4樓")
         
         self.rule_type_combo = QComboBox()
         self.rule_type_combo.addItem("⏱️ 週期王 (擊殺後 CD 計時)", "cooldown")
@@ -1421,6 +1424,8 @@ class MainWindow(QWidget):
 
         edit_vbox.addWidget(QLabel("BOSS 名稱:"))
         edit_vbox.addWidget(self.rule_name_edit)
+        edit_vbox.addWidget(QLabel("出現位置:"))
+        edit_vbox.addWidget(self.rule_location_edit)
         edit_vbox.addWidget(QLabel("頭目類型:"))
         edit_vbox.addWidget(self.rule_type_combo)
         edit_vbox.addWidget(self.keywords_container)
@@ -1533,6 +1538,7 @@ class MainWindow(QWidget):
         for rule in rules:
             if rule["name"] == boss_name:
                 self.rule_name_edit.setText(rule["name"])
+                self.rule_location_edit.setText(rule.get("location", ""))
                 self.rule_spawn_edit.setText(", ".join(rule.get("spawn_keywords", [])))
                 self.rule_death_edit.setText(", ".join(rule.get("death_keywords", [])))
                 
@@ -1558,7 +1564,8 @@ class MainWindow(QWidget):
         if not name:
             QMessageBox.warning(self, "警告", "BOSS 名稱不能為空！")
             return
-            
+
+        location = self.rule_location_edit.text().strip()
         rule_type = self.rule_type_combo.currentData()
         if rule_type == "fixed":
             spawn_kws = []
@@ -1584,6 +1591,7 @@ class MainWindow(QWidget):
         for rule in rules:
             if rule["name"] == name:
                 rule["type"] = rule_type
+                rule["location"] = location
                 rule["spawn_keywords"] = spawn_kws
                 rule["death_keywords"] = death_kws
                 rule["cooldown_mins"] = cooldown
@@ -1596,6 +1604,7 @@ class MainWindow(QWidget):
             rules.append({
                 "name": name,
                 "type": rule_type,
+                "location": location,
                 "spawn_keywords": spawn_kws,
                 "death_keywords": death_kws,
                 "cooldown_mins": cooldown,
@@ -2078,6 +2087,12 @@ class MainWindow(QWidget):
             info_lbl = QLabel(f"⏰ 下次重生: <b style='color: #7eb6ff; font-size: 14px;'>{next_spawn_str}</b>")
             info_lbl.setStyleSheet("font-size: 12px; color: #94a3b8; background: transparent;")
             card_layout.addWidget(info_lbl)
+
+            location = state.get("location", "")
+            if location:
+                loc_lbl = QLabel(f"📍 位置: {location}")
+                loc_lbl.setStyleSheet("font-size: 11px; color: #cbd5e1; background: transparent;")
+                card_layout.addWidget(loc_lbl)
 
             reporter = state.get("reported_by", "system")
             src_lbl = QLabel(f"📌 來源: {reporter}")
