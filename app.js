@@ -43,7 +43,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "沒落者痕跡"
+    "location": "奇岩・沒落者痕跡"
   },
   {
     "name": "阿勒尼亞",
@@ -490,7 +490,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "輪替世界首領"
+    "location": "被遺棄的時間之地・廢棄的礦坑"
   },
   {
     "name": "船長卡利索",
@@ -504,7 +504,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "輪替世界首領"
+    "location": "海賊墳墓・受詛咒的賽蓮號 第4區"
   },
   {
     "name": "疾風的巨大飛龍",
@@ -518,7 +518,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "龍之谷 / 輪替世界首領"
+    "location": "龍之谷"
   },
   {
     "name": "巨大蜈蚣",
@@ -532,7 +532,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "沙漠 / 輪替世界首領"
+    "location": "競技場地監"
   },
   {
     "name": "大黑長者",
@@ -560,7 +560,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "艾爾摩激戰地"
+    "location": "歐瑞・艾爾摩激戰地"
   },
   {
     "name": "憤怒的/兇惡的飛龍王",
@@ -575,7 +575,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "龍之谷 / 競技場地監"
+    "location": "遺忘之島"
   },
   {
     "name": "古代守護者",
@@ -589,7 +589,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監"
+    "location": "遺忘之島"
   },
   {
     "name": "亞力安王",
@@ -603,7 +603,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監"
+    "location": "遺忘之島 (東邊)"
   },
   {
     "name": "巨大牛人",
@@ -617,7 +617,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監"
+    "location": "遺忘之島 (西邊)"
   },
   {
     "name": "自警團長馬托爾",
@@ -654,7 +654,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監"
+    "location": "火龍窟"
   },
   {
     "name": "塔坤",
@@ -670,7 +670,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監 / 庫庫爾坎祭壇"
+    "location": "火龍窟地監"
   },
   {
     "name": "歐西里斯",
@@ -1211,7 +1211,7 @@ const defaultBossRules = [
     "spawn_keywords": [
       "亡靈的追蹤者，正在亞丁城堡地下監獄徘徊。"
     ],
-    "location": "亞丁城堡地下監獄"
+    "location": "亞丁城堡地下監獄 1~2層"
   },
   {
     "cooldown_mins": 240,
@@ -1233,7 +1233,7 @@ const defaultBossRules = [
     "spawn_keywords": [
       "蜥蜴王正在等待挑戰。"
     ],
-    "location": "風木東部沙漠"
+    "location": "風木・東部沙漠"
   },
   {
     "cooldown_mins": 240,
