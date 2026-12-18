@@ -38,7 +38,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:00"
+      "18:10"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -58,7 +58,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:00"
+      "18:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -93,7 +93,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:15"
+      "19:10"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -113,7 +113,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:15"
+      "19:10"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -128,7 +128,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "18:30"
+      "15:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -143,7 +143,7 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "18:30"
+      "15:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -161,7 +161,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "18:30"
+      "17:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -175,7 +175,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "18:30"
+      "15:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -186,10 +186,11 @@ const defaultBossRules = [
     "name": "惡魔",
     "type": "fixed",
     "days": [
+      5,
       6
     ],
     "fixed_times": [
-      "18:30"
+      "15:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -200,10 +201,10 @@ const defaultBossRules = [
     "name": "哈汀",
     "type": "fixed",
     "days": [
-      6
+      4
     ],
     "fixed_times": [
-      "18:30"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -237,7 +238,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:00"
+      "18:10"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -257,7 +258,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:00"
+      "18:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -277,7 +278,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:00"
+      "19:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -297,7 +298,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:15"
+      "18:10"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -317,7 +318,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:15"
+      "18:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -357,7 +358,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:30"
+      "18:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -377,7 +378,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:30"
+      "18:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -397,7 +398,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:30"
+      "19:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -417,7 +418,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -437,7 +438,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -456,7 +457,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -470,7 +471,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -484,7 +485,7 @@ const defaultBossRules = [
       1
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -498,7 +499,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -512,7 +513,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -526,7 +527,7 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -540,7 +541,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -554,7 +555,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:45"
+      "19:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -631,7 +632,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "20:30"
+      "18:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -648,7 +649,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "20:30"
+      "18:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -664,7 +665,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "20:30"
+      "18:20"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -707,7 +708,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -722,7 +723,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -737,7 +738,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -752,7 +753,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -767,7 +768,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -781,7 +782,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -795,7 +796,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -851,7 +852,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -865,7 +866,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -879,7 +880,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -893,7 +894,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "21:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -935,7 +936,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "22:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -949,7 +950,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "22:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -963,7 +964,7 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "22:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -974,10 +975,10 @@ const defaultBossRules = [
     "name": "地龍守護騎士",
     "type": "fixed",
     "days": [
-      5
+      3
     ],
     "fixed_times": [
-      "22:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -988,10 +989,10 @@ const defaultBossRules = [
     "name": "安塔瑞斯",
     "type": "fixed",
     "days": [
-      5
+      3
     ],
     "fixed_times": [
-      "22:00"
+      "20:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1005,7 +1006,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "22:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1019,7 +1020,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "22:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1033,7 +1034,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "22:00"
+      "21:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1047,7 +1048,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "22:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
