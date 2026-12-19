@@ -23,7 +23,7 @@ const defaultBossRules = [
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "四大精靈區域 (風/地/火/水)"
+    "location": "夢幻樂園 (水/火/地/風精靈區域)"
   },
   {
     "name": "克特",
@@ -38,7 +38,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:10"
+      "18:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -58,7 +58,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:15"
+      "18:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -93,7 +93,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:10"
+      "18:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -113,7 +113,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:10"
+      "18:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -128,12 +128,12 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "15:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "世界地監 (象牙塔)"
+    "location": "象牙塔 (火焰之影陣營)"
   },
   {
     "name": "古拉",
@@ -143,7 +143,7 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "15:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -161,7 +161,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "17:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -175,36 +175,35 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "15:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "象牙塔 / 異界地監"
+    "location": "象牙塔"
   },
   {
     "name": "惡魔",
     "type": "fixed",
     "days": [
-      5,
       6
     ],
     "fixed_times": [
-      "15:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "象牙塔 / 異界地監"
+    "location": "象牙塔"
   },
   {
     "name": "哈汀",
     "type": "fixed",
     "days": [
-      4
+      6
     ],
     "fixed_times": [
-      "20:00"
+      "18:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -238,7 +237,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:10"
+      "19:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -258,7 +257,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:15"
+      "19:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -278,7 +277,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:15"
+      "19:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -298,7 +297,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:10"
+      "19:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -318,7 +317,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:20"
+      "19:15"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -358,7 +357,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:15"
+      "19:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -378,7 +377,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:20"
+      "19:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -398,7 +397,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:15"
+      "19:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -418,7 +417,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -438,7 +437,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -457,7 +456,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -471,7 +470,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -485,7 +484,7 @@ const defaultBossRules = [
       1
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -499,7 +498,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -513,7 +512,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -527,12 +526,12 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
     "cooldown_mins": 1440,
-    "location": "競技場地監"
+    "location": "伊娃王國地監 第2層"
   },
   {
     "name": "大黑長者",
@@ -541,7 +540,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -555,7 +554,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "19:20"
+      "19:45"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -632,7 +631,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:20"
+      "20:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -649,7 +648,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "18:20"
+      "20:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -665,7 +664,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "18:20"
+      "20:30"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -708,7 +707,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:30"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -723,7 +722,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:30"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -738,7 +737,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:30"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -753,7 +752,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:30"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -768,7 +767,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "21:30"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -782,7 +781,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -796,7 +795,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -852,7 +851,7 @@ const defaultBossRules = [
       5
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -866,7 +865,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -880,7 +879,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -894,7 +893,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "20:00"
+      "21:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -936,7 +935,7 @@ const defaultBossRules = [
       2
     ],
     "fixed_times": [
-      "20:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -950,7 +949,7 @@ const defaultBossRules = [
       3
     ],
     "fixed_times": [
-      "21:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -964,7 +963,7 @@ const defaultBossRules = [
       4
     ],
     "fixed_times": [
-      "21:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -975,10 +974,10 @@ const defaultBossRules = [
     "name": "地龍守護騎士",
     "type": "fixed",
     "days": [
-      3
+      5
     ],
     "fixed_times": [
-      "20:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -989,10 +988,10 @@ const defaultBossRules = [
     "name": "安塔瑞斯",
     "type": "fixed",
     "days": [
-      3
+      5
     ],
     "fixed_times": [
-      "20:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1006,7 +1005,7 @@ const defaultBossRules = [
       6
     ],
     "fixed_times": [
-      "21:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1020,7 +1019,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "21:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1034,7 +1033,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "21:30"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
@@ -1048,7 +1047,7 @@ const defaultBossRules = [
       0
     ],
     "fixed_times": [
-      "21:00"
+      "22:00"
     ],
     "spawn_keywords": [],
     "death_keywords": [],
